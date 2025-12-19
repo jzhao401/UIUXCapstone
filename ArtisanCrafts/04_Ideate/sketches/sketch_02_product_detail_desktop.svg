@@ -1,0 +1,181 @@
+<svg width="1440" height="2400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1440" height="2400" fill="#FFFFFF"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="1440" height="80" fill="#F5F5F5" stroke="#333333" stroke-width="2"/>
+  <text x="80" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333333">ArtisanCrafts</text>
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="16" fill="#555555">Browse by Maker</text>
+  <text x="600" y="50" font-family="Arial, sans-serif" font-size="16" fill="#555555">Shop by Category ▾</text>
+  <text x="820" y="50" font-family="Arial, sans-serif" font-size="16" fill="#555555">Gift Guides</text>
+  <rect x="1000" y="30" width="250" height="35" fill="#FFFFFF" stroke="#999999" stroke-width="1" rx="4"/>
+  <text x="1015" y="53" font-family="Arial, sans-serif" font-size="14" fill="#999999">Search...</text>
+  <text x="1280" y="52" font-family="Arial, sans-serif" font-size="20" fill="#555555">🛒</text>
+  <text x="1330" y="52" font-family="Arial, sans-serif" font-size="20" fill="#555555">👤</text>
+  
+  <!-- Breadcrumb -->
+  <text x="80" y="120" font-family="Arial, sans-serif" font-size="13" fill="#666666">Home > Kitchen & Dining > Cutting Boards > Walnut Cutting Board</text>
+  
+  <!-- Main Content Area (2 columns) -->
+  
+  <!-- LEFT COLUMN: Image Gallery (60% width) -->
+  <rect x="80" y="150" width="780" height="780" fill="#E8E8E8" stroke="#333333" stroke-width="2"/>
+  <text x="380" y="560" font-family="Arial, sans-serif" font-size="20" fill="#666666">[Main Product Image - Click to Zoom]</text>
+  
+  <!-- Thumbnail Strip -->
+  <rect x="80" y="950" width="150" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <rect x="240" y="950" width="150" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <rect x="400" y="950" width="150" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <rect x="560" y="950" width="150" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <rect x="720" y="950" width="150" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  
+  <!-- Annotation: Gallery -->
+  <line x1="870" y1="400" x2="900" y2="400" stroke="#999999" stroke-width="1"/>
+  <text x="910" y="390" font-family="Arial, sans-serif" font-size="12" fill="#666666">Main image</text>
+  <text x="910" y="405" font-family="Arial, sans-serif" font-size="12" fill="#666666">Click for zoom</text>
+  <text x="910" y="420" font-family="Arial, sans-serif" font-size="12" fill="#666666">Thumbnail strip</text>
+  
+  <!-- RIGHT COLUMN: Product Info (40% width) - STICKY SIDEBAR -->
+  <rect x="900" y="150" width="460" height="1600" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+  
+  <text x="920" y="190" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#333333">Walnut Cutting Board</text>
+  <text x="920" y="225" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#8B7355">$85.00</text>
+  
+  <!-- Maker Snippet Card -->
+  <rect x="920" y="250" width="420" height="110" fill="#F5F5F5" stroke="#8B7355" stroke-width="2" rx="4"/>
+  <circle cx="960" cy="290" r="30" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <text x="945" y="300" font-family="Arial, sans-serif" font-size="14" fill="#666666">👤</text>
+  
+  <text x="1010" y="280" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Meet Sarah Chen</text>
+  <rect x="1010" y="287" width="22" height="16" fill="#4CAF50" stroke="#2E7D32" stroke-width="1" rx="2"/>
+  <text x="1014" y="299" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">✓</text>
+  
+  <text x="1010" y="310" font-family="Arial, sans-serif" font-size="13" fill="#555555">Creating sustainably sourced wood</text>
+  <text x="1010" y="328" font-family="Arial, sans-serif" font-size="13" fill="#555555">products from her Portland studio.</text>
+  
+  <rect x="1010" y="338" width="160" height="16" fill="#FFFFFF" stroke="#8B7355" stroke-width="1" rx="2"/>
+  <text x="1020" y="350" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#8B7355">Meet the Maker →</text>
+  
+  <!-- Specifications -->
+  <text x="920" y="395" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Specifications</text>
+  
+  <text x="920" y="425" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#555555">Dimensions:</text>
+  <text x="920" y="443" font-family="Arial, sans-serif" font-size="12" fill="#666666">18" L × 12" W × 0.75" H</text>
+  
+  <text x="920" y="470" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#555555">Materials:</text>
+  <text x="920" y="488" font-family="Arial, sans-serif" font-size="12" fill="#666666">Oregon walnut, sustainably sourced</text>
+  <text x="920" y="503" font-family="Arial, sans-serif" font-size="12" fill="#666666">Food-safe mineral oil finish</text>
+  
+  <text x="920" y="530" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#555555">Weight:</text>
+  <text x="920" y="548" font-family="Arial, sans-serif" font-size="12" fill="#666666">3.2 lbs</text>
+  
+  <text x="920" y="575" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#555555">Care Instructions:</text>
+  <text x="920" y="593" font-family="Arial, sans-serif" font-size="12" fill="#666666">Hand wash only, re-oil monthly</text>
+  
+  <!-- Values Badges -->
+  <rect x="920" y="615" width="100" height="22" fill="#E8F5E9" stroke="#4CAF50" stroke-width="1" rx="2"/>
+  <text x="925" y="630" font-family="Arial, sans-serif" font-size="10" fill="#2E7D32">🌱 Sustainable</text>
+  
+  <rect x="1030" y="615" width="110" height="22" fill="#FFF3E0" stroke="#FF9800" stroke-width="1" rx="2"/>
+  <text x="1035" y="630" font-family="Arial, sans-serif" font-size="10" fill="#E65100">📍 Portland, OR</text>
+  
+  <rect x="1150" y="615" width="110" height="22" fill="#F3E5F5" stroke="#9C27B0" stroke-width="1" rx="2"/>
+  <text x="1155" y="630" font-family="Arial, sans-serif" font-size="10" fill="#6A1B9A">♀ Women-Owned</text>
+  
+  <!-- Quantity & Add to Cart -->
+  <text x="920" y="675" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#555555">Quantity:</text>
+  <rect x="920" y="685" width="120" height="40" fill="#FFFFFF" stroke="#999999" stroke-width="1" rx="4"/>
+  <text x="940" y="710" font-family="Arial, sans-serif" font-size="20" fill="#333333">−</text>
+  <text x="975" y="710" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">1</text>
+  <text x="1010" y="710" font-family="Arial, sans-serif" font-size="20" fill="#333333">+</text>
+  
+  <rect x="920" y="740" width="420" height="50" fill="#8B7355" stroke="#333333" stroke-width="2" rx="4"/>
+  <text x="1030" y="770" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">Add to Cart - $85.00</text>
+  
+  <rect x="920" y="805" width="420" height="45" fill="#000000" rx="4"/>
+  <text x="1050" y="832" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Buy with Apple Pay</text>
+  
+  <!-- Shipping Info -->
+  <rect x="920" y="870" width="420" height="100" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <text x="930" y="895" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">Shipping & Processing</text>
+  
+  <text x="930" y="920" font-family="Arial, sans-serif" font-size="12" fill="#555555">📦 Processing: Sarah will start your order</text>
+  <text x="930" y="935" font-family="Arial, sans-serif" font-size="12" fill="#555555">     Dec 20 (5-7 business days)</text>
+  
+  <text x="930" y="958" font-family="Arial, sans-serif" font-size="12" fill="#555555">🚚 Delivery: Arrives by Dec 28-30</text>
+  
+  <!-- Shipping Calculator -->
+  <rect x="920" y="990" width="420" height="55" fill="#FFFFFF" stroke="#999999" stroke-width="1" rx="4"/>
+  <text x="930" y="1010" font-family="Arial, sans-serif" font-size="12" fill="#666666">Calculate shipping for your location:</text>
+  <rect x="930" y="1020" width="200" height="28" fill="#FFFFFF" stroke="#999999" stroke-width="1" rx="2"/>
+  <text x="940" y="1038" font-family="Arial, sans-serif" font-size="11" fill="#999999">Enter ZIP code</text>
+  <rect x="1145" y="1020" width="180" height="28" fill="#8B7355" stroke="#333333" stroke-width="1" rx="2"/>
+  <text x="1190" y="1038" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Calculate</text>
+  
+  <!-- Return Policy Link -->
+  <text x="920" y="1080" font-family="Arial, sans-serif" font-size="12" fill="#8B7355" text-decoration="underline">Return Policy →</text>
+  
+  <!-- Annotation: Sidebar -->
+  <line x1="1370" y1="600" x2="1400" y2="600" stroke="#999999" stroke-width="1"/>
+  <text x="1410" y="590" font-family="Arial, sans-serif" font-size="12" fill="#666666">Sticky sidebar</text>
+  <text x="1410" y="605" font-family="Arial, sans-serif" font-size="12" fill="#666666">Always visible</text>
+  <text x="1410" y="620" font-family="Arial, sans-serif" font-size="12" fill="#666666">during scroll</text>
+  
+  <!-- BELOW GALLERY: Customer Reviews (Full Width) -->
+  <text x="80" y="1130" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333333">Customer Reviews</text>
+  
+  <text x="80" y="1165" font-family="Arial, sans-serif" font-size="28" fill="#FFB300">★★★★★</text>
+  <text x="220" y="1170" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333333">4.8</text>
+  <text x="270" y="1170" font-family="Arial, sans-serif" font-size="16" fill="#666666">(47 reviews)</text>
+  
+  <!-- Filter/Sort Bar -->
+  <rect x="80" y="1190" width="780" height="45" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <text x="95" y="1217" font-family="Arial, sans-serif" font-size="14" fill="#555555">Filter: With Photos ▾</text>
+  <text x="360" y="1217" font-family="Arial, sans-serif" font-size="14" fill="#555555">Verified Purchases</text>
+  <text x="600" y="1217" font-family="Arial, sans-serif" font-size="14" fill="#555555">Sort: Most Helpful ▾</text>
+  
+  <!-- Review Cards (Grid - 3 across) -->
+  <rect x="80" y="1255" width="230" height="320" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <rect x="90" y="1265" width="120" height="110" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <text x="120" y="1325" font-family="Arial, sans-serif" font-size="11" fill="#666666">[Photo]</text>
+  
+  <circle cx="110" cy="1395" r="20" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <text x="145" y="1395" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333333">Emily R.</text>
+  <text x="145" y="1410" font-family="Arial, sans-serif" font-size="11" fill="#666666">Verified</text>
+  
+  <text x="90" y="1435" font-family="Arial, sans-serif" font-size="14" fill="#FFB300">★★★★★</text>
+  
+  <text x="90" y="1460" font-family="Arial, sans-serif" font-size="11" fill="#333333">"Absolutely beautiful!</text>
+  <text x="90" y="1475" font-family="Arial, sans-serif" font-size="11" fill="#333333">The grain is gorgeous"</text>
+  
+  <text x="90" y="1555" font-family="Arial, sans-serif" font-size="9" fill="#999999">Dec 5, 2025</text>
+  
+  <rect x="330" y="1255" width="230" height="320" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <rect x="340" y="1265" width="120" height="110" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  
+  <rect x="580" y="1255" width="230" height="320" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <rect x="590" y="1265" width="120" height="110" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  
+  <!-- More from Sarah Chen -->
+  <text x="80" y="1640" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333333">More from Sarah Chen</text>
+  
+  <!-- Product Grid (4 across) -->
+  <rect x="80" y="1670" width="190" height="270" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <rect x="85" y="1675" width="180" height="180" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <text x="90" y="1875" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">Serving Board</text>
+  <text x="90" y="1895" font-family="Arial, sans-serif" font-size="12" fill="#666666">by Sarah Chen</text>
+  <text x="90" y="1925" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#8B7355">$95.00</text>
+  
+  <rect x="290" y="1670" width="190" height="270" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <rect x="295" y="1675" width="180" height="180" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  
+  <rect x="500" y="1670" width="190" height="270" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <rect x="505" y="1675" width="180" height="180" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  
+  <rect x="710" y="1670" width="190" height="270" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1" rx="4"/>
+  <rect x="715" y="1675" width="180" height="180" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="20" y="2350" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">SKETCH: Product Detail Page Desktop (1440px)</text>
+  <text x="20" y="2370" font-family="Arial, sans-serif" font-size="12" fill="#666666">ArtisanCrafts Capstone - Phase 04 Ideate</text>
+</svg>

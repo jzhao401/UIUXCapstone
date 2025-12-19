@@ -1,0 +1,116 @@
+<svg viewBox="0 0 1400 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .persona-name { font-family: 'Inter', sans-serif; font-size: 36px; font-weight: 700; fill: #1a1a1a; }
+      .persona-archetype { font-family: 'Inter', sans-serif; font-size: 18px; font-weight: 500; fill: #2d5a4e; }
+      .persona-subtitle { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 400; fill: #666666; }
+      .section-heading { font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 700; fill: #1a1a1a; text-transform: uppercase; letter-spacing: 1px; }
+      .body-text { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 400; fill: #333333; line-height: 1.6; }
+      .label-text { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600; fill: #666666; text-transform: uppercase; }
+      .value-text { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 400; fill: #1a1a1a; }
+      .quote-text { font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 400; fill: #2d5a4e; font-style: italic; }
+      .bullet-point { font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 400; fill: #333333; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1400" height="1000" fill="#f8f9fa"/>
+  
+  <!-- Main Card Container -->
+  <rect x="40" y="40" width="1320" height="920" fill="#ffffff" rx="12" stroke="#e0e0e0" stroke-width="2"/>
+  
+  <!-- Header Section with Photo Placeholder -->
+  <rect x="60" y="60" width="200" height="200" fill="#e8f4f0" rx="100"/>
+  <text x="160" y="165" text-anchor="middle" style="font-family: 'Inter', sans-serif; font-size: 48px; font-weight: 700; fill: #2d5a4e;">OC</text>
+  
+  <!-- Name and Title Section -->
+  <text x="290" y="110" class="persona-name">Olivia Carter</text>
+  <text x="290" y="145" class="persona-archetype">The Ethical Gift Buyer</text>
+  <text x="290" y="170" class="persona-subtitle">34 • Marketing Consultant • Portland, OR</text>
+  
+  <!-- Demographics Grid -->
+  <g transform="translate(290, 200)">
+    <text x="0" y="0" class="label-text">Income</text>
+    <text x="0" y="20" class="value-text">$75,000/year</text>
+    
+    <text x="180" y="0" class="label-text">Education</text>
+    <text x="180" y="20" class="value-text">Bachelor's Marketing</text>
+    
+    <text x="380" y="0" class="label-text">Household</text>
+    <text x="380" y="20" class="value-text">Lives with partner</text>
+    
+    <text x="580" y="0" class="label-text">Devices</text>
+    <text x="580" y="20" class="value-text">iPhone 14, MacBook Air</text>
+  </g>
+  
+  <!-- Summary Section -->
+  <rect x="60" y="300" width="1280" height="120" fill="#f8f9fa" rx="8"/>
+  <text x="90" y="330" class="section-heading">About Olivia</text>
+  <text x="90" y="360" class="body-text">
+    <tspan x="90" dy="0">Olivia is a values-driven consumer who has consciously shifted to buying less, but making every purchase</tspan>
+    <tspan x="90" dy="22">meaningful. She shops for handmade goods 2-3 times per month, primarily for thoughtful gifts and personal items</tspan>
+    <tspan x="90" dy="22">that align with her ethics. She discovers makers through Instagram, thoroughly researches before buying, and values</tspan>
+    <tspan x="90" dy="22">authentic maker stories and transparent practices. Mobile is her primary shopping device (70% of time).</tspan>
+  </text>
+  
+  <!-- Two Column Layout for Goals and Frustrations -->
+  <g transform="translate(60, 450)">
+    <!-- Goals Column -->
+    <rect x="0" y="0" width="620" height="240" fill="#e8f4ec" rx="8"/>
+    <text x="30" y="35" class="section-heading">🎯 Goals</text>
+    <text x="30" y="70" class="bullet-point">
+      <tspan x="30" dy="0">• Support independent makers with fair compensation</tspan>
+      <tspan x="30" dy="24">• Give unique, meaningful gifts that reflect care</tspan>
+      <tspan x="30" dy="24">• Purchase authentic handmade goods, not mass-produced fakes</tspan>
+      <tspan x="30" dy="24">• Connect emotionally with makers and their stories</tspan>
+      <tspan x="30" dy="24">• Shop according to personal values (sustainable, ethical)</tspan>
+      <tspan x="30" dy="24">• Make confident decisions with transparent information</tspan>
+      <tspan x="30" dy="24">• Become part of maker communities post-purchase</tspan>
+    </text>
+    
+    <!-- Frustrations Column -->
+    <rect x="660" y="0" width="620" height="240" fill="#f4e8e8" rx="8"/>
+    <text x="690" y="35" class="section-heading">⚠️ Frustrations</text>
+    <text x="690" y="70" class="bullet-point">
+      <tspan x="690" dy="0">• Inconsistent product photos make quality assessment hard</tspan>
+      <tspan x="690" dy="24">• Missing critical info (dimensions, materials, care instructions)</tspan>
+      <tspan x="690" dy="24">• Fake "handmade" claims require detective work to verify</tspan>
+      <tspan x="690" dy="24">• Unclear shipping timelines create stress for gift deadlines</tspan>
+      <tspan x="690" dy="24">• Surprise costs at checkout (shipping doubles price)</tspan>
+      <tspan x="690" dy="24">• Overwhelming product volume on large platforms</tspan>
+      <tspan x="690" dy="24">• Clunky mobile checkout causes cart abandonment</tspan>
+    </text>
+  </g>
+  
+  <!-- Motivations and Shopping Behavior Row -->
+  <g transform="translate(60, 720)">
+    <!-- Motivations Column -->
+    <rect x="0" y="0" width="620" height="180" fill="#fef3e8" rx="8"/>
+    <text x="30" y="35" class="section-heading">💡 Motivations</text>
+    <text x="30" y="70" class="bullet-point">
+      <tspan x="30" dy="0">• Human connection to makers and their creative journeys</tspan>
+      <tspan x="30" dy="24">• Values alignment through purchasing decisions</tspan>
+      <tspan x="30" dy="24">• Pride in supporting ethical, sustainable businesses</tspan>
+      <tspan x="30" dy="24">• Belonging to maker communities through engagement</tspan>
+      <tspan x="30" dy="24">• Quality and craftsmanship over mass-produced items</tspan>
+    </text>
+    
+    <!-- Shopping Behavior Column -->
+    <rect x="660" y="0" width="620" height="180" fill="#e8f0f4" rx="8"/>
+    <text x="690" y="35" class="section-heading">🛍️ Shopping Behavior</text>
+    <text x="690" y="70" class="bullet-point">
+      <tspan x="690" dy="0">• Discovers makers via Instagram hashtag searches</tspan>
+      <tspan x="690" dy="24">• Spends 20+ min researching before each purchase</tspan>
+      <tspan x="690" dy="24">• Reads all customer reviews, especially with photos</tspan>
+      <tspan x="690" dy="24">• Browses on iPhone 70% of time (commute, breaks)</tspan>
+      <tspan x="690" dy="24">• Follows makers on social media to verify authenticity</tspan>
+      <tspan x="690" dy="24">• Uses favorites/wishlists to save items for later</tspan>
+    </text>
+  </g>
+  
+  <!-- Quote Section -->
+  <rect x="60" y="930" width="1280" height="50" fill="#2d5a4e" rx="8"/>
+  <text x="700" y="962" text-anchor="middle" class="quote-text" style="fill: #ffffff;">
+    "I'm willing to pay more and wait longer, but I need to feel connected to the maker."
+  </text>
+</svg>

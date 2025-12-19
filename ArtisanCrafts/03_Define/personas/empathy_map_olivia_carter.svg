@@ -1,0 +1,119 @@
+<svg viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .empathy-title { font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 700; fill: #1a1a1a; }
+      .empathy-subtitle { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 500; fill: #666666; }
+      .section-title { font-family: 'Inter', sans-serif; font-size: 18px; font-weight: 600; fill: #2d5a4e; }
+      .empathy-text { font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 400; fill: #333333; line-height: 1.6; }
+      .quote-text { font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 400; fill: #333333; font-style: italic; }
+      .demographic-label { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 600; fill: #666666; text-transform: uppercase; letter-spacing: 0.5px; }
+      .demographic-value { font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 400; fill: #1a1a1a; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="900" fill="#f8f9fa"/>
+  
+  <!-- Header Section -->
+  <rect x="40" y="40" width="1120" height="120" fill="#ffffff" rx="8"/>
+  <text x="80" y="90" class="empathy-title">Empathy Map: Olivia Carter</text>
+  <text x="80" y="115" class="empathy-subtitle">Ethical Gift Buyer - Based on User Interview</text>
+  
+  <!-- Demographics Bar -->
+  <g transform="translate(80, 130)">
+    <text x="0" y="0" class="demographic-label">Age</text>
+    <text x="0" y="18" class="demographic-value">34</text>
+    
+    <text x="100" y="0" class="demographic-label">Location</text>
+    <text x="100" y="18" class="demographic-value">Portland, OR</text>
+    
+    <text x="280" y="0" class="demographic-label">Occupation</text>
+    <text x="280" y="18" class="demographic-value">Marketing Consultant</text>
+    
+    <text x="500" y="0" class="demographic-label">Shopping Freq</text>
+    <text x="500" y="18" class="demographic-value">2-3x per month</text>
+    
+    <text x="700" y="0" class="demographic-label">Devices</text>
+    <text x="700" y="18" class="demographic-value">iPhone, MacBook</text>
+    
+    <text x="920" y="0" class="demographic-label">Tech Savvy</text>
+    <text x="920" y="18" class="demographic-value">High</text>
+  </g>
+  
+  <!-- Main Grid Layout -->
+  
+  <!-- THINK Quadrant (Top Left) -->
+  <rect x="40" y="200" width="560" height="320" fill="#e8f4f0" rx="8"/>
+  <text x="70" y="235" class="section-title">🤔 THINK</text>
+  <text x="70" y="265" class="empathy-text">
+    <tspan x="70" dy="0">• "I buy less stuff overall, but it must be meaningful"</tspan>
+    <tspan x="70" dy="24">• Handmade purchases should support independent creators</tspan>
+    <tspan x="70" dy="24">• Wonders if products are truly handmade or dropshipped</tspan>
+    <tspan x="70" dy="24">• Questions if maker is fairly compensated by platform</tspan>
+    <tspan x="70" dy="24">• Considers whether price reflects quality and ethics</tspan>
+    <tspan x="70" dy="24">• Believes research prevents disappointing purchases</tspan>
+    <tspan x="70" dy="24">• Values community connection with makers</tspan>
+    <tspan x="70" dy="24">• Thinks 20 minutes vetting is worth it to avoid mistakes</tspan>
+    <tspan x="70" dy="24">• Prefers smaller curated platforms over large marketplaces</tspan>
+  </text>
+  
+  <!-- FEEL Quadrant (Top Right) -->
+  <rect x="620" y="200" width="560" height="320" fill="#fef3e8" rx="8"/>
+  <text x="650" y="235" class="section-title">❤️ FEEL</text>
+  <text x="650" y="265" class="empathy-text">
+    <tspan x="650" dy="0">• Excited discovering new makers on Instagram</tspan>
+    <tspan x="650" dy="24">• Satisfied when gift recipient loves thoughtful choice</tspan>
+    <tspan x="650" dy="24">• Frustrated by inconsistent product photos and info</tspan>
+    <tspan x="650" dy="24">• Skeptical of "handmade" claims without verification</tspan>
+    <tspan x="650" dy="24">• Stressed by unclear shipping timelines for gifts</tspan>
+    <tspan x="650" dy="24">• Proud supporting makers whose values align with hers</tspan>
+    <tspan x="650" dy="24">• Overwhelmed by too many options on large platforms</tspan>
+    <tspan x="650" dy="24">• Connected when seeing maker's face and studio</tspan>
+    <tspan x="650" dy="24">• Irritated by surprise shipping costs at checkout</tspan>
+  </text>
+  
+  <!-- SAY Quadrant (Middle Left) -->
+  <rect x="40" y="540" width="560" height="160" fill="#f0e8f4" rx="8"/>
+  <text x="70" y="575" class="section-title">💬 SAY</text>
+  <text x="70" y="605" class="quote-text">
+    <tspan x="70" dy="0">"I'd rather spend 20 minutes vetting a seller than waste</tspan>
+    <tspan x="70" dy="20">money on something disappointing or not actually handmade."</tspan>
+    <tspan x="70" dy="24">"The maker's story is one of the main reasons I shop handmade."</tspan>
+    <tspan x="70" dy="24">"I'm willing to pay more, but I need to feel the price is justified."</tspan>
+    <tspan x="70" dy="24">"If the checkout doesn't work well on mobile, I'll abandon my cart."</tspan>
+  </text>
+  
+  <!-- DO Quadrant (Middle Right) -->
+  <rect x="620" y="540" width="560" height="160" fill="#e8f0f4" rx="8"/>
+  <text x="650" y="575" class="section-title">👤 DO</text>
+  <text x="650" y="605" class="empathy-text">
+    <tspan x="650" dy="0">• Searches Instagram hashtags to discover new makers</tspan>
+    <tspan x="650" dy="24">• Reads detailed customer reviews before every purchase</tspan>
+    <tspan x="650" dy="24">• Checks maker's social media to verify authenticity</tspan>
+    <tspan x="650" dy="24">• Browses on iPhone during commute and lunch breaks</tspan>
+    <tspan x="650" dy="24">• Saves items to favorites/wishlists for future consideration</tspan>
+    <tspan x="650" dy="24">• Follows makers post-purchase to stay updated</tspan>
+  </text>
+  
+  <!-- PAIN POINTS (Bottom Left) -->
+  <rect x="40" y="720" width="560" height="140" fill="#f4e8e8" rx="8"/>
+  <text x="70" y="755" class="section-title">⚠️ PAIN POINTS</text>
+  <text x="70" y="785" class="empathy-text">
+    <tspan x="70" dy="0">• Inconsistent product photos make quality assessment difficult</tspan>
+    <tspan x="70" dy="24">• Missing product specs (dimensions, materials, care info)</tspan>
+    <tspan x="70" dy="24">• Unclear shipping timelines create stress for gift deadlines</tspan>
+    <tspan x="70" dy="24">• Surprise costs at checkout (shipping doubles price)</tspan>
+    <tspan x="70" dy="24">• Fake "handmade" claims require detective work to verify</tspan>
+  </text>
+  
+  <!-- GOALS (Bottom Right) -->
+  <rect x="620" y="720" width="560" height="140" fill="#e8f4ec" rx="8"/>
+  <text x="650" y="755" class="section-title">🎯 GOALS</text>
+  <text x="650" y="785" class="empathy-text">
+    <tspan x="650" dy="0">• Support independent makers with ethical practices</tspan>
+    <tspan x="650" dy="24">• Give meaningful gifts that show care and thoughtfulness</tspan>
+    <tspan x="650" dy="24">• Buy authentic handmade goods, not mass-produced fakes</tspan>
+    <tspan x="650" dy="24">• Feel connected to makers and their creative stories</tspan>
+    <tspan x="650" dy="24">• Make confident purchases with transparent information</tspan>
+  </text>
+</svg>

@@ -1,0 +1,444 @@
+<svg viewBox="0 0 2400 1400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .journey-title { font-family: 'Inter', sans-serif; font-size: 32px; font-weight: 700; fill: #1a1a1a; }
+      .journey-subtitle { font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 400; fill: #666666; }
+      .phase-title { font-family: 'Inter', sans-serif; font-size: 18px; font-weight: 700; fill: #2d5a4e; }
+      .section-label { font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 600; fill: #666666; text-transform: uppercase; }
+      .content-text { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 400; fill: #333333; line-height: 1.4; }
+      .emotion-label { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; fill: #1a1a1a; }
+      .quote-text { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 400; fill: #2d5a4e; font-style: italic; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="2400" height="1400" fill="#f8f9fa"/>
+  
+  <!-- Header -->
+  <rect x="40" y="40" width="2320" height="100" fill="#ffffff" rx="8"/>
+  <text x="80" y="85" class="journey-title">User Journey Map: Olivia Carter</text>
+  <text x="80" y="115" class="journey-subtitle">Scenario: Purchasing handmade cutting board as housewarming gift | Timeline: 10 days</text>
+  
+  <!-- Emotional Curve Graph -->
+  <g transform="translate(80, 180)">
+    <text x="0" y="0" class="section-label">Emotional Journey</text>
+    
+    <!-- Y-axis labels -->
+    <text x="-30" y="35" class="content-text" text-anchor="end">+5</text>
+    <text x="-30" y="65" class="content-text" text-anchor="end">+3</text>
+    <text x="-30" y="95" class="content-text" text-anchor="end">0</text>
+    <text x="-30" y="125" class="content-text" text-anchor="end">-3</text>
+    
+    <!-- Grid lines -->
+    <line x1="0" y1="95" x2="2200" y2="95" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4"/>
+    <line x1="0" y1="65" x2="2200" y2="65" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4"/>
+    <line x1="0" y1="35" x2="2200" y2="35" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4"/>
+    
+    <!-- Emotional curve path -->
+    <path d="M 0 65 L 314 65 L 628 95 L 942 55 L 1256 45 L 1570 95 L 1884 25" 
+          fill="none" stroke="#2d5a4e" stroke-width="3"/>
+    
+    <!-- Data points -->
+    <circle cx="0" cy="65" r="6" fill="#2d5a4e"/>
+    <circle cx="314" cy="65" r="6" fill="#2d5a4e"/>
+    <circle cx="628" cy="95" r="6" fill="#2d5a4e"/>
+    <circle cx="942" cy="55" r="6" fill="#2d5a4e"/>
+    <circle cx="1256" cy="45" r="6" fill="#2d5a4e"/>
+    <circle cx="1570" cy="95" r="6" fill="#f59e0b"/>
+    <circle cx="1884" cy="25" r="6" fill="#10b981"/>
+    
+    <!-- Emotion labels -->
+    <text x="0" y="145" class="emotion-label" text-anchor="middle">😊 +2</text>
+    <text x="314" y="145" class="emotion-label" text-anchor="middle">😍 +3</text>
+    <text x="628" y="145" class="emotion-label" text-anchor="middle">🤔 +1</text>
+    <text x="942" y="145" class="emotion-label" text-anchor="middle">😊 +4</text>
+    <text x="1256" y="145" class="emotion-label" text-anchor="middle">😌 +4</text>
+    <text x="1570" y="145" class="emotion-label" text-anchor="middle">😰 +2</text>
+    <text x="1884" y="145" class="emotion-label" text-anchor="middle">🎉 +5</text>
+  </g>
+  
+  <!-- Phase columns -->
+  <g transform="translate(40, 400)">
+    
+    <!-- Phase 1: AWARENESS -->
+    <rect x="0" y="0" width="310" height="900" fill="#e8f4f0" rx="8"/>
+    <text x="155" y="35" class="phase-title" text-anchor="middle">1. AWARENESS</text>
+    <text x="155" y="55" class="content-text" text-anchor="middle">Day 0 | 5 min</text>
+    
+    <text x="20" y="90" class="section-label">ACTIONS</text>
+    <text x="20" y="110" class="content-text">
+      <tspan x="20" dy="0">• Friend mentions moving</tspan>
+      <tspan x="20" dy="16">• Decides on housewarming gift</tspan>
+      <tspan x="20" dy="16">• Thinks about kitchen item</tspan>
+      <tspan x="20" dy="16">• Plans to search this weekend</tspan>
+    </text>
+    
+    <text x="20" y="200" class="section-label">THOUGHTS</text>
+    <text x="20" y="220" class="content-text">
+      <tspan x="20" dy="0">"I want something unique"</tspan>
+      <tspan x="20" dy="16">"Should buy handmade"</tspan>
+      <tspan x="20" dy="16">"Have 3 weeks, plenty of time"</tspan>
+    </text>
+    
+    <text x="20" y="300" class="section-label">⚠️ PAIN POINTS</text>
+    <text x="20" y="320" class="content-text">
+      <tspan x="20" dy="0">• None yet</tspan>
+    </text>
+    
+    <text x="20" y="370" class="section-label">🎯 OPPORTUNITIES</text>
+    <text x="20" y="390" class="content-text">
+      <tspan x="20" dy="0">• Gift reminder service</tspan>
+      <tspan x="20" dy="16">• Occasion-based emails</tspan>
+    </text>
+    
+    <text x="20" y="450" class="section-label">TOUCHPOINTS</text>
+    <text x="20" y="470" class="content-text">
+      <tspan x="20" dy="0">• Phone call with friend</tspan>
+    </text>
+    
+    <rect x="15" y="520" width="280" height="60" fill="#ffffff" rx="4"/>
+    <text x="155" y="545" class="quote-text" text-anchor="middle">
+      <tspan x="155" dy="0">"I want something unique</tspan>
+      <tspan x="155" dy="14">that shows I know her well"</tspan>
+    </text>
+    
+    <!-- Phase 2: DISCOVERY -->
+    <rect x="330" y="0" width="310" height="900" fill="#e8f0f4" rx="8"/>
+    <text x="485" y="35" class="phase-title" text-anchor="middle">2. DISCOVERY</text>
+    <text x="485" y="55" class="content-text" text-anchor="middle">Day 4 | 20 min</text>
+    
+    <text x="350" y="90" class="section-label">ACTIONS</text>
+    <text x="350" y="110" class="content-text">
+      <tspan x="350" dy="0">• Opens Instagram on iPhone</tspan>
+      <tspan x="350" dy="16">• Searches #handmadecuttingboard</tspan>
+      <tspan x="350" dy="16">• Scrolls through 50+ posts</tspan>
+      <tspan x="350" dy="16">• Finds WoodworksNW</tspan>
+      <tspan x="350" dy="16">• Reviews maker's Instagram</tspan>
+      <tspan x="350" dy="16">• Clicks link to website</tspan>
+    </text>
+    
+    <text x="350" y="220" class="section-label">THOUGHTS</text>
+    <text x="350" y="240" class="content-text">
+      <tspan x="350" dy="0">"So many options!"</tspan>
+      <tspan x="350" dy="16">"This walnut board is beautiful"</tspan>
+      <tspan x="350" dy="16">"Instagram shows real workshop"</tspan>
+      <tspan x="350" dy="16">"Website looks professional"</tspan>
+    </text>
+    
+    <text x="350" y="340" class="section-label">⚠️ PAIN POINTS</text>
+    <text x="350" y="360" class="content-text">
+      <tspan x="350" dy="0">• Overwhelming volume (1000+ posts)</tspan>
+      <tspan x="350" dy="16">• Must verify authenticity manually</tspan>
+      <tspan x="350" dy="16">• 20 min just to find one option</tspan>
+    </text>
+    
+    <text x="350" y="440" class="section-label">🎯 OPPORTUNITIES</text>
+    <text x="350" y="460" class="content-text">
+      <tspan x="350" dy="0">• Curated maker directory</tspan>
+      <tspan x="350" dy="16">• Verified maker badges</tspan>
+      <tspan x="350" dy="16">• Gift guide feature</tspan>
+      <tspan x="350" dy="16">• Instagram integration on site</tspan>
+    </text>
+    
+    <text x="350" y="560" class="section-label">TOUCHPOINTS</text>
+    <text x="350" y="580" class="content-text">
+      <tspan x="350" dy="0">• Instagram (discovery)</tspan>
+      <tspan x="350" dy="16">• Maker's website</tspan>
+      <tspan x="350" dy="16">• Mobile browser</tspan>
+    </text>
+    
+    <rect x="345" y="640" width="280" height="60" fill="#ffffff" rx="4"/>
+    <text x="485" y="665" class="quote-text" text-anchor="middle">
+      <tspan x="485" dy="0">"I discover most makers on</tspan>
+      <tspan x="485" dy="14">Instagram these days"</tspan>
+    </text>
+    
+    <!-- Phase 3: RESEARCH -->
+    <rect x="660" y="0" width="310" height="900" fill="#f0e8f4" rx="8"/>
+    <text x="815" y="35" class="phase-title" text-anchor="middle">3. RESEARCH</text>
+    <text x="815" y="55" class="content-text" text-anchor="middle">Day 4 | 20 min</text>
+    
+    <text x="680" y="90" class="section-label">ACTIONS</text>
+    <text x="680" y="110" class="content-text">
+      <tspan x="680" dy="0">• Views 20 product listings</tspan>
+      <tspan x="680" dy="16">• Zooms in on photos</tspan>
+      <tspan x="680" dy="16">• Reads maker's origin story</tspan>
+      <tspan x="680" dy="16">• Reviews 150+ customer reviews</tspan>
+      <tspan x="680" dy="16">• Opens 10 review photos</tspan>
+      <tspan x="680" dy="16">• Returns to Instagram for validation</tspan>
+      <tspan x="680" dy="16">• Googles maker (no red flags)</tspan>
+      <tspan x="680" dy="16">• Compares prices to Etsy</tspan>
+    </text>
+    
+    <text x="680" y="260" class="section-label">THOUGHTS</text>
+    <text x="680" y="280" class="content-text">
+      <tspan x="680" dy="0">"Photos look authentic"</tspan>
+      <tspan x="680" dy="16">"Love the grandfather story"</tspan>
+      <tspan x="680" dy="16">"Reviews are detailed and real"</tspan>
+      <tspan x="680" dy="16">"Price is fair for quality"</tspan>
+      <tspan x="680" dy="16">"No red flags - seems legit"</tspan>
+    </text>
+    
+    <text x="680" y="390" class="section-label">⚠️ PAIN POINTS</text>
+    <text x="680" y="410" class="content-text">
+      <tspan x="680" dy="0">• 20 min detective work required</tspan>
+      <tspan x="680" dy="16">• Jumping between platforms</tspan>
+      <tspan x="680" dy="16">• Some specs missing</tspan>
+      <tspan x="680" dy="16">• Lingering doubts about authenticity</tspan>
+    </text>
+    
+    <text x="680" y="500" class="section-label">🎯 OPPORTUNITIES</text>
+    <text x="680" y="520" class="content-text">
+      <tspan x="680" dy="0">• Comprehensive product specs</tspan>
+      <tspan x="680" dy="16">• Verified artisan badge</tspan>
+      <tspan x="680" dy="16">• Process verification video</tspan>
+      <tspan x="680" dy="16">• Trust dashboard display</tspan>
+    </text>
+    
+    <text x="680" y="610" class="section-label">TOUCHPOINTS</text>
+    <text x="680" y="630" class="content-text">
+      <tspan x="680" dy="0">• Product pages</tspan>
+      <tspan x="680" dy="16">• Maker profile</tspan>
+      <tspan x="680" dy="16">• Customer reviews</tspan>
+      <tspan x="680" dy="16">• Instagram</tspan>
+      <tspan x="680" dy="16">• Google search</tspan>
+    </text>
+    
+    <rect x="675" y="710" width="280" height="60" fill="#ffffff" rx="4"/>
+    <text x="815" y="735" class="quote-text" text-anchor="middle">
+      <tspan x="815" dy="0">"I'd rather spend 20 minutes vetting</tspan>
+      <tspan x="815" dy="14">than waste money on something fake"</tspan>
+    </text>
+    
+    <!-- Phase 4: CONSIDERATION -->
+    <rect x="990" y="0" width="310" height="900" fill="#fef3e8" rx="8"/>
+    <text x="1145" y="35" class="phase-title" text-anchor="middle">4. CONSIDERATION</text>
+    <text x="1145" y="55" class="content-text" text-anchor="middle">Day 4 | 5 min</text>
+    
+    <text x="1010" y="90" class="section-label">ACTIONS</text>
+    <text x="1010" y="110" class="content-text">
+      <tspan x="1010" dy="0">• Chooses medium walnut board</tspan>
+      <tspan x="1010" dy="16">• Checks shipping (7-10 days)</tspan>
+      <tspan x="1010" dy="16">• Calculates delivery date</tspan>
+      <tspan x="1010" dy="16">• Adds gift wrapping ($5)</tspan>
+      <tspan x="1010" dy="16">• Reads return policy</tspan>
+      <tspan x="1010" dy="16">• Adds to cart</tspan>
+      <tspan x="1010" dy="16">• Decides to buy now</tspan>
+    </text>
+    
+    <text x="1010" y="240" class="section-label">THOUGHTS</text>
+    <text x="1010" y="260" class="content-text">
+      <tspan x="1010" dy="0">"Perfect size for her kitchen"</tspan>
+      <tspan x="1010" dy="16">"Timeline gives me buffer"</tspan>
+      <tspan x="1010" dy="16">"Gift wrap worth $5"</tspan>
+      <tspan x="1010" dy="16">"Good return policy"</tspan>
+      <tspan x="1010" dy="16">"I feel good about this"</tspan>
+    </text>
+    
+    <text x="1010" y="360" class="section-label">⚠️ PAIN POINTS</text>
+    <text x="1010" y="380" class="content-text">
+      <tspan x="1010" dy="0">• "Should arrive" not guaranteed</tspan>
+      <tspan x="1010" dy="16">• Wish gift wrap was free</tspan>
+    </text>
+    
+    <text x="1010" y="430" class="section-label">🎯 OPPORTUNITIES</text>
+    <text x="1010" y="450" class="content-text">
+      <tspan x="1010" dy="0">• Delivery date guarantee</tspan>
+      <tspan x="1010" dy="16">• Gift services bundled free</tspan>
+      <tspan x="1010" dy="16">• Visual timeline calendar</tspan>
+      <tspan x="1010" dy="16">• Fast shipping alternatives</tspan>
+    </text>
+    
+    <text x="1010" y="540" class="section-label">TOUCHPOINTS</text>
+    <text x="1010" y="560" class="content-text">
+      <tspan x="1010" dy="0">• Cart page</tspan>
+      <tspan x="1010" dy="16">• Shipping calculator</tspan>
+      <tspan x="1010" dy="16">• Gift options</tspan>
+    </text>
+    
+    <rect x="1005" y="620" width="280" height="60" fill="#ffffff" rx="4"/>
+    <text x="1145" y="645" class="quote-text" text-anchor="middle">
+      <tspan x="1145" dy="0">"Shipping time was a big factor—</tspan>
+      <tspan x="1145" dy="14">I needed it to arrive on time"</tspan>
+    </text>
+    
+    <!-- Phase 5: PURCHASE -->
+    <rect x="1320" y="0" width="310" height="900" fill="#e8f4ec" rx="8"/>
+    <text x="1475" y="35" class="phase-title" text-anchor="middle">5. PURCHASE</text>
+    <text x="1475" y="55" class="content-text" text-anchor="middle">Day 4 | 3 min</text>
+    
+    <text x="1340" y="90" class="section-label">ACTIONS</text>
+    <text x="1340" y="110" class="content-text">
+      <tspan x="1340" dy="0">• Clicks checkout</tspan>
+      <tspan x="1340" dy="16">• Chooses guest checkout</tspan>
+      <tspan x="1340" dy="16">• Enters friend's address (ship to)</tspan>
+      <tspan x="1340" dy="16">• Auto-fill populates info</tspan>
+      <tspan x="1340" dy="16">• Writes gift note</tspan>
+      <tspan x="1340" dy="16">• Uses Apple Pay</tspan>
+      <tspan x="1340" dy="16">• Reviews total ($98)</tspan>
+      <tspan x="1340" dy="16">• Completes order</tspan>
+      <tspan x="1340" dy="16">• Gets confirmation email</tspan>
+    </text>
+    
+    <text x="1340" y="270" class="section-label">THOUGHTS</text>
+    <text x="1340" y="290" class="content-text">
+      <tspan x="1340" dy="0">"Great, no account needed"</tspan>
+      <tspan x="1340" dy="16">"Apple Pay makes this easy"</tspan>
+      <tspan x="1340" dy="16">"Can see total before paying"</tspan>
+      <tspan x="1340" dy="16">"Done! That was painless"</tspan>
+    </text>
+    
+    <text x="1340" y="370" class="section-label">⚠️ PAIN POINTS</text>
+    <text x="1340" y="390" class="content-text">
+      <tspan x="1340" dy="0">• $8 shipping surprise at checkout</tspan>
+      <tspan x="1340" dy="16">• Would prefer upfront cost</tspan>
+    </text>
+    
+    <text x="1340" y="440" class="section-label">🎯 OPPORTUNITIES</text>
+    <text x="1340" y="460" class="content-text">
+      <tspan x="1340" dy="0">• Show shipping on product page</tspan>
+      <tspan x="1340" dy="16">• One-page mobile checkout</tspan>
+      <tspan x="1340" dy="16">• Progress indicator</tspan>
+      <tspan x="1340" dy="16">• Sticky order summary</tspan>
+    </text>
+    
+    <text x="1340" y="550" class="section-label">TOUCHPOINTS</text>
+    <text x="1340" y="570" class="content-text">
+      <tspan x="1340" dy="0">• Checkout page (mobile)</tspan>
+      <tspan x="1340" dy="16">• Apple Pay</tspan>
+      <tspan x="1340" dy="16">• Confirmation email</tspan>
+    </text>
+    
+    <rect x="1335" y="630" width="280" height="60" fill="#ffffff" rx="4"/>
+    <text x="1475" y="655" class="quote-text" text-anchor="middle">
+      <tspan x="1475" dy="0">"If mobile checkout doesn't work,</tspan>
+      <tspan x="1475" dy="14">I'll abandon my cart"</tspan>
+    </text>
+    
+    <!-- Phase 6: ANTICIPATION -->
+    <rect x="1650" y="0" width="310" height="900" fill="#f4e8e8" rx="8"/>
+    <text x="1805" y="35" class="phase-title" text-anchor="middle">6. ANTICIPATION</text>
+    <text x="1805" y="55" class="content-text" text-anchor="middle">Day 4-10 | 7 days</text>
+    
+    <text x="1670" y="90" class="section-label">ACTIONS</text>
+    <text x="1670" y="110" class="content-text">
+      <tspan x="1670" dy="0">• Day 4: Order confirmation</tspan>
+      <tspan x="1670" dy="16">• Day 6: Checks for ship notice</tspan>
+      <tspan x="1670" dy="16">• Day 7: "Order shipped!" email</tspan>
+      <tspan x="1670" dy="16">• Day 7: Clicks tracking link</tspan>
+      <tspan x="1670" dy="16">• Day 9: Package out for delivery</tspan>
+      <tspan x="1670" dy="16">• Day 10: Delivery confirmation</tspan>
+      <tspan x="1670" dy="16">• Day 10: Friend texts photo</tspan>
+    </text>
+    
+    <text x="1670" y="250" class="section-label">THOUGHTS</text>
+    <text x="1670" y="270" class="content-text">
+      <tspan x="1670" dy="0">"Hope it ships soon"</tspan>
+      <tspan x="1670" dy="16">"Great, shipped in 2 days!"</tspan>
+      <tspan x="1670" dy="16">"Arrives Friday, perfect"</tspan>
+      <tspan x="1670" dy="16">"So excited for her reaction"</tspan>
+      <tspan x="1670" dy="16">"She loved it!"</tspan>
+    </text>
+    
+    <text x="1670" y="370" class="section-label">⚠️ PAIN POINTS</text>
+    <text x="1670" y="390" class="content-text">
+      <tspan x="1670" dy="0">• 2-day gap felt long (Day 4-7)</tspan>
+      <tspan x="1670" dy="16">• Obsessively checking tracking</tspan>
+      <tspan x="1670" dy="16">• No proactive updates</tspan>
+    </text>
+    
+    <text x="1670" y="460" class="section-label">🎯 OPPORTUNITIES</text>
+    <text x="1670" y="480" class="content-text">
+      <tspan x="1670" dy="0">• "Order being made" update</tspan>
+      <tspan x="1670" dy="16">• SMS tracking alerts</tspan>
+      <tspan x="1670" dy="16">• Maker progress photos</tspan>
+      <tspan x="1670" dy="16">• Delivery guarantee messaging</tspan>
+    </text>
+    
+    <text x="1670" y="570" class="section-label">TOUCHPOINTS</text>
+    <text x="1670" y="590" class="content-text">
+      <tspan x="1670" dy="0">• Order confirmation email</tspan>
+      <tspan x="1670" dy="16">• Shipping notification</tspan>
+      <tspan x="1670" dy="16">• Tracking link</tspan>
+      <tspan x="1670" dy="16">• Delivery confirmation</tspan>
+      <tspan x="1670" dy="16">• Package arrival</tspan>
+    </text>
+    
+    <rect x="1665" y="670" width="280" height="60" fill="#ffffff" rx="4"/>
+    <text x="1805" y="695" class="quote-text" text-anchor="middle">
+      <tspan x="1805" dy="0">"Arrived exactly when they said,</tspan>
+      <tspan x="1805" dy="14">beautifully packaged"</tspan>
+    </text>
+    
+    <!-- Phase 7: RECEIPT -->
+    <rect x="1980" y="0" width="380" height="900" fill="#e8f4f0" rx="8"/>
+    <text x="2170" y="35" class="phase-title" text-anchor="middle">7. RECEIPT & REFLECTION</text>
+    <text x="2170" y="55" class="content-text" text-anchor="middle">Day 10-14 | Follow-up</text>
+    
+    <text x="2000" y="90" class="section-label">ACTIONS</text>
+    <text x="2000" y="110" class="content-text">
+      <tspan x="2000" dy="0">• Day 10: Friend opens via FaceTime</tspan>
+      <tspan x="2000" dy="16">• Reads handwritten note from maker</tspan>
+      <tspan x="2000" dy="16">• Friend admires quality</tspan>
+      <tspan x="2000" dy="16">• Olivia explains maker story</tspan>
+      <tspan x="2000" dy="16">• Friend posts photo to Instagram</tspan>
+      <tspan x="2000" dy="16">• Day 12: Olivia follows maker</tspan>
+      <tspan x="2000" dy="16">• Day 12: Writes 5-star review</tspan>
+      <tspan x="2000" dy="16">• Day 14: Recommends to coworker</tspan>
+    </text>
+    
+    <text x="2000" y="270" class="section-label">THOUGHTS</text>
+    <text x="2000" y="290" class="content-text">
+      <tspan x="2000" dy="0">"Packaging is beautiful!"</tspan>
+      <tspan x="2000" dy="16">"Handwritten note is so nice"</tspan>
+      <tspan x="2000" dy="16">"Quality exceeds expectations"</tspan>
+      <tspan x="2000" dy="16">"Great purchase - would buy again"</tspan>
+      <tspan x="2000" dy="16">"Want to support and share"</tspan>
+    </text>
+    
+    <text x="2000" y="390" class="section-label">⚠️ PAIN POINTS</text>
+    <text x="2000" y="410" class="content-text">
+      <tspan x="2000" dy="0">• None - exceeded expectations</tspan>
+    </text>
+    
+    <text x="2000" y="450" class="section-label">🎯 OPPORTUNITIES</text>
+    <text x="2000" y="470" class="content-text">
+      <tspan x="2000" dy="0">• "Follow maker" prompt post-purchase</tspan>
+      <tspan x="2000" dy="16">• Review request after delivery</tspan>
+      <tspan x="2000" dy="16">• Referral program ($10 off)</tspan>
+      <tspan x="2000" dy="16">• Maker community/newsletter</tspan>
+      <tspan x="2000" dy="16">• Repeat purchase incentive</tspan>
+      <tspan x="2000" dy="16">• Social sharing buttons</tspan>
+    </text>
+    
+    <text x="2000" y="610" class="section-label">TOUCHPOINTS</text>
+    <text x="2000" y="630" class="content-text">
+      <tspan x="2000" dy="0">• Product packaging</tspan>
+      <tspan x="2000" dy="16">• Handwritten note</tspan>
+      <tspan x="2000" dy="16">• Physical product</tspan>
+      <tspan x="2000" dy="16">• Instagram (follow)</tspan>
+      <tspan x="2000" dy="16">• Review platform</tspan>
+      <tspan x="2000" dy="16">• Word-of-mouth</tspan>
+    </text>
+    
+    <rect x="2000" y="730" width="340" height="60" fill="#ffffff" rx="4"/>
+    <text x="2170" y="755" class="quote-text" text-anchor="middle">
+      <tspan x="2170" dy="0">"She was SO excited. It felt really good</tspan>
+      <tspan x="2170" dy="14">to give her something unique and meaningful"</tspan>
+    </text>
+    
+    <rect x="2000" y="810" width="340" height="70" fill="#10b981" rx="4"/>
+    <text x="2170" y="840" style="font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 700; fill: #ffffff; text-anchor: middle;">
+      <tspan x="2170" dy="0">OUTCOME: SUCCESS</tspan>
+    </text>
+    <text x="2170" y="865" style="font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 400; fill: #ffffff; text-anchor: middle;">
+      <tspan x="2170" dy="0">Repeat customer potential</tspan>
+    </text>
+  </g>
+  
+  <!-- Footer -->
+  <rect x="40" y="1320" width="2320" height="60" fill="#2d5a4e" rx="8"/>
+  <text x="1200" y="1355" style="font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; fill: #ffffff; text-anchor: middle;">
+    Key Insight: Trust verification (20 min) and mobile checkout friction are critical pain points. Handwritten note and quality delivery create advocacy.
+  </text>
+</svg>

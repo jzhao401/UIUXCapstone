@@ -1,0 +1,217 @@
+<svg width="1440" height="2800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1440" height="2800" fill="#FFFFFF"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="1440" height="80" fill="#F5F5F5" stroke="#333333" stroke-width="2"/>
+  <text x="80" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333333">ArtisanCrafts</text>
+  <text x="400" y="50" font-family="Arial, sans-serif" font-size="16" fill="#555555">Browse by Maker</text>
+  <text x="600" y="50" font-family="Arial, sans-serif" font-size="16" fill="#555555">Shop by Category ▾</text>
+  <text x="820" y="50" font-family="Arial, sans-serif" font-size="16" fill="#555555">Gift Guides</text>
+  <rect x="1000" y="30" width="250" height="35" fill="#FFFFFF" stroke="#999999" stroke-width="1" rx="4"/>
+  <text x="1015" y="53" font-family="Arial, sans-serif" font-size="14" fill="#999999">Search products, makers...</text>
+  <text x="1280" y="52" font-family="Arial, sans-serif" font-size="20" fill="#555555">🛒</text>
+  <text x="1330" y="52" font-family="Arial, sans-serif" font-size="20" fill="#555555">👤</text>
+  
+  <!-- Hero: Maker Spotlight (Full Width) -->
+  <rect x="80" y="120" width="1280" height="450" fill="#E8E8E8" stroke="#333333" stroke-width="2"/>
+  
+  <!-- Hero Left: Maker Image -->
+  <rect x="100" y="140" width="550" height="410" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <text x="300" y="360" font-family="Arial, sans-serif" font-size="20" fill="#666666">[Maker in Workshop Photo]</text>
+  
+  <!-- Hero Right: Story + CTA -->
+  <text x="700" y="200" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#333333">Meet Sarah Chen</text>
+  <text x="700" y="235" font-family="Arial, sans-serif" font-size="14" fill="#555555">Wood Worker • Portland, OR</text>
+  
+  <text x="700" y="285" font-family="Arial, sans-serif" font-size="16" fill="#333333">Creating beautiful cutting boards and serving pieces</text>
+  <text x="700" y="310" font-family="Arial, sans-serif" font-size="16" fill="#333333">from sustainably sourced Oregon walnut. Each piece</text>
+  <text x="700" y="335" font-family="Arial, sans-serif" font-size="16" fill="#333333">is hand-finished with food-safe mineral oil and reflects</text>
+  <text x="700" y="360" font-family="Arial, sans-serif" font-size="16" fill="#333333">the natural beauty of Pacific Northwest wood.</text>
+  
+  <rect x="700" y="400" width="220" height="50" fill="#8B7355" stroke="#333333" stroke-width="2" rx="4"/>
+  <text x="740" y="432" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">Shop Sarah's Work</text>
+  
+  <rect x="940" y="400" width="180" height="50" fill="#FFFFFF" stroke="#8B7355" stroke-width="2" rx="4"/>
+  <text x="970" y="432" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#8B7355">Meet the Maker</text>
+  
+  <!-- Annotation: Hero -->
+  <line x1="1380" y1="200" x2="1350" y2="200" stroke="#999999" stroke-width="1"/>
+  <text x="1390" y="180" font-family="Arial, sans-serif" font-size="12" fill="#666666">Larger image</text>
+  <text x="1390" y="195" font-family="Arial, sans-serif" font-size="12" fill="#666666">More story text</text>
+  <text x="1390" y="210" font-family="Arial, sans-serif" font-size="12" fill="#666666">Dual CTAs</text>
+  
+  <!-- Trust Signals Bar -->
+  <rect x="80" y="600" width="1280" height="70" fill="#F0F8F0" stroke="#4CAF50" stroke-width="2"/>
+  <text x="280" y="630" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2E7D32">✓ 100% Authentic Handmade</text>
+  <text x="280" y="650" font-family="Arial, sans-serif" font-size="13" fill="#2E7D32">Every item crafted by verified artisans</text>
+  
+  <text x="650" y="630" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2E7D32">✓ Verified Artisans</text>
+  <text x="650" y="650" font-family="Arial, sans-serif" font-size="13" fill="#2E7D32">Real makers, real stories</text>
+  
+  <text x="980" y="630" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2E7D32">✓ Direct Maker Support</text>
+  <text x="980" y="650" font-family="Arial, sans-serif" font-size="13" fill="#2E7D32">Your purchase goes to artisans</text>
+  
+  <!-- Primary CTAs (Side by Side) -->
+  <rect x="280" y="710" width="420" height="60" fill="#8B7355" stroke="#333333" stroke-width="2" rx="4"/>
+  <text x="410" y="748" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">Browse by Maker</text>
+  
+  <rect x="740" y="710" width="420" height="60" fill="#FFFFFF" stroke="#8B7355" stroke-width="2" rx="4"/>
+  <text x="860" y="748" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#8B7355">Shop by Category</text>
+  
+  <!-- Annotation: CTAs -->
+  <line x1="1380" y1="740" x2="1170" y2="740" stroke="#999999" stroke-width="1"/>
+  <text x="1390" y="730" font-family="Arial, sans-serif" font-size="12" fill="#666666">Equal prominence</text>
+  <text x="1390" y="745" font-family="Arial, sans-serif" font-size="12" fill="#666666">Maker-first vs.</text>
+  <text x="1390" y="760" font-family="Arial, sans-serif" font-size="12" fill="#666666">Category paths</text>
+  
+  <!-- Gift Guides Section -->
+  <text x="80" y="840" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#333333">Shop by Occasion</text>
+  
+  <!-- Gift Guide Tiles (All Visible on Desktop) -->
+  <rect x="80" y="870" width="230" height="180" fill="#E8E8E8" stroke="#333333" stroke-width="2" rx="4"/>
+  <rect x="90" y="880" width="210" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <text x="150" y="945" font-family="Arial, sans-serif" font-size="14" fill="#666666">[Image]</text>
+  <text x="140" y="1022" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Birthday Gifts</text>
+  
+  <rect x="330" y="870" width="230" height="180" fill="#E8E8E8" stroke="#333333" stroke-width="2" rx="4"/>
+  <rect x="340" y="880" width="210" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <text x="390" y="1022" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Housewarming</text>
+  
+  <rect x="580" y="870" width="230" height="180" fill="#E8E8E8" stroke="#333333" stroke-width="2" rx="4"/>
+  <rect x="590" y="880" width="210" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <text x="645" y="1022" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Wedding Gifts</text>
+  
+  <rect x="830" y="870" width="230" height="180" fill="#E8E8E8" stroke="#333333" stroke-width="2" rx="4"/>
+  <rect x="840" y="880" width="210" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <text x="890" y="1022" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Self-Care Gifts</text>
+  
+  <rect x="1080" y="870" width="230" height="180" fill="#E8E8E8" stroke="#333333" stroke-width="2" rx="4"/>
+  <rect x="1090" y="880" width="210" height="120" fill="#D0D0D0" stroke="#666666" stroke-width="1"/>
+  <text x="1135" y="1022" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Holiday Gifts</text>
+  
+  <!-- Annotation: Gift Guides -->
+  <line x1="1380" y1="960" x2="1320" y2="960" stroke="#999999" stroke-width="1"/>
+  <text x="1390" y="950" font-family="Arial, sans-serif" font-size="12" fill="#666666">All visible</text>
+  <text x="1390" y="965" font-family="Arial, sans-serif" font-size="12" fill="#666666">No scroll</text>
+  <text x="1390" y="980" font-family="Arial, sans-serif" font-size="12" fill="#666666">230x180px tiles</text>
+  
+  <!-- Featured Products Section -->
+  <text x="80" y="1120" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#333333">Featured Handmade</text>
+  
+  <!-- Product Grid (4 columns desktop) -->
+  <!-- Row 1 -->
+  <rect x="80" y="1150" width="280" height="340" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <rect x="90" y="1160" width="260" height="220" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <text x="170" y="1280" font-family="Arial, sans-serif" font-size="14" fill="#666666">[Product Image]</text>
+  <circle cx="120" cy="1190" r="25" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="106" y="1202" font-family="Arial, sans-serif" font-size="12" fill="#333333">👤</text>
+  <text x="95" y="1405" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Walnut Cutting Board</text>
+  <text x="95" y="1427" font-family="Arial, sans-serif" font-size="13" fill="#666666">by Sarah Chen</text>
+  <text x="95" y="1460" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B7355">$85.00</text>
+  <rect x="95" y="1467" width="80" height="18" fill="#E8F5E9" stroke="#4CAF50" stroke-width="1" rx="2"/>
+  <text x="100" y="1480" font-family="Arial, sans-serif" font-size="11" fill="#2E7D32">Sustainable</text>
+  
+  <rect x="380" y="1150" width="280" height="340" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <rect x="390" y="1160" width="260" height="220" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <circle cx="420" cy="1190" r="25" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="395" y="1405" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Ceramic Bowl</text>
+  <text x="395" y="1427" font-family="Arial, sans-serif" font-size="13" fill="#666666">by Elena Ruiz</text>
+  <text x="395" y="1460" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B7355">$45.00</text>
+  
+  <rect x="680" y="1150" width="280" height="340" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <rect x="690" y="1160" width="260" height="220" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <circle cx="720" cy="1190" r="25" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="695" y="1405" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Hand Soap Set</text>
+  <text x="695" y="1427" font-family="Arial, sans-serif" font-size="13" fill="#666666">by Maya Patel</text>
+  <text x="695" y="1460" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B7355">$32.00</text>
+  
+  <rect x="980" y="1150" width="280" height="340" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <rect x="990" y="1160" width="260" height="220" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <circle cx="1020" cy="1190" r="25" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="995" y="1405" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Woven Basket</text>
+  <text x="995" y="1427" font-family="Arial, sans-serif" font-size="13" fill="#666666">by Sofia Garcia</text>
+  <text x="995" y="1460" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B7355">$68.00</text>
+  
+  <!-- Annotation: Products -->
+  <line x1="1380" y1="1300" x2="1270" y2="1300" stroke="#999999" stroke-width="1"/>
+  <text x="1390" y="1285" font-family="Arial, sans-serif" font-size="12" fill="#666666">4-col grid</text>
+  <text x="1390" y="1300" font-family="Arial, sans-serif" font-size="12" fill="#666666">280px wide</text>
+  <text x="1390" y="1315" font-family="Arial, sans-serif" font-size="12" fill="#666666">Hover: quick-add</text>
+  <text x="1390" y="1330" font-family="Arial, sans-serif" font-size="12" fill="#666666">+ maker overlay</text>
+  
+  <!-- Row 2 -->
+  <rect x="80" y="1510" width="280" height="340" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <rect x="90" y="1520" width="260" height="220" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <circle cx="120" cy="1550" r="25" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="95" y="1765" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Silver Necklace</text>
+  <text x="95" y="1787" font-family="Arial, sans-serif" font-size="13" fill="#666666">by Lisa Wong</text>
+  <text x="95" y="1820" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B7355">$125.00</text>
+  
+  <rect x="380" y="1510" width="280" height="340" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <rect x="390" y="1520" width="260" height="220" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <circle cx="420" cy="1550" r="25" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="395" y="1765" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Candle Set</text>
+  <text x="395" y="1787" font-family="Arial, sans-serif" font-size="13" fill="#666666">by James Kim</text>
+  <text x="395" y="1820" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B7355">$38.00</text>
+  
+  <rect x="680" y="1510" width="280" height="340" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <rect x="690" y="1520" width="260" height="220" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <circle cx="720" cy="1550" r="25" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="695" y="1765" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Wall Art Print</text>
+  <text x="695" y="1787" font-family="Arial, sans-serif" font-size="13" fill="#666666">by Nina Alvarez</text>
+  <text x="695" y="1820" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B7355">$55.00</text>
+  
+  <rect x="980" y="1510" width="280" height="340" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <rect x="990" y="1520" width="260" height="220" fill="#E8E8E8" stroke="#999999" stroke-width="1"/>
+  <circle cx="1020" cy="1550" r="25" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="995" y="1765" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Leather Journal</text>
+  <text x="995" y="1787" font-family="Arial, sans-serif" font-size="13" fill="#666666">by Tom Bradley</text>
+  <text x="995" y="1820" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B7355">$72.00</text>
+  
+  <!-- How It Works Section -->
+  <rect x="280" y="1910" width="880" height="240" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="2" rx="4"/>
+  <text x="530" y="1960" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333333">How ArtisanCrafts Works</text>
+  
+  <text x="340" y="2015" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#8B7355">1</text>
+  <text x="410" y="2005" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Discover</text>
+  <text x="410" y="2030" font-family="Arial, sans-serif" font-size="14" fill="#666666">Browse makers &amp; their</text>
+  <text x="410" y="2050" font-family="Arial, sans-serif" font-size="14" fill="#666666">handcrafted goods</text>
+  
+  <text x="620" y="2015" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#8B7355">2</text>
+  <text x="690" y="2005" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Connect</text>
+  <text x="690" y="2030" font-family="Arial, sans-serif" font-size="14" fill="#666666">Learn their stories &amp;</text>
+  <text x="690" y="2050" font-family="Arial, sans-serif" font-size="14" fill="#666666">creative processes</text>
+  
+  <text x="900" y="2015" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#8B7355">3</text>
+  <text x="970" y="2005" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333333">Support</text>
+  <text x="970" y="2030" font-family="Arial, sans-serif" font-size="14" fill="#666666">Your purchase goes</text>
+  <text x="970" y="2050" font-family="Arial, sans-serif" font-size="14" fill="#666666">directly to artisans</text>
+  
+  <rect x="380" y="2085" width="680" height="50" fill="#8B7355" stroke="#333333" stroke-width="2" rx="4"/>
+  <text x="600" y="2118" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">Learn More About Our Mission</text>
+  
+  <!-- Instagram Preview -->
+  <text x="80" y="2230" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#333333">Follow Our Journey</text>
+  <text x="80" y="2260" font-family="Arial, sans-serif" font-size="16" fill="#666666">@artisancrafts on Instagram</text>
+  
+  <rect x="80" y="2290" width="190" height="190" fill="#E8E8E8" stroke="#999999" stroke-width="2"/>
+  <rect x="290" y="2290" width="190" height="190" fill="#E8E8E8" stroke="#999999" stroke-width="2"/>
+  <rect x="500" y="2290" width="190" height="190" fill="#E8E8E8" stroke="#999999" stroke-width="2"/>
+  <rect x="710" y="2290" width="190" height="190" fill="#E8E8E8" stroke="#999999" stroke-width="2"/>
+  <rect x="920" y="2290" width="190" height="190" fill="#E8E8E8" stroke="#999999" stroke-width="2"/>
+  <rect x="1130" y="2290" width="190" height="190" fill="#E8E8E8" stroke="#999999" stroke-width="2"/>
+  
+  <!-- Newsletter Signup -->
+  <rect x="380" y="2540" width="680" height="140" fill="#F0F8F0" stroke="#4CAF50" stroke-width="2" rx="4"/>
+  <text x="570" y="2580" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#2E7D32">Get Maker Updates</text>
+  <text x="520" y="2610" font-family="Arial, sans-serif" font-size="15" fill="#555555">New products, maker stories, and exclusive offers</text>
+  <rect x="440" y="2630" width="420" height="45" fill="#FFFFFF" stroke="#999999" stroke-width="1" rx="4"/>
+  <text x="455" y="2658" font-family="Arial, sans-serif" font-size="15" fill="#999999">Enter your email address</text>
+  <rect x="875" y="2630" width="150" height="45" fill="#2E7D32" stroke="#1B5E20" stroke-width="2" rx="4"/>
+  <text x="908" y="2658" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Subscribe</text>
+  
+  <!-- Title -->
+  <text x="20" y="2760" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">SKETCH: Homepage Desktop (1440px)</text>
+  <text x="20" y="2780" font-family="Arial, sans-serif" font-size="12" fill="#666666">ArtisanCrafts Capstone - Phase 04 Ideate</text>
+</svg>

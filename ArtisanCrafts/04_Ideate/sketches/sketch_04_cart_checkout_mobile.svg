@@ -1,0 +1,164 @@
+<svg width="375" height="2200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="2200" fill="#FFFFFF"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="375" height="60" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="20" y="35" font-family="Arial, sans-serif" font-size="12" fill="#333333">← Back</text>
+  <text x="150" y="35" font-family="Arial, sans-serif" font-size="14" fill="#333333">Cart</text>
+  
+  <!-- CART SUMMARY SECTION -->
+  <text x="20" y="100" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333333">Shopping Cart (2 items)</text>
+  
+  <!-- Cart Item 1 -->
+  <rect x="20" y="120" width="335" height="120" fill="none" stroke="#333333" stroke-width="1"/>
+  <rect x="25" y="125" width="80" height="80" fill="#F5F5F5" stroke="#999999" stroke-width="1"/>
+  <text x="45" y="170" font-family="Arial, sans-serif" font-size="10" fill="#666666">Product</text>
+  
+  <text x="115" y="145" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Cutting Board</text>
+  <text x="115" y="165" font-family="Arial, sans-serif" font-size="10" fill="#666666">by Sarah Chen</text>
+  <text x="115" y="185" font-family="Arial, sans-serif" font-size="11" fill="#333333">$85.00</text>
+  
+  <!-- Quantity Controls -->
+  <rect x="115" y="195" width="80" height="30" fill="none" stroke="#999999" stroke-width="1"/>
+  <text x="130" y="215" font-family="Arial, sans-serif" font-size="14" fill="#333333">− 1 +</text>
+  
+  <text x="320" y="145" font-family="Arial, sans-serif" font-size="12" fill="#999999">✕</text>
+  
+  <!-- Maker Note -->
+  <text x="115" y="230" font-family="Arial, sans-serif" font-size="9" fill="#666666">Ships in 5-7 days</text>
+  
+  <!-- Cart Item 2 -->
+  <rect x="20" y="250" width="335" height="120" fill="none" stroke="#333333" stroke-width="1"/>
+  <rect x="25" y="255" width="80" height="80" fill="#F5F5F5" stroke="#999999" stroke-width="1"/>
+  
+  <text x="115" y="275" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Ceramic Bowl</text>
+  <text x="115" y="295" font-family="Arial, sans-serif" font-size="10" fill="#666666">by Elena Ruiz</text>
+  <text x="115" y="315" font-family="Arial, sans-serif" font-size="11" fill="#333333">$45.00</text>
+  
+  <rect x="115" y="325" width="80" height="30" fill="none" stroke="#999999" stroke-width="1"/>
+  <text x="130" y="345" font-family="Arial, sans-serif" font-size="14" fill="#333333">− 1 +</text>
+  
+  <text x="320" y="275" font-family="Arial, sans-serif" font-size="12" fill="#999999">✕</text>
+  
+  <!-- Shipping Calculator -->
+  <rect x="20" y="400" width="335" height="100" fill="none" stroke="#333333" stroke-width="1"/>
+  <text x="30" y="425" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">Calculate Shipping</text>
+  
+  <rect x="30" y="440" width="200" height="35" fill="none" stroke="#999999" stroke-width="1"/>
+  <text x="40" y="463" font-family="Arial, sans-serif" font-size="11" fill="#999999">Enter ZIP code</text>
+  
+  <rect x="245" y="440" width="100" height="35" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="265" y="463" font-family="Arial, sans-serif" font-size="11" fill="#333333">Calculate</text>
+  
+  <!-- Order Total -->
+  <rect x="20" y="520" width="335" height="140" fill="none" stroke="#333333" stroke-width="1"/>
+  <text x="30" y="545" font-family="Arial, sans-serif" font-size="11" fill="#666666">Subtotal</text>
+  <text x="290" y="545" font-family="Arial, sans-serif" font-size="11" fill="#666666">$130.00</text>
+  
+  <text x="30" y="570" font-family="Arial, sans-serif" font-size="11" fill="#666666">Shipping (estimated)</text>
+  <text x="300" y="570" font-family="Arial, sans-serif" font-size="11" fill="#666666">$8.50</text>
+  
+  <text x="30" y="595" font-family="Arial, sans-serif" font-size="11" fill="#666666">Tax (estimated)</text>
+  <text x="300" y="595" font-family="Arial, sans-serif" font-size="11" fill="#666666">$12.00</text>
+  
+  <line x1="30" y1="610" x2="345" y2="610" stroke="#CCCCCC" stroke-width="1"/>
+  
+  <text x="30" y="635" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">Total</text>
+  <text x="285" y="635" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">$150.50</text>
+  
+  <!-- Promo Code -->
+  <text x="30" y="655" font-family="Arial, sans-serif" font-size="10" fill="#666666">Have a promo code? →</text>
+  
+  <!-- CHECKOUT CTAs -->
+  <rect x="20" y="680" width="335" height="50" fill="#000000" stroke="#333333" stroke-width="2"/>
+  <text x="110" y="710" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Buy with Apple Pay</text>
+  
+  <text x="150" y="755" font-family="Arial, sans-serif" font-size="11" fill="#999999">— or —</text>
+  
+  <rect x="20" y="770" width="335" height="50" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="110" y="800" font-family="Arial, sans-serif" font-size="14" fill="#333333">Checkout as Guest</text>
+  
+  <text x="130" y="845" font-family="Arial, sans-serif" font-size="10" fill="#666666">Already have an account? Sign in</text>
+  
+  <!-- CHECKOUT FLOW PREVIEW -->
+  
+  <!-- Step 1: Shipping -->
+  <text x="20" y="900" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">Step 1: Shipping Information</text>
+  <text x="270" y="900" font-family="Arial, sans-serif" font-size="10" fill="#999999">1 of 3</text>
+  
+  <rect x="20" y="920" width="335" height="240" fill="none" stroke="#333333" stroke-width="1"/>
+  
+  <text x="30" y="945" font-family="Arial, sans-serif" font-size="11" fill="#666666">Email</text>
+  <rect x="30" y="950" width="315" height="35" fill="none" stroke="#999999" stroke-width="1"/>
+  
+  <text x="30" y="1005" font-family="Arial, sans-serif" font-size="11" fill="#666666">Shipping Address</text>
+  <rect x="30" y="1010" width="315" height="35" fill="none" stroke="#999999" stroke-width="1"/>
+  <rect x="30" y="1055" width="200" height="35" fill="none" stroke="#999999" stroke-width="1"/>
+  <rect x="245" y="1055" width="100" height="35" fill="none" stroke="#999999" stroke-width="1"/>
+  
+  <text x="30" y="1115" font-family="Arial, sans-serif" font-size="11" fill="#666666">Shipping Method</text>
+  <rect x="30" y="1120" width="315" height="30" fill="none" stroke="#999999" stroke-width="1"/>
+  <text x="40" y="1140" font-family="Arial, sans-serif" font-size="10" fill="#666666">Standard ($8.50) • Arrives Dec 28-30</text>
+  
+  <!-- Step 2: Payment -->
+  <text x="20" y="1210" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">Step 2: Payment</text>
+  <text x="270" y="1210" font-family="Arial, sans-serif" font-size="10" fill="#999999">2 of 3</text>
+  
+  <rect x="20" y="1230" width="335" height="180" fill="none" stroke="#333333" stroke-width="1"/>
+  
+  <text x="30" y="1255" font-family="Arial, sans-serif" font-size="11" fill="#666666">Card Information</text>
+  <rect x="30" y="1260" width="315" height="35" fill="none" stroke="#999999" stroke-width="1"/>
+  <rect x="30" y="1305" width="150" height="35" fill="none" stroke="#999999" stroke-width="1"/>
+  <rect x="195" y="1305" width="150" height="35" fill="none" stroke="#999999" stroke-width="1"/>
+  
+  <text x="30" y="1365" font-family="Arial, sans-serif" font-size="10" fill="#666666">☑ Same as shipping address</text>
+  
+  <text x="30" y="1395" font-family="Arial, sans-serif" font-size="9" fill="#999999">🔒 Secure payment • SSL encrypted</text>
+  
+  <!-- Step 3: Review -->
+  <text x="20" y="1460" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">Step 3: Review Order</text>
+  <text x="270" y="1460" font-family="Arial, sans-serif" font-size="10" fill="#999999">3 of 3</text>
+  
+  <rect x="20" y="1480" width="335" height="280" fill="none" stroke="#333333" stroke-width="1"/>
+  
+  <text x="30" y="1505" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#333333">Order Summary</text>
+  <text x="30" y="1525" font-family="Arial, sans-serif" font-size="10" fill="#666666">2 items • Total: $150.50</text>
+  
+  <text x="30" y="1555" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#333333">Shipping To:</text>
+  <text x="30" y="1575" font-family="Arial, sans-serif" font-size="10" fill="#666666">Address... (Edit)</text>
+  
+  <text x="30" y="1605" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#333333">Payment:</text>
+  <text x="30" y="1625" font-family="Arial, sans-serif" font-size="10" fill="#666666">Card ending ****1234 (Edit)</text>
+  
+  <text x="30" y="1655" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#333333">Delivery Estimate:</text>
+  <text x="30" y="1675" font-family="Arial, sans-serif" font-size="10" fill="#666666">Arrives by Dec 28-30</text>
+  <text x="30" y="1695" font-family="Arial, sans-serif" font-size="9" fill="#999999">Sarah will start your order Dec 20</text>
+  
+  <rect x="30" y="1720" width="315" height="30" fill="none" stroke="#999999" stroke-width="1"/>
+  <text x="40" y="1740" font-family="Arial, sans-serif" font-size="10" fill="#666666">☐ Gift message (optional)</text>
+  
+  <!-- Place Order CTA -->
+  <rect x="20" y="1780" width="335" height="50" fill="none" stroke="#333333" stroke-width="3"/>
+  <text x="90" y="1810" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">Place Order - $150.50</text>
+  
+  <!-- Order Confirmation Preview -->
+  <text x="20" y="1880" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333333">Order Confirmation</text>
+  
+  <rect x="20" y="1900" width="335" height="180" fill="none" stroke="#333333" stroke-width="1"/>
+  <text x="100" y="1935" font-family="Arial, sans-serif" font-size="16" fill="#333333">✓ Order Confirmed!</text>
+  
+  <text x="30" y="1970" font-family="Arial, sans-serif" font-size="11" fill="#666666">Order #: AC-2025-12345</text>
+  <text x="30" y="1990" font-family="Arial, sans-serif" font-size="11" fill="#666666">Email confirmation sent</text>
+  
+  <text x="30" y="2020" font-family="Arial, sans-serif" font-size="10" fill="#666666">Arrives by: Dec 28-30</text>
+  
+  <rect x="30" y="2040" width="140" height="30" fill="none" stroke="#333333" stroke-width="1"/>
+  <text x="50" y="2060" font-family="Arial, sans-serif" font-size="10" fill="#333333">Track Order</text>
+  
+  <rect x="185" y="2040" width="160" height="30" fill="none" stroke="#333333" stroke-width="1"/>
+  <text x="200" y="2060" font-family="Arial, sans-serif" font-size="10" fill="#333333">Continue Shopping</text>
+  
+  <!-- Title -->
+  <text x="10" y="2150" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333333">SKETCH: Cart/Checkout Mobile (375px)</text>
+</svg>
