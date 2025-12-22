@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1920 2800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Inter:wght@400;600;700&amp;display=swap');
+      .playfair { font-family: 'Playfair Display', serif; }
+      .inter { font-family: 'Inter', sans-serif; }
+    </style>
+    
+    <linearGradient id="overlay-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(44,24,16,0);stop-opacity:0"/>
+      <stop offset="60%" style="stop-color:rgba(44,24,16,0.4);stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:rgba(44,24,16,0.7);stop-opacity:1"/>
+    </linearGradient>
+    
+    <symbol id="arrow-right" viewBox="0 0 24 24">
+      <line x1="5" y1="12" x2="19" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <polyline points="12 5 19 12 12 19" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+  
+  <rect width="1920" height="2800" fill="#FDFBF7"/>
+  
+  <!-- Header -->
+  <text x="100" y="80" font-family="'Playfair Display', serif" font-size="48" font-weight="700" fill="#2C1810">Collection & Curation Components</text>
+  <text x="100" y="120" font-family="'Inter', sans-serif" font-size="16" fill="#6B5D54">ArtisanCrafts E-Commerce | Designer: Jim Zhao | December 21, 2024</text>
+  <line x1="100" y1="145" x2="1820" y2="145" stroke="#E8DED0" stroke-width="2"/>
+  
+  <!-- Section 1: Collection Card (Large) -->
+  <g transform="translate(0, 200)">
+    <text x="100" y="0" font-family="'Playfair Display', serif" font-size="36" font-weight="700" fill="#2C1810">1. Collection Card (Large)</text>
+    <line x1="100" y1="25" x2="600" y2="25" stroke="#8B6F47" stroke-width="3"/>
+    
+    <text x="100" y="75" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">1.1 Desktop Collection Card</text>
+    <text x="100" y="97" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">600×400px | Border radius: 8px | Image with gradient overlay</text>
+    
+    <!-- Default State -->
+    <g transform="translate(100, 130)">
+      <rect width="600" height="400" rx="8" fill="#E8DED0"/>
+      <rect width="600" height="400" rx="8" fill="url(#overlay-gradient)"/>
+      
+      <!-- Content Overlay -->
+      <text x="40" y="300" font-family="'Playfair Display', serif" font-size="32" font-weight="700" fill="#FFFFFF">Holiday Gift Ideas</text>
+      <text x="40" y="330" font-family="'Inter', sans-serif" font-size="16" fill="rgba(255, 255, 255, 0.95)">20 handpicked items perfect for gifting</text>
+      
+      <!-- CTA Button -->
+      <g transform="translate(40, 350)">
+        <rect width="180" height="40" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="90" y="26" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Shop Collection</text>
+      </g>
+      
+      <text x="300" y="445" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Default State</text>
+    </g>
+    
+    <!-- Hover State -->
+    <g transform="translate(750, 130)">
+      <rect width="600" height="400" rx="8" fill="#E8DED0"/>
+      <rect width="600" height="400" rx="8" fill="url(#overlay-gradient)"/>
+      
+      <!-- Subtle Zoom Effect Indicator -->
+      <rect x="-2" y="-2" width="604" height="404" rx="10" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      
+      <text x="40" y="300" font-family="'Playfair Display', serif" font-size="32" font-weight="700" fill="#FFFFFF">Holiday Gift Ideas</text>
+      <text x="40" y="330" font-family="'Inter', sans-serif" font-size="16" fill="rgba(255, 255, 255, 0.95)">20 handpicked items perfect for gifting</text>
+      
+      <g transform="translate(40, 350)">
+        <rect width="180" height="40" rx="4" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="90" y="26" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#8B6F47" text-anchor="middle">Shop Collection</text>
+      </g>
+      
+      <text x="300" y="445" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Hover State (Image zoom 1.05, button filled)</text>
+    </g>
+  </g>
+  
+  <!-- Section 2: Collection Card (Medium) -->
+  <g transform="translate(0, 830)">
+    <text x="100" y="0" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">1.2 Medium Collection Card</text>
+    <text x="100" y="22" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">400×300px | For grid layouts | 2-3 per row</text>
+    
+    <g transform="translate(100, 55)">
+      <rect width="400" height="300" rx="8" fill="#E8DED0"/>
+      <rect width="400" height="300" rx="8" fill="url(#overlay-gradient)"/>
+      
+      <text x="32" y="220" font-family="'Playfair Display', serif" font-size="24" font-weight="700" fill="#FFFFFF">Housewarming</text>
+      <text x="32" y="246" font-family="'Inter', sans-serif" font-size="14" fill="rgba(255, 255, 255, 0.95)">15 items to make a house a home</text>
+      
+      <g transform="translate(32, 260)">
+        <rect width="160" height="32" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="80" y="21" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Explore</text>
+      </g>
+      
+      <text x="200" y="340" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Medium Card (Housewarming)</text>
+    </g>
+    
+    <g transform="translate(540, 55)">
+      <rect width="400" height="300" rx="8" fill="#E8DED0"/>
+      <rect width="400" height="300" rx="8" fill="url(#overlay-gradient)"/>
+      
+      <text x="32" y="220" font-family="'Playfair Display', serif" font-size="24" font-weight="700" fill="#FFFFFF">Wedding Registry</text>
+      <text x="32" y="246" font-family="'Inter', sans-serif" font-size="14" fill="rgba(255, 255, 255, 0.95)">Timeless pieces for newlyweds</text>
+      
+      <g transform="translate(32, 260)">
+        <rect width="160" height="32" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="80" y="21" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Explore</text>
+      </g>
+      
+      <text x="200" y="340" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Medium Card (Wedding)</text>
+    </g>
+    
+    <g transform="translate(980, 55)">
+      <rect width="400" height="300" rx="8" fill="#E8DED0"/>
+      <rect width="400" height="300" rx="8" fill="url(#overlay-gradient)"/>
+      
+      <text x="32" y="220" font-family="'Playfair Display', serif" font-size="24" font-weight="700" fill="#FFFFFF">Artisan Favorites</text>
+      <text x="32" y="246" font-family="'Inter', sans-serif" font-size="14" fill="rgba(255, 255, 255, 0.95)">Most-loved handcrafted pieces</text>
+      
+      <g transform="translate(32, 260)">
+        <rect width="160" height="32" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="80" y="21" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Explore</text>
+      </g>
+      
+      <text x="200" y="340" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Medium Card (Favorites)</text>
+    </g>
+  </g>
+  
+  <!-- Section 3: Mobile Collection Card -->
+  <g transform="translate(0, 1280)">
+    <text x="100" y="0" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">1.3 Mobile Collection Card</text>
+    <text x="100" y="22" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">343×257px | Full width mobile | Optimized touch targets</text>
+    
+    <g transform="translate(100, 55)">
+      <rect width="343" height="257" rx="8" fill="#E8DED0"/>
+      <rect width="343" height="257" rx="8" fill="url(#overlay-gradient)"/>
+      
+      <text x="24" y="180" font-family="'Playfair Display', serif" font-size="24" font-weight="700" fill="#FFFFFF">Holiday Gifts</text>
+      <text x="24" y="204" font-family="'Inter', sans-serif" font-size="14" fill="rgba(255, 255, 255, 0.95)">20 handpicked items</text>
+      
+      <g transform="translate(24, 217)">
+        <rect width="295" height="40" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="147.5" y="26" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Shop Collection</text>
+      </g>
+      
+      <text x="171.5" y="297" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Mobile Collection Card</text>
+    </g>
+  </g>
+  
+  <!-- Section 4: Collection Banner (Hero) -->
+  <g transform="translate(0, 1650)">
+    <text x="100" y="0" font-family="'Playfair Display', serif" font-size="36" font-weight="700" fill="#2C1810">2. Collection Banner (Hero)</text>
+    <line x1="100" y1="25" x2="600" y2="25" stroke="#8B6F47" stroke-width="3"/>
+    
+    <text x="100" y="75" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">2.1 Full-Width Collection Hero</text>
+    <text x="100" y="97" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">1280×400px | Homepage hero | Seasonal promotions</text>
+    
+    <g transform="translate(100, 130)">
+      <rect width="1280" height="400" rx="8" fill="#E8DED0"/>
+      <rect width="1280" height="400" rx="8" fill="url(#overlay-gradient)"/>
+      
+      <!-- Content (Left-aligned) -->
+      <text x="80" y="180" font-family="'Playfair Display', serif" font-size="48" font-weight="700" fill="#FFFFFF">Holiday Gift Guide 2024</text>
+      <text x="80" y="220" font-family="'Inter', sans-serif" font-size="20" fill="rgba(255, 255, 255, 0.95)">Thoughtfully crafted presents from independent makers</text>
+      <text x="80" y="248" font-family="'Inter', sans-serif" font-size="20" fill="rgba(255, 255, 255, 0.95)">50+ unique items • Free gift wrapping • Ships by Dec 20th</text>
+      
+      <!-- CTA Buttons -->
+      <g transform="translate(80, 280)">
+        <rect width="180" height="48" rx="4" fill="#FFFFFF"/>
+        <text x="90" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#8B6F47" text-anchor="middle">Shop Now</text>
+      </g>
+      
+      <g transform="translate(280, 280)">
+        <rect width="180" height="48" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="90" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">View Gift Guide</text>
+      </g>
+      
+      <text x="640" y="445" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Full-Width Collection Hero Banner</text>
+    </g>
+  </g>
+  
+  <!-- Section 5: Featured Collection Module -->
+  <g transform="translate(0, 2150)">
+    <text x="100" y="0" font-family="'Playfair Display', serif" font-size="36" font-weight="700" fill="#2C1810">3. Featured Collection Module</text>
+    <line x1="100" y1="25" x2="650" y2="25" stroke="#8B6F47" stroke-width="3"/>
+    
+    <text x="100" y="75" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">3.1 Collection with Product Grid Preview</text>
+    <text x="100" y="97" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">Section module | Header + 4 product preview + CTA</text>
+    
+    <g transform="translate(100, 130)">
+      <rect width="1200" height="480" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Section Header -->
+      <g transform="translate(40, 40)">
+        <text x="0" y="0" font-family="'Playfair Display', serif" font-size="32" font-weight="700" fill="#2C1810">Housewarming Essentials</text>
+        <text x="0" y="32" font-family="'Inter', sans-serif" font-size="16" fill="#6B5D54">Thoughtful pieces to make any house feel like home</text>
+        
+        <!-- View All Link -->
+        <g transform="translate(950, -20)">
+          <text x="0" y="0" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#8B6F47">View All</text>
+          <use href="#arrow-right" x="70" y="-12" width="20" height="20" color="#8B6F47"/>
+        </g>
+      </g>
+      
+      <line x1="40" y1="100" x2="1160" y2="100" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Product Grid Preview (4 products) -->
+      <g transform="translate(40, 130)">
+        <!-- Product 1 -->
+        <g>
+          <rect width="260" height="260" rx="4" fill="#E8DED0"/>
+          <text x="130" y="135" font-family="'Inter', sans-serif" font-size="10" fill="#978D85" text-anchor="middle">Product</text>
+          <text x="8" y="285" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Ceramic Vase</text>
+          <text x="8" y="305" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">by Sarah M.</text>
+          <text x="8" y="330" font-family="'Inter', sans-serif" font-size="16" font-weight="700" fill="#8B6F47">$48.00</text>
+        </g>
+        
+        <!-- Product 2 -->
+        <g transform="translate(280, 0)">
+          <rect width="260" height="260" rx="4" fill="#E8DED0"/>
+          <text x="130" y="135" font-family="'Inter', sans-serif" font-size="10" fill="#978D85" text-anchor="middle">Product</text>
+          <text x="8" y="285" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Woven Basket</text>
+          <text x="8" y="305" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">by Emma J.</text>
+          <text x="8" y="330" font-family="'Inter', sans-serif" font-size="16" font-weight="700" fill="#8B6F47">$65.00</text>
+        </g>
+        
+        <!-- Product 3 -->
+        <g transform="translate(560, 0)">
+          <rect width="260" height="260" rx="4" fill="#E8DED0"/>
+          <text x="130" y="135" font-family="'Inter', sans-serif" font-size="10" fill="#978D85" text-anchor="middle">Product</text>
+          <text x="8" y="285" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Linen Throw</text>
+          <text x="8" y="305" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">by Sofia K.</text>
+          <text x="8" y="330" font-family="'Inter', sans-serif" font-size="16" font-weight="700" fill="#8B6F47">$52.00</text>
+        </g>
+        
+        <!-- Product 4 -->
+        <g transform="translate(840, 0)">
+          <rect width="260" height="260" rx="4" fill="#E8DED0"/>
+          <text x="130" y="135" font-family="'Inter', sans-serif" font-size="10" fill="#978D85" text-anchor="middle">Product</text>
+          <text x="8" y="285" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Candle Set</text>
+          <text x="8" y="305" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">by Maya L.</text>
+          <text x="8" y="330" font-family="'Inter', sans-serif" font-size="16" font-weight="700" fill="#8B6F47">$38.00</text>
+        </g>
+      </g>
+      
+      <text x="600" y="520" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Featured Collection Module with Product Preview</text>
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <g transform="translate(0, 2700)">
+    <line x1="100" y1="0" x2="1820" y2="0" stroke="#E8DED0" stroke-width="2"/>
+    <text x="100" y="40" font-family="'Inter', sans-serif" font-size="14" fill="#6B5D54">ArtisanCrafts Collection Components v1.0</text>
+    <text x="100" y="64" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">Designer: Jim Zhao | December 21, 2024 | WCAG 2.1 AA Compliant</text>
+    
+    <text x="100" y="95" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Components Included:</text>
+    <text x="100" y="116" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">• Collection Cards (Large 600×400, Medium 400×300, Mobile 343×257)</text>
+    <text x="100" y="136" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">• Collection Hero Banner (1280×400) | • Featured Collection Module with Product Grid</text>
+  </g>
+</svg>

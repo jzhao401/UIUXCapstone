@@ -1,0 +1,457 @@
+<svg viewBox="0 0 1440 3400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1440" height="3400" fill="#FFFFFF"/>
+  
+  <!-- Grid Guide (subtle) -->
+  <defs>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#F0F0F0" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="3400" fill="url(#grid)" opacity="0.3"/>
+  
+  <!-- Content Container: 1280px centered with 80px margins -->
+  <g transform="translate(80, 0)">
+    
+    <!-- ========================================
+         STICKY HEADER (Height: 80px)
+    ========================================= -->
+    <g id="header">
+      <rect x="0" y="0" width="1280" height="80" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+      
+      <!-- Back Button / Breadcrumb -->
+      <text x="0" y="45" font-family="Arial, sans-serif" font-size="14" fill="#666666">← Back to Products</text>
+      
+      <!-- Logo (Center-ish) -->
+      <rect x="200" y="20" width="140" height="40" rx="4" fill="#333333"/>
+      <text x="270" y="45" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ArtisanCrafts</text>
+      
+      <!-- Search Bar -->
+      <rect x="640" y="20" width="300" height="40" rx="20" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+      <text x="660" y="45" font-family="Arial, sans-serif" font-size="13" fill="#999999">Search...</text>
+      
+      <!-- Cart -->
+      <rect x="1120" y="26" width="28" height="28" rx="4" fill="none" stroke="#333333" stroke-width="2"/>
+      <circle cx="1134" cy="40" r="3" fill="#333333"/>
+      <text x="1150" y="45" font-family="Arial, sans-serif" font-size="12" fill="#333333">Cart (2)</text>
+      
+      <!-- Account -->
+      <circle cx="1250" cy="40" r="18" fill="#CCCCCC" stroke="#333333" stroke-width="2"/>
+    </g>
+    
+    <!-- ========================================
+         MAIN CONTENT: Two-Column Layout
+         Left: Image Gallery (768px = 60%)
+         Right: Product Info Sidebar (488px = 40%, sticky)
+    ========================================= -->
+    <g id="main-content" transform="translate(0, 120)">
+      
+      <!-- LEFT COLUMN: IMAGE GALLERY -->
+      <g id="image-gallery">
+        <!-- Main Product Image -->
+        <rect x="0" y="0" width="768" height="768" rx="8" fill="#CCCCCC" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="384" y="384" font-family="Arial, sans-serif" font-size="16" fill="#666666" text-anchor="middle">[Product Image 1]</text>
+        <text x="384" y="410" font-family="Arial, sans-serif" font-size="14" fill="#999999" text-anchor="middle">Click to zoom</text>
+        
+        <!-- Thumbnail Strip Below -->
+        <g transform="translate(0, 792)">
+          <!-- Thumbnail 1 (Active) -->
+          <rect x="0" y="0" width="140" height="140" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="3"/>
+          <rect x="8" y="8" width="124" height="124" fill="#CCCCCC"/>
+          <text x="70" y="75" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">[Img 1]</text>
+          
+          <!-- Thumbnail 2 -->
+          <rect x="157" y="0" width="140" height="140" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="165" y="8" width="124" height="124" fill="#E0E0E0"/>
+          <text x="227" y="75" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">[Img 2]</text>
+          
+          <!-- Thumbnail 3 -->
+          <rect x="314" y="0" width="140" height="140" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="322" y="8" width="124" height="124" fill="#E0E0E0"/>
+          <text x="384" y="75" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">[Img 3]</text>
+          
+          <!-- Thumbnail 4 -->
+          <rect x="471" y="0" width="140" height="140" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="479" y="8" width="124" height="124" fill="#E0E0E0"/>
+          <text x="541" y="75" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">[Img 4]</text>
+          
+          <!-- Thumbnail 5 -->
+          <rect x="628" y="0" width="140" height="140" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="636" y="8" width="124" height="124" fill="#E0E0E0"/>
+          <text x="698" y="75" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">[Img 5]</text>
+        </g>
+      </g>
+      
+      <!-- RIGHT COLUMN: STICKY SIDEBAR (Product Info) -->
+      <g id="product-sidebar" transform="translate(792, 0)">
+        <!-- Sidebar Background (for visual reference) -->
+        <rect x="0" y="0" width="488" height="1200" fill="#FFFFFF" opacity="0.5"/>
+        
+        <!-- Product Title -->
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="28" fill="#333333" font-weight="bold">Ceramic Dinner Plate</text>
+        
+        <!-- Maker Name (Clickable) -->
+        <text x="0" y="36" font-family="Arial, sans-serif" font-size="16" fill="#2196F3" text-decoration="underline">by Sarah Chen</text>
+        
+        <!-- Verified Badge -->
+        <g transform="translate(110, 22)">
+          <circle cx="8" cy="8" r="8" fill="#4CAF50"/>
+          <path d="M 5 8 L 7 11 L 11 5" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+          <text x="20" y="12" font-family="Arial, sans-serif" font-size="12" fill="#666666">Verified Maker</text>
+        </g>
+        
+        <!-- Price -->
+        <text x="0" y="72" font-family="Arial, sans-serif" font-size="32" fill="#333333" font-weight="bold">$48.00</text>
+        
+        <!-- In Stock Status -->
+        <g transform="translate(0, 88)">
+          <circle cx="8" cy="8" r="6" fill="#4CAF50"/>
+          <text x="20" y="12" font-family="Arial, sans-serif" font-size="14" fill="#666666">In Stock</text>
+        </g>
+        
+        <!-- MAKER SNIPPET CARD -->
+        <g transform="translate(0, 128)">
+          <rect x="0" y="0" width="488" height="140" rx="8" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="1"/>
+          
+          <!-- Maker Photo Circle -->
+          <circle cx="32" cy="32" r="28" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+          <circle cx="32" cy="28" r="10" fill="#333333"/>
+          <path d="M 20 36 Q 26 32 32 32 Q 38 32 44 36" stroke="#333333" stroke-width="2" fill="none"/>
+          
+          <!-- Maker Story Snippet -->
+          <text x="76" y="24" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Meet Sarah</text>
+          <text x="76" y="44" font-family="Arial, sans-serif" font-size="13" fill="#666666">
+            <tspan x="76" dy="0">"I wheel-throw each piece by hand in my</tspan>
+            <tspan x="76" dy="18">Portland studio, inspired by the natural beauty</tspan>
+            <tspan x="76" dy="18">of the Pacific Northwest."</tspan>
+          </text>
+          
+          <!-- Meet Link -->
+          <text x="76" y="108" font-family="Arial, sans-serif" font-size="14" fill="#2196F3" text-decoration="underline" font-weight="bold">Meet Sarah & See Her Process →</text>
+        </g>
+        
+        <!-- VALUES BADGES -->
+        <g transform="translate(0, 292)">
+          <!-- Badge 1: Sustainable -->
+          <g>
+            <rect x="0" y="0" width="120" height="32" rx="16" fill="#E8F5E9" stroke="#4CAF50" stroke-width="1"/>
+            <circle cx="16" cy="16" r="6" fill="#4CAF50"/>
+            <text x="28" y="20" font-family="Arial, sans-serif" font-size="12" fill="#2E7D32" font-weight="bold">Sustainable</text>
+          </g>
+          
+          <!-- Badge 2: Women-Owned -->
+          <g transform="translate(132, 0)">
+            <rect x="0" y="0" width="140" height="32" rx="16" fill="#FFF3E0" stroke="#FF9800" stroke-width="1"/>
+            <circle cx="16" cy="16" r="6" fill="#FF9800"/>
+            <text x="28" y="20" font-family="Arial, sans-serif" font-size="12" fill="#E65100" font-weight="bold">Women-Owned</text>
+          </g>
+          
+          <!-- Badge 3: Made in Portland -->
+          <g transform="translate(284, 0)">
+            <rect x="0" y="0" width="156" height="32" rx="16" fill="#E3F2FD" stroke="#2196F3" stroke-width="1"/>
+            <circle cx="16" cy="16" r="6" fill="#2196F3"/>
+            <text x="28" y="20" font-family="Arial, sans-serif" font-size="12" fill="#0D47A1" font-weight="bold">Made in Portland</text>
+          </g>
+        </g>
+        
+        <!-- SPECIFICATIONS (Always Expanded on Desktop) -->
+        <g transform="translate(0, 356)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">Specifications</text>
+          
+          <g transform="translate(0, 24)">
+            <!-- Spec Row 1: Dimensions -->
+            <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">Dimensions:</text>
+            <text x="140" y="0" font-family="Arial, sans-serif" font-size="13" fill="#333333">10.5" diameter × 1" height</text>
+            
+            <!-- Spec Row 2: Materials -->
+            <text x="0" y="24" font-family="Arial, sans-serif" font-size="13" fill="#666666">Materials:</text>
+            <text x="140" y="24" font-family="Arial, sans-serif" font-size="13" fill="#333333">Stoneware clay, food-safe glaze</text>
+            
+            <!-- Spec Row 3: Weight -->
+            <text x="0" y="48" font-family="Arial, sans-serif" font-size="13" fill="#666666">Weight:</text>
+            <text x="140" y="48" font-family="Arial, sans-serif" font-size="13" fill="#333333">1.2 lbs (544g)</text>
+            
+            <!-- Spec Row 4: Care -->
+            <text x="0" y="72" font-family="Arial, sans-serif" font-size="13" fill="#666666">Care:</text>
+            <text x="140" y="72" font-family="Arial, sans-serif" font-size="13" fill="#333333">Dishwasher & microwave safe</text>
+            
+            <!-- Spec Row 5: Safety -->
+            <text x="0" y="96" font-family="Arial, sans-serif" font-size="13" fill="#666666">Safety:</text>
+            <text x="140" y="96" font-family="Arial, sans-serif" font-size="13" fill="#333333">Lead-free, food-safe certified</text>
+          </g>
+        </g>
+        
+        <!-- QUANTITY SELECTOR -->
+        <g transform="translate(0, 528)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">Quantity:</text>
+          
+          <!-- Quantity Control -->
+          <g transform="translate(80, -18)">
+            <rect x="0" y="0" width="120" height="40" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+            <!-- Minus Button -->
+            <rect x="4" y="4" width="32" height="32" rx="2" fill="#F5F5F5"/>
+            <line x1="12" y1="20" x2="28" y2="20" stroke="#333333" stroke-width="2"/>
+            <!-- Number Display -->
+            <text x="60" y="26" font-family="Arial, sans-serif" font-size="16" fill="#333333" text-anchor="middle" font-weight="bold">1</text>
+            <!-- Plus Button -->
+            <rect x="84" y="4" width="32" height="32" rx="2" fill="#F5F5F5"/>
+            <line x1="92" y1="20" x2="108" y2="20" stroke="#333333" stroke-width="2"/>
+            <line x1="100" y1="12" x2="100" y2="28" stroke="#333333" stroke-width="2"/>
+          </g>
+        </g>
+        
+        <!-- ADD TO CART BUTTON -->
+        <g transform="translate(0, 588)">
+          <rect x="0" y="0" width="488" height="56" rx="4" fill="#333333"/>
+          <text x="244" y="36" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Add to Cart</text>
+        </g>
+        
+        <!-- APPLE PAY BUTTON -->
+        <g transform="translate(0, 660)">
+          <rect x="0" y="0" width="488" height="56" rx="4" fill="#000000"/>
+          <text x="244" y="36" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold"> Pay</text>
+          <text x="220" y="36" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold"></text>
+        </g>
+        
+        <!-- SHIPPING & DELIVERY -->
+        <g transform="translate(0, 740)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">Shipping & Delivery</text>
+          
+          <!-- Processing Time Note -->
+          <g transform="translate(0, 24)">
+            <circle cx="8" cy="8" r="6" fill="#2196F3"/>
+            <text x="20" y="12" font-family="Arial, sans-serif" font-size="13" fill="#666666">Sarah will start your plate on Dec 22</text>
+          </g>
+          
+          <!-- Shipping Calculator -->
+          <g transform="translate(0, 52)">
+            <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">Calculate shipping & delivery:</text>
+            
+            <!-- ZIP Input + Calculate Button -->
+            <g transform="translate(0, 16)">
+              <rect x="0" y="0" width="180" height="44" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+              <text x="12" y="28" font-family="Arial, sans-serif" font-size="14" fill="#999999">ZIP Code</text>
+              
+              <rect x="196" y="0" width="120" height="44" rx="4" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+              <text x="256" y="28" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Calculate</text>
+            </g>
+            
+            <!-- Delivery Estimate (Placeholder) -->
+            <text x="0" y="80" font-family="Arial, sans-serif" font-size="13" fill="#666666">Delivery: Dec 28–Jan 2 | Shipping: $6.50</text>
+          </g>
+        </g>
+        
+        <!-- RETURN POLICY LINK -->
+        <g transform="translate(0, 920)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#2196F3" text-decoration="underline">30-day return policy →</text>
+        </g>
+      </g>
+      
+    </g>
+    
+    <!-- ========================================
+         CUSTOMER REVIEWS SECTION (Full-Width Below Gallery)
+    ========================================= -->
+    <g id="customer-reviews" transform="translate(0, 1180)">
+      <!-- Section Header -->
+      <g>
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="24" fill="#333333" font-weight="bold">Customer Reviews</text>
+        
+        <!-- Star Rating Summary -->
+        <g transform="translate(240, -18)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="20" fill="#333333" font-weight="bold">4.8</text>
+          <text x="40" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">★★★★★ (127 reviews)</text>
+        </g>
+        
+        <!-- Filter/Sort Controls -->
+        <g transform="translate(800, -18)">
+          <rect x="0" y="-8" width="200" height="36" rx="4" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+          <text x="12" y="16" font-family="Arial, sans-serif" font-size="13" fill="#666666">Sort: Most Helpful ▾</text>
+        </g>
+        
+        <g transform="translate(1020, -18)">
+          <rect x="0" y="-8" width="180" height="36" rx="4" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+          <text x="12" y="16" font-family="Arial, sans-serif" font-size="13" fill="#666666">Filter: All Ratings ▾</text>
+        </g>
+      </g>
+      
+      <!-- Review Card 1 (With Photo) -->
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="1280" height="200" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <!-- Review Photo Thumbnail -->
+        <rect x="16" y="16" width="120" height="120" rx="4" fill="#CCCCCC"/>
+        <text x="76" y="76" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">[Review Photo]</text>
+        
+        <!-- Review Content -->
+        <g transform="translate(152, 16)">
+          <!-- Star Rating -->
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" fill="#FF9800">★★★★★</text>
+          
+          <!-- Reviewer Name & Verified -->
+          <text x="0" y="28" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Emily R.</text>
+          <circle cx="68" cy="24" r="6" fill="#4CAF50"/>
+          <path d="M 65 24 L 67 27 L 71 21" stroke="#FFFFFF" stroke-width="1" fill="none"/>
+          <text x="80" y="28" font-family="Arial, sans-serif" font-size="12" fill="#666666">Verified Purchase</text>
+          
+          <!-- Review Date -->
+          <text x="200" y="28" font-family="Arial, sans-serif" font-size="12" fill="#999999">December 10, 2025</text>
+          
+          <!-- Review Text -->
+          <text x="0" y="56" font-family="Arial, sans-serif" font-size="13" fill="#333333">
+            <tspan x="0" dy="0">"Beautiful craftsmanship! The glaze is even more stunning in person. I love knowing</tspan>
+            <tspan x="0" dy="20">the artisan's story. Perfect weight and size for everyday use. Will be ordering more!"</tspan>
+          </text>
+          
+          <!-- Helpful Button -->
+          <g transform="translate(0, 96)">
+            <rect x="0" y="0" width="140" height="32" rx="4" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+            <text x="12" y="20" font-family="Arial, sans-serif" font-size="12" fill="#666666">👍 Helpful (23)</text>
+          </g>
+        </g>
+      </g>
+      
+      <!-- Review Card 2 (No Photo) -->
+      <g transform="translate(0, 284)">
+        <rect x="0" y="0" width="1280" height="160" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <g transform="translate(16, 16)">
+          <!-- Star Rating -->
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" fill="#FF9800">★★★★☆</text>
+          
+          <!-- Reviewer Name & Verified -->
+          <text x="0" y="28" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Michael T.</text>
+          <circle cx="80" cy="24" r="6" fill="#4CAF50"/>
+          <path d="M 77 24 L 79 27 L 83 21" stroke="#FFFFFF" stroke-width="1" fill="none"/>
+          <text x="92" y="28" font-family="Arial, sans-serif" font-size="12" fill="#666666">Verified Purchase</text>
+          
+          <!-- Review Date -->
+          <text x="220" y="28" font-family="Arial, sans-serif" font-size="12" fill="#999999">November 28, 2025</text>
+          
+          <!-- Review Text -->
+          <text x="0" y="56" font-family="Arial, sans-serif" font-size="13" fill="#333333">
+            <tspan x="0" dy="0">"Great quality plate, arrived well-packaged. Only minor issue was shipping took longer</tspan>
+            <tspan x="0" dy="20">than expected, but the artisan kept me updated. Worth the wait!"</tspan>
+          </text>
+          
+          <!-- Helpful Button -->
+          <g transform="translate(0, 96)">
+            <rect x="0" y="0" width="140" height="32" rx="4" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+            <text x="12" y="20" font-family="Arial, sans-serif" font-size="12" fill="#666666">👍 Helpful (12)</text>
+          </g>
+        </g>
+      </g>
+      
+      <!-- Load More Button -->
+      <g transform="translate(490, 480)">
+        <rect x="0" y="0" width="300" height="48" rx="4" fill="none" stroke="#333333" stroke-width="2"/>
+        <text x="150" y="32" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Load More Reviews</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         MORE FROM THIS MAKER (4-Column Grid)
+    ========================================= -->
+    <g id="more-from-maker" transform="translate(0, 1860)">
+      <!-- Section Header -->
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="24" fill="#333333" font-weight="bold">More from Sarah Chen</text>
+      
+      <g transform="translate(0, 40)">
+        <!-- Product Card 1 -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="304" height="360" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="288" height="240" rx="4" fill="#CCCCCC"/>
+          <text x="152" y="128" font-family="Arial, sans-serif" font-size="14" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="16" y="272" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Ceramic Bowl</text>
+          <text x="16" y="296" font-family="Arial, sans-serif" font-size="14" fill="#666666">by Sarah Chen</text>
+          <text x="16" y="324" font-family="Arial, sans-serif" font-size="17" fill="#333333" font-weight="bold">$52</text>
+        </g>
+        
+        <!-- Product Card 2 -->
+        <g transform="translate(328, 0)">
+          <rect x="0" y="0" width="304" height="360" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="288" height="240" rx="4" fill="#CCCCCC"/>
+          <text x="152" y="128" font-family="Arial, sans-serif" font-size="14" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="16" y="272" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Mug Set (4)</text>
+          <text x="16" y="296" font-family="Arial, sans-serif" font-size="14" fill="#666666">by Sarah Chen</text>
+          <text x="16" y="324" font-family="Arial, sans-serif" font-size="17" fill="#333333" font-weight="bold">$84</text>
+        </g>
+        
+        <!-- Product Card 3 -->
+        <g transform="translate(656, 0)">
+          <rect x="0" y="0" width="304" height="360" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="288" height="240" rx="4" fill="#CCCCCC"/>
+          <text x="152" y="128" font-family="Arial, sans-serif" font-size="14" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="16" y="272" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Serving Platter</text>
+          <text x="16" y="296" font-family="Arial, sans-serif" font-size="14" fill="#666666">by Sarah Chen</text>
+          <text x="16" y="324" font-family="Arial, sans-serif" font-size="17" fill="#333333" font-weight="bold">$98</text>
+        </g>
+        
+        <!-- Product Card 4 -->
+        <g transform="translate(984, 0)">
+          <rect x="0" y="0" width="296" height="360" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="280" height="240" rx="4" fill="#CCCCCC"/>
+          <text x="148" y="128" font-family="Arial, sans-serif" font-size="14" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="16" y="272" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Vase</text>
+          <text x="16" y="296" font-family="Arial, sans-serif" font-size="14" fill="#666666">by Sarah Chen</text>
+          <text x="16" y="324" font-family="Arial, sans-serif" font-size="17" fill="#333333" font-weight="bold">$68</text>
+        </g>
+      </g>
+      
+      <!-- View All Button -->
+      <g transform="translate(440, 440)">
+        <rect x="0" y="0" width="400" height="48" rx="4" fill="none" stroke="#333333" stroke-width="2"/>
+        <text x="200" y="32" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">View All Products from Sarah</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         RECENTLY VIEWED SECTION
+    ========================================= -->
+    <g id="recently-viewed" transform="translate(0, 2460)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="20" fill="#333333" font-weight="bold">Recently Viewed</text>
+      
+      <g transform="translate(0, 32)">
+        <!-- 4 Product Cards (Simplified) -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="304" height="280" rx="8" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="16" y="16" width="272" height="180" fill="#CCCCCC"/>
+          <text x="152" y="106" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="16" y="220" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Wool Scarf</text>
+          <text x="16" y="244" font-family="Arial, sans-serif" font-size="16" fill="#333333">$65</text>
+        </g>
+        
+        <g transform="translate(328, 0)">
+          <rect x="0" y="0" width="304" height="280" rx="8" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="16" y="16" width="272" height="180" fill="#CCCCCC"/>
+          <text x="152" y="106" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="16" y="220" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Leather Journal</text>
+          <text x="16" y="244" font-family="Arial, sans-serif" font-size="16" fill="#333333">$42</text>
+        </g>
+        
+        <g transform="translate(656, 0)">
+          <rect x="0" y="0" width="304" height="280" rx="8" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="16" y="16" width="272" height="180" fill="#CCCCCC"/>
+          <text x="152" y="106" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="16" y="220" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Candle Set</text>
+          <text x="16" y="244" font-family="Arial, sans-serif" font-size="16" fill="#333333">$36</text>
+        </g>
+        
+        <g transform="translate(984, 0)">
+          <rect x="0" y="0" width="296" height="280" rx="8" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="16" y="16" width="264" height="180" fill="#CCCCCC"/>
+          <text x="148" y="106" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="16" y="220" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Cutting Board</text>
+          <text x="16" y="244" font-family="Arial, sans-serif" font-size="16" fill="#333333">$78</text>
+        </g>
+      </g>
+    </g>
+    
+  </g>
+  
+  <!-- Wireframe Meta -->
+  <g transform="translate(80, 3370)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="10" fill="#999999">ArtisanCrafts - Product Detail Desktop | 1440px | 12-Col Grid | Jim Zhao | Dec 2025</text>
+  </g>
+  
+</svg>

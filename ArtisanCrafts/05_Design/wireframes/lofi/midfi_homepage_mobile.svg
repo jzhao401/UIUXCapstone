@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 375 4200" width="375" height="4200" xmlns="http://www.w3.org/2000/svg">
+  <title>Homepage — Mobile Mid-Fi Layout</title>
+  
+  <!-- Background -->
+  <rect width="375" height="4200" fill="#FFFFFF"/>
+  
+  <!-- ===== HEADER (64px sticky) ===== -->
+  <g id="Header—sticky">
+    <rect x="0" y="0" width="375" height="64" fill="#F5EFE7"/>
+    
+    <!-- Logo -->
+    <g id="Logo">
+      <circle cx="32" cy="32" r="16" fill="#8B6F47"/>
+      <text x="32" y="36" text-anchor="middle" font-family="Playfair Display" font-size="20" font-weight="700" fill="#FDFBF7">AC</text>
+    </g>
+    
+    <!-- Search Icon (compact) -->
+    <g id="Button/Icon—search">
+      <circle cx="343" cy="32" r="16" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="343" y="37" text-anchor="middle" font-size="14" fill="#8B6F47">🔍</text>
+    </g>
+    
+    <!-- Cart Icon -->
+    <g id="Button/Icon—cart">
+      <circle cx="295" cy="32" r="16" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="295" y="37" text-anchor="middle" font-size="14" fill="#8B6F47">🛒</text>
+      <circle cx="307" cy="22" r="6" fill="#C65D47"/>
+      <text x="307" y="25" text-anchor="middle" font-family="Inter" font-size="8" font-weight="700" fill="#FDFBF7">3</text>
+    </g>
+  </g>
+  
+  <!-- ===== HERO SECTION (400px, full width) ===== -->
+  <g id="Section—Hero">
+    <rect x="0" y="64" width="375" height="400" fill="#E8DED0"/>
+    <text x="187.5" y="264" text-anchor="middle" font-family="Inter" font-size="12" fill="#978D85">[Maker Hero Photo]</text>
+  </g>
+  
+  <!-- ===== MAKER STORY (stacked below hero) ===== -->
+  <g id="HeroContent">
+    <!-- Overline -->
+    <text x="16" y="490" font-family="Inter" font-size="11" font-weight="600" fill="#8B6F47" letter-spacing="1">FEATURED MAKER</text>
+    
+    <!-- Maker Name (H2) -->
+    <text x="16" y="530" font-family="Playfair Display" font-size="28" font-weight="700" fill="#2C1810">Sarah Martinez</text>
+    
+    <!-- Story Text -->
+    <text x="16" y="575" font-family="Inter" font-size="14" fill="#6B5D54">"I create handcrafted bowls</text>
+    <text x="16" y="595" font-family="Inter" font-size="14" fill="#6B5D54">using traditional pottery</text>
+    <text x="16" y="615" font-family="Inter" font-size="14" fill="#6B5D54">techniques. Each piece</text>
+    <text x="16" y="635" font-family="Inter" font-size="14" fill="#6B5D54">celebrates handmade art."</text>
+    
+    <!-- CTA Button (full width, 56px large) -->
+    <g id="Button/Primary—large">
+      <rect x="16" y="660" width="343" height="56" rx="4" fill="#8B6F47"/>
+      <text x="187.5" y="695" text-anchor="middle" font-family="Inter" font-size="16" font-weight="600" fill="#FDFBF7">Shop Their Work</text>
+    </g>
+  </g>
+  
+  <!-- ===== TRUST SIGNALS (stacked, 96px) ===== -->
+  <g id="Section—TrustSignals—mobile">
+    <rect x="0" y="744" width="375" height="96" fill="#F5EFE7"/>
+    
+    <text x="16" y="768" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">✓ 100% Authentic Handmade</text>
+    <text x="16" y="792" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">✓ Verified Artisans</text>
+    <text x="16" y="816" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">✓ Direct Maker Support</text>
+  </g>
+  
+  <!-- ===== NAVIGATION BUTTONS (stacked, 120px) ===== -->
+  <g id="Section—Navigation—mobile">
+    <!-- Browse by Maker -->
+    <g id="Button/Primary—default">
+      <rect x="16" y="860" width="343" height="48" rx="4" fill="#8B6F47"/>
+      <text x="187.5" y="889" text-anchor="middle" font-family="Inter" font-size="16" font-weight="600" fill="#FDFBF7">Browse by Maker</text>
+    </g>
+    
+    <!-- Browse by Category -->
+    <g id="Button/Secondary—default">
+      <rect x="16" y="928" width="343" height="48" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="187.5" y="957" text-anchor="middle" font-family="Inter" font-size="16" font-weight="600" fill="#8B6F47">Browse by Category</text>
+    </g>
+  </g>
+  
+  <!-- ===== GIFT GUIDES (horizontal scroll, 160px) ===== -->
+  <g id="Section—GiftGuides—mobile">
+    <!-- Title -->
+    <text x="16" y="1020" font-family="Playfair Display" font-size="20" font-weight="700" fill="#2C1810">Gift Guides</text>
+    
+    <!-- Note for horizontal scroll -->
+    <text x="16" y="1048" font-family="Inter" font-size="9" fill="#C65D47" font-style="italic">Mobile: Horizontal scroll — 3 visible, swipe for more</text>
+    
+    <!-- Gift Guide Card 1 -->
+    <g id="Component/GiftGuideCard—1">
+      <rect x="16" y="1060" width="160" height="100" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="96" y="1110" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#2C1810">Birthday</text>
+    </g>
+    
+    <!-- Gift Guide Card 2 -->
+    <g id="Component/GiftGuideCard—2">
+      <rect x="196" y="1060" width="160" height="100" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="276" y="1110" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#2C1810">Housewarming</text>
+    </g>
+    
+    <!-- Gift Guide Card 3 (partially visible) -->
+    <g id="Component/GiftGuideCard—3">
+      <rect x="376" y="1060" width="160" height="100" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="456" y="1110" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#2C1810">Self-Care</text>
+    </g>
+  </g>
+  
+  <!-- ===== FEATURED PRODUCTS (2-column grid, 1360px for 4 products × 2 rows) ===== -->
+  <g id="Section—FeaturedProducts—mobile">
+    <!-- Title -->
+    <text x="16" y="1200" font-family="Playfair Display" font-size="20" font-weight="700" fill="#2C1810">Featured</text>
+    
+    <!-- ROW 1 -->
+    <!-- Product Card 1 (left column) -->
+    <g id="Component/ProductCard—1">
+      <rect x="16" y="1220" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1220" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="97.75" y="1301" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <text x="24" y="1408" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">CERAMICS</text>
+      <text x="24" y="1428" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Handcrafted</text>
+      <text x="24" y="1448" font-family="Inter" font-size="11" fill="#6B5D54">by Sarah</text>
+      <text x="24" y="1468" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$45</text>
+    </g>
+    
+    <!-- Product Card 2 (right column) -->
+    <g id="Component/ProductCard—2">
+      <rect x="195.5" y="1220" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1220" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="277.25" y="1301" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <text x="203.5" y="1408" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">TEXTILES</text>
+      <text x="203.5" y="1428" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Woven Scarf</text>
+      <text x="203.5" y="1448" font-family="Inter" font-size="11" fill="#6B5D54">by Maria</text>
+      <text x="203.5" y="1468" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$62</text>
+    </g>
+    
+    <!-- ROW 2 -->
+    <!-- Product Card 3 (left column) -->
+    <g id="Component/ProductCard—3">
+      <rect x="16" y="1520" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1520" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="97.75" y="1601" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <text x="24" y="1708" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="24" y="1728" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Silver Rings</text>
+      <text x="24" y="1748" font-family="Inter" font-size="11" fill="#6B5D54">by Elena</text>
+      <text x="24" y="1768" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$85</text>
+    </g>
+    
+    <!-- Product Card 4 (right column) -->
+    <g id="Component/ProductCard—4">
+      <rect x="195.5" y="1520" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1520" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="277.25" y="1601" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <text x="203.5" y="1708" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">WOODWORK</text>
+      <text x="203.5" y="1728" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Cutting Board</text>
+      <text x="203.5" y="1748" font-family="Inter" font-size="11" fill="#6B5D54">by David</text>
+      <text x="203.5" y="1768" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$72</text>
+    </g>
+  </g>
+  
+  <!-- ===== HOW IT WORKS (stacked, 240px) ===== -->
+  <g id="Section—HowItWorks—mobile">
+    <!-- Title -->
+    <text x="16" y="1840" font-family="Playfair Display" font-size="20" font-weight="700" fill="#2C1810">How It Works</text>
+    
+    <!-- Step 1 -->
+    <g id="Component/ProcessCard—1">
+      <text x="16" y="1880" font-family="Inter" font-size="13" font-weight="600" fill="#8B6F47">01</text>
+      <text x="16" y="1906" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Discover Makers</text>
+      <text x="16" y="1928" font-family="Inter" font-size="12" fill="#6B5D54">Browse our curated collection</text>
+      <text x="16" y="1945" font-family="Inter" font-size="12" fill="#6B5D54">of artisans</text>
+    </g>
+    
+    <!-- Step 2 -->
+    <g id="Component/ProcessCard—2">
+      <text x="16" y="2000" font-family="Inter" font-size="13" font-weight="600" fill="#8B6F47">02</text>
+      <text x="16" y="2026" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Shop Authentic</text>
+      <text x="16" y="2048" font-family="Inter" font-size="12" fill="#6B5D54">Each product tells a maker's</text>
+      <text x="16" y="2065" font-family="Inter" font-size="12" fill="#6B5D54">story of craftsmanship</text>
+    </g>
+    
+    <!-- Step 3 -->
+    <g id="Component/ProcessCard—3">
+      <text x="16" y="2120" font-family="Inter" font-size="13" font-weight="600" fill="#8B6F47">03</text>
+      <text x="16" y="2146" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Support Artisans</text>
+      <text x="16" y="2168" font-family="Inter" font-size="12" fill="#6B5D54">Direct support to independent</text>
+      <text x="16" y="2185" font-family="Inter" font-size="12" fill="#6B5D54">makers</text>
+    </g>
+  </g>
+  
+  <!-- ===== VALUES FILTER (stacked, 200px) ===== -->
+  <g id="Section—ValuesFilter—mobile">
+    <!-- Title -->
+    <text x="16" y="2260" font-family="Playfair Display" font-size="20" font-weight="700" fill="#2C1810">Shop by Values</text>
+    
+    <!-- Filter Badge 1 -->
+    <g id="Badge/Filter—sustainable">
+      <rect x="16" y="2280" width="165" height="32" rx="4" fill="none" stroke="#8B6F47" stroke-width="1"/>
+      <text x="98.5" y="2302" text-anchor="middle" font-family="Inter" font-size="11" font-weight="600" fill="#6B5D54">Sustainable</text>
+    </g>
+    
+    <!-- Filter Badge 2 -->
+    <g id="Badge/Filter—women">
+      <rect x="194" y="2280" width="165" height="32" rx="4" fill="none" stroke="#8B6F47" stroke-width="1"/>
+      <text x="276.5" y="2302" text-anchor="middle" font-family="Inter" font-size="11" font-weight="600" fill="#6B5D54">Women-Owned</text>
+    </g>
+    
+    <!-- Filter Badge 3 -->
+    <g id="Badge/Filter—local">
+      <rect x="16" y="2330" width="165" height="32" rx="4" fill="none" stroke="#8B6F47" stroke-width="1"/>
+      <text x="98.5" y="2352" text-anchor="middle" font-family="Inter" font-size="11" font-weight="600" fill="#6B5D54">Local</text>
+    </g>
+    
+    <!-- Filter Badge 4 -->
+    <g id="Badge/Filter—zerowaste">
+      <rect x="194" y="2330" width="165" height="32" rx="4" fill="none" stroke="#8B6F47" stroke-width="1"/>
+      <text x="276.5" y="2352" text-anchor="middle" font-family="Inter" font-size="11" font-weight="600" fill="#6B5D54">Zero Waste</text>
+    </g>
+  </g>
+  
+  <!-- ===== FOOTER (200px) ===== -->
+  <g id="Footer—mobile">
+    <rect x="0" y="3400" width="375" height="200" fill="#F5EFE7"/>
+    
+    <!-- Footer Links -->
+    <text x="16" y="3430" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">About</text>
+    <text x="16" y="3453" font-family="Inter" font-size="11" fill="#6B5D54">Our Story</text>
+    <text x="16" y="3470" font-family="Inter" font-size="11" fill="#6B5D54">How It Works</text>
+    
+    <text x="150" y="3430" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">Support</text>
+    <text x="150" y="3453" font-family="Inter" font-size="11" fill="#6B5D54">Contact</text>
+    <text x="150" y="3470" font-family="Inter" font-size="11" fill="#6B5D54">FAQ</text>
+    
+    <text x="280" y="3430" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">Policies</text>
+    <text x="280" y="3453" font-family="Inter" font-size="11" fill="#6B5D54">Privacy</text>
+    <text x="280" y="3470" font-family="Inter" font-size="11" fill="#6B5D54">Terms</text>
+    
+    <!-- Copyright -->
+    <text x="16" y="3550" font-family="Inter" font-size="10" fill="#978D85">© 2025 ArtisanCrafts.</text>
+    <text x="16" y="3568" font-family="Inter" font-size="10" fill="#978D85">All rights reserved.</text>
+  </g>
+  
+</svg>

@@ -1,0 +1,112 @@
+<svg width="375" height="3200" viewBox="0 0 375 3200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="pdpMain" x="0" y="0" width="375" height="375" patternUnits="userSpaceOnUse">
+      <rect width="375" height="375" fill="#E8DCC8"/>
+      <circle cx="187" cy="187" r="80" fill="#D4C4A8" opacity="0.6"/>
+      <ellipse cx="187" cy="187" rx="120" ry="60" fill="#C4B498" opacity="0.4"/>
+    </pattern>
+  </defs>
+  
+  <rect width="375" height="3200" fill="#FDFBF7"/>
+  
+  <!-- Header -->
+  <rect width="375" height="64" fill="#2C1810"/>
+  <g transform="translate(16, 20)">
+    <path d="M0 12 L8 6 L8 18 Z" fill="#FDFBF7"/>
+    <text x="24" y="18" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="14">Back</text>
+  </g>
+  <circle cx="187.5" cy="32" r="18" fill="#8B6F47"/>
+  <text x="187.5" y="41" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="20" text-anchor="middle">AC</text>
+  
+  <!-- Image Carousel -->
+  <rect y="64" width="375" height="375" fill="url(#pdpMain)"/>
+  <g transform="translate(167.5, 420)">
+    <circle cx="0" cy="0" r="4" fill="#8B6F47"/>
+    <circle cx="12" cy="0" r="4" fill="#E8DCC8"/>
+    <circle cx="24" cy="0" r="4" fill="#E8DCC8"/>
+    <circle cx="36" cy="0" r="4" fill="#E8DCC8"/>
+  </g>
+  
+  <!-- Product Info -->
+  <g transform="translate(16, 455)">
+    <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="24">Handcrafted Bowl</text>
+    <text y="32" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="22">$45.00</text>
+    <text y="62" fill="#6B5D54" font-family="Inter" font-size="13">⭐⭐⭐⭐⭐ (24 reviews)</text>
+  </g>
+  
+  <!-- Maker Snippet -->
+  <g transform="translate(16, 551)">
+    <rect width="343" height="100" rx="6" fill="#F5EFE7"/>
+    <circle cx="24" cy="50" r="32" fill="#C4A57B"/>
+    <g transform="translate(72, 32)">
+      <text y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-style="italic" font-size="14">Sarah Martinez</text>
+      <text y="20" fill="#6B5D54" font-family="Inter" font-size="12">Pottery Artist</text>
+      <text y="40" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="12">Meet the maker →</text>
+    </g>
+  </g>
+  
+  <!-- Details Accordion -->
+  <g transform="translate(16, 675)">
+    <rect width="343" height="48" rx="4" fill="#FFFFFF" stroke="#E8DCC8" stroke-width="1"/>
+    <text x="16" y="30" fill="#2C1810" font-family="Inter" font-weight="700" font-size="14">Description</text>
+    <text x="320" y="30" fill="#8B6F47" font-size="18">▼</text>
+    
+    <rect y="56" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#E8DCC8" stroke-width="1"/>
+    <text x="16" y="86" fill="#2C1810" font-family="Inter" font-weight="700" font-size="14">Specifications</text>
+    <text x="320" y="86" fill="#978D85" font-size="18">▶</text>
+    
+    <rect y="112" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#E8DCC8" stroke-width="1"/>
+    <text x="16" y="142" fill="#2C1810" font-family="Inter" font-weight="700" font-size="14">Shipping</text>
+    <text x="320" y="142" fill="#978D85" font-size="18">▶</text>
+  </g>
+  
+  <!-- Reviews -->
+  <g transform="translate(16, 859)">
+    <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="18">Customer Reviews</text>
+    
+    <rect y="28" width="343" height="120" rx="6" fill="#FFFFFF"/>
+    <g transform="translate(16, 48)">
+      <text y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="12">⭐⭐⭐⭐⭐ Sarah K.</text>
+      <text y="24" fill="#6B5D54" font-family="Inter" font-size="12">"Beautiful craftsmanship!</text>
+      <text y="40" fill="#6B5D54" font-family="Inter" font-size="12">Worth every penny."</text>
+      <text y="70" fill="#978D85" font-family="Inter" font-size="11">2 weeks ago</text>
+    </g>
+    
+    <rect y="156" width="343" height="120" rx="6" fill="#FFFFFF"/>
+    <g transform="translate(16, 176)">
+      <text y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="12">⭐⭐⭐⭐⭐ Michael T.</text>
+      <text y="24" fill="#6B5D54" font-family="Inter" font-size="12">"Perfect gift. Great quality."</text>
+      <text y="70" fill="#978D85" font-family="Inter" font-size="11">1 month ago</text>
+    </g>
+  </g>
+  
+  <!-- More Products -->
+  <g transform="translate(16, 1163)">
+    <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="18">More from Sarah</text>
+    
+    <g transform="translate(0, 28)">
+      <rect width="163.5" height="220" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="163.5" rx="6" fill="#E8DCC8"/>
+      <g transform="translate(8, 173)">
+        <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">CERAMICS</text>
+        <text y="18" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="13">Vase</text>
+        <text y="38" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$65.00</text>
+      </g>
+      
+      <rect x="179.5" width="163.5" height="220" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="163.5" rx="6" fill="#E0D5C0"/>
+      <g transform="translate(187.5, 173)">
+        <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">CERAMICS</text>
+        <text y="18" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="13">Plates</text>
+        <text y="38" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$38.00</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Sticky Add to Cart -->
+  <g transform="translate(0, 3136)">
+    <rect width="375" height="64" fill="#FDFBF7" filter="drop-shadow(0 -2px 8px rgba(0,0,0,0.1))"/>
+    <rect x="16" y="8" width="343" height="48" fill="#8B6F47"/>
+    <text x="187.5" y="37" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="16" text-anchor="middle">Add to Cart - $45.00</text>
+  </g>
+</svg>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 375 3200" width="375" height="3200" xmlns="http://www.w3.org/2000/svg">
+  <title>Product Detail Page — Mobile Mid-Fi Layout</title>
+  
+  <!-- Background -->
+  <rect width="375" height="3200" fill="#FFFFFF"/>
+  
+  <!-- ===== HEADER (64px sticky) ===== -->
+  <g id="Header—sticky">
+    <rect x="0" y="0" width="375" height="64" fill="#F5EFE7"/>
+    <g id="Logo">
+      <circle cx="32" cy="32" r="16" fill="#8B6F47"/>
+      <text x="32" y="36" text-anchor="middle" font-family="Playfair Display" font-size="20" font-weight="700" fill="#FDFBF7">AC</text>
+    </g>
+    <g id="Button/Icon—back">
+      <text x="343" y="40" font-family="Inter" font-size="18" fill="#8B6F47">←</text>
+    </g>
+    <g id="Button/Icon—cart">
+      <circle cx="295" cy="32" r="16" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="295" y="37" text-anchor="middle" font-size="12" fill="#8B6F47">🛒</text>
+      <circle cx="307" cy="22" r="6" fill="#C65D47"/>
+      <text x="307" y="25" text-anchor="middle" font-family="Inter" font-size="8" font-weight="700" fill="#FDFBF7">1</text>
+    </g>
+  </g>
+  
+  <!-- ===== IMAGE CAROUSEL (full width, swipeable note) ===== -->
+  <g id="Section—ImageCarousel">
+    <rect x="0" y="64" width="375" height="400" fill="#E8DED0"/>
+    <text x="187.5" y="264" text-anchor="middle" font-family="Inter" font-size="12" fill="#978D85">[Product Image - Swipeable]</text>
+    <!-- Dot indicators -->
+    <circle cx="175" cy="440" r="4" fill="#8B6F47"/>
+    <circle cx="187.5" cy="440" r="4" fill="#D4C5B9"/>
+    <circle cx="200" cy="440" r="4" fill="#D4C5B9"/>
+    <text x="187.5" y="465" text-anchor="middle" font-family="Inter" font-size="9" fill="#978D85">Swipe for more photos</text>
+  </g>
+  
+  <!-- ===== QUICK INFO BAR ===== -->
+  <g id="QuickInfo">
+    <!-- Product Name -->
+    <text x="16" y="505" font-family="Playfair Display" font-size="22" font-weight="700" fill="#2C1810">Handcrafted Bowl</text>
+    <!-- Price -->
+    <text x="16" y="535" font-family="Inter" font-size="24" font-weight="700" fill="#8B6F47">$45.00</text>
+    <!-- Rating -->
+    <text x="16" y="560" font-family="Inter" font-size="12" font-weight="600" fill="#8B6F47">⭐⭐⭐⭐⭐ (42 reviews)</text>
+  </g>
+  
+  <!-- ===== MAKER SNIPPET CARD ===== -->
+  <g id="Component/MakerSnippet">
+    <rect x="16" y="575" width="343" height="100" rx="8" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+    <circle cx="41" cy="615" r="18" fill="#D4C5B9"/>
+    <text x="71" y="610" font-family="Inter" font-size="13" font-weight="600" fill="#2C1810">Sarah Martinez</text>
+    <text x="71" y="628" font-family="Inter" font-size="11" fill="#6B5D54">Pottery artist based in Portland</text>
+    <text x="71" y="648" font-family="Inter" font-size="11" font-weight="600" fill="#8B6F47" text-decoration="underline">Meet the maker →</text>
+  </g>
+  
+  <!-- ===== SPECIFICATIONS (accordion collapsed) ===== -->
+  <g id="Section—Specifications">
+    <!-- Header (expandable) -->
+    <g id="AccordionHeader—specs">
+      <text x="16" y="705" font-family="Inter" font-size="14" font-weight="600" fill="#2C1810">Specifications</text>
+      <text x="335" y="705" font-family="Inter" font-size="16" fill="#8B6F47">▼</text>
+    </g>
+    <!-- Collapsed content (visible when expanded) -->
+    <text x="16" y="738" font-family="Inter" font-size="12" fill="#6B5D54">Dimensions: 6" diameter × 3" height</text>
+    <text x="16" y="758" font-family="Inter" font-size="12" fill="#6B5D54">Material: Ceramic</text>
+    <text x="16" y="778" font-family="Inter" font-size="12" fill="#6B5D54">Weight: 0.8 lbs</text>
+    <text x="16" y="798" font-family="Inter" font-size="12" fill="#6B5D54">Care: Hand wash recommended</text>
+  </g>
+  
+  <!-- ===== ADD TO CART BUTTON (56px, sticky bottom indicator) ===== -->
+  <g id="Button/Primary—large">
+    <rect x="16" y="840" width="343" height="56" rx="4" fill="#8B6F47"/>
+    <text x="187.5" y="875" text-anchor="middle" font-family="Inter" font-size="16" font-weight="600" fill="#FDFBF7">Add to Cart</text>
+  </g>
+  
+  <!-- ===== APPLE PAY BUTTON ===== -->
+  <g id="Button/ApplePay">
+    <rect x="16" y="916" width="343" height="48" rx="4" fill="#000000"/>
+    <text x="187.5" y="945" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#FFFFFF">Pay with Apple Pay</text>
+  </g>
+  
+  <!-- ===== SHIPPING CALCULATOR ===== -->
+  <g id="Section—ShippingCalculator">
+    <text x="16" y="1010" font-family="Inter" font-size="14" font-weight="600" fill="#2C1810">Shipping</text>
+    
+    <g id="Form/TextInput—zipcode">
+      <rect x="16" y="1030" width="200" height="40" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+      <text x="26" y="1055" font-family="Inter" font-size="13" fill="#978D85">Enter ZIP code</text>
+    </g>
+    
+    <g id="Button/Secondary—small">
+      <rect x="232" y="1030" width="127" height="40" rx="4" fill="none" stroke="#8B6F47" stroke-width="1"/>
+      <text x="295.5" y="1055" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#8B6F47">Calculate</text>
+    </g>
+    
+    <text x="16" y="1090" font-family="Inter" font-size="12" fill="#6B5D54">Maker processing: 7-10 days</text>
+    <text x="16" y="1110" font-family="Inter" font-size="12" fill="#6B5D54">Est. shipping: 5-7 business days</text>
+    <text x="16" y="1130" font-family="Inter" font-size="12" font-weight="600" fill="#8B6F47">Shipping cost: Will be calculated</text>
+  </g>
+  
+  <!-- ===== VALUES BADGES ===== -->
+  <g id="Section—Values">
+    <text x="16" y="1180" font-family="Inter" font-size="11" font-weight="600" fill="#8B6F47">🌱 Sustainable</text>
+    <text x="120" y="1180" font-family="Inter" font-size="11" font-weight="600" fill="#8B6F47">♀️ Women-Owned</text>
+    <text x="240" y="1180" font-family="Inter" font-size="11" font-weight="600" fill="#8B6F47">✓ Verified</text>
+  </g>
+  
+  <!-- ===== REVIEWS SECTION ===== -->
+  <g id="Section—Reviews">
+    <text x="16" y="1240" font-family="Playfair Display" font-size="18" font-weight="700" fill="#2C1810">Customer Reviews</text>
+    
+    <!-- Review 1 -->
+    <g id="ReviewCard—1">
+      <rect x="16" y="1260" width="343" height="160" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="24" y="1282" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">⭐⭐⭐⭐⭐ Sarah K.</text>
+      <text x="24" y="1302" font-family="Inter" font-size="12" fill="#6B5D54">"Beautiful craftsmanship!</text>
+      <text x="24" y="1320" font-family="Inter" font-size="12" fill="#6B5D54">Worth every penny."</text>
+      <text x="24" y="1400" font-family="Inter" font-size="10" fill="#978D85">2 weeks ago</text>
+    </g>
+    
+    <!-- Review 2 -->
+    <g id="ReviewCard—2">
+      <rect x="16" y="1440" width="343" height="160" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="24" y="1462" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">⭐⭐⭐⭐⭐ Michael T.</text>
+      <text x="24" y="1482" font-family="Inter" font-size="12" fill="#6B5D54">"Perfect gift for my</text>
+      <text x="24" y="1500" font-family="Inter" font-size="12" fill="#6B5D54">partner. Great quality."</text>
+      <text x="24" y="1580" font-family="Inter" font-size="10" fill="#978D85">1 month ago</text>
+    </g>
+  </g>
+  
+  <!-- ===== MORE FROM THIS MAKER (2-column) ===== -->
+  <g id="Section—MoreFromMaker">
+    <text x="16" y="1660" font-family="Playfair Display" font-size="18" font-weight="700" fill="#2C1810">More from Sarah</text>
+    
+    <!-- Card 1 -->
+    <g id="Component/ProductCard—related—1">
+      <rect x="16" y="1680" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1680" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="97.75" y="1761" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Image]</text>
+      <text x="24" y="1868" font-family="Inter" font-size="10" fill="#978D85">CERAMICS</text>
+      <text x="24" y="1888" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Vase</text>
+      <text x="24" y="1908" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$65</text>
+    </g>
+    
+    <!-- Card 2 -->
+    <g id="Component/ProductCard—related—2">
+      <rect x="195.5" y="1680" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1680" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="277.25" y="1761" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Image]</text>
+      <text x="203.5" y="1868" font-family="Inter" font-size="10" fill="#978D85">CERAMICS</text>
+      <text x="203.5" y="1888" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Plates</text>
+      <text x="203.5" y="1908" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$38</text>
+    </g>
+    
+    <!-- Row 2 -->
+    <!-- Card 3 -->
+    <g id="Component/ProductCard—related—3">
+      <rect x="16" y="1980" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1980" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="97.75" y="2061" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Image]</text>
+      <text x="24" y="2168" font-family="Inter" font-size="10" fill="#978D85">CERAMICS</text>
+      <text x="24" y="2188" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Mug</text>
+      <text x="24" y="2208" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$28</text>
+    </g>
+    
+    <!-- Card 4 -->
+    <g id="Component/ProductCard—related—4">
+      <rect x="195.5" y="1980" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1980" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="277.25" y="2061" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Image]</text>
+      <text x="203.5" y="2168" font-family="Inter" font-size="10" fill="#978D85">CERAMICS</text>
+      <text x="203.5" y="2188" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Teapot</text>
+      <text x="203.5" y="2208" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$82</text>
+    </g>
+  </g>
+  
+  <!-- ===== FOOTER ===== -->
+  <g id="Footer—mobile">
+    <rect x="0" y="2900" width="375" height="300" fill="#F5EFE7"/>
+    <text x="16" y="2930" font-family="Inter" font-size="11" font-weight="600" fill="#2C1810">About</text>
+    <text x="16" y="2950" font-family="Inter" font-size="10" fill="#6B5D54">Our Story</text>
+    <text x="150" y="2930" font-family="Inter" font-size="11" font-weight="600" fill="#2C1810">Support</text>
+    <text x="150" y="2950" font-family="Inter" font-size="10" fill="#6B5D54">Contact</text>
+    <text x="280" y="2930" font-family="Inter" font-size="11" font-weight="600" fill="#2C1810">Policies</text>
+    <text x="280" y="2950" font-family="Inter" font-size="10" fill="#6B5D54">Privacy</text>
+    <text x="16" y="3050" font-family="Inter" font-size="9" fill="#978D85">© 2025 ArtisanCrafts</text>
+  </g>
+  
+</svg>

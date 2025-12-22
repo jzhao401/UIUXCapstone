@@ -1,0 +1,388 @@
+<svg viewBox="0 0 375 3800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="3800" fill="#FFFFFF"/>
+  
+  <!-- Content Container: 343px with 16px margins -->
+  <g transform="translate(16, 0)">
+    
+    <!-- ========================================
+         STICKY HEADER (Height: 64px)
+         Components: Logo, Search Icon, Cart Icon
+    ========================================= -->
+    <g id="header">
+      <!-- Header Background -->
+      <rect x="0" y="0" width="343" height="64" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+      
+      <!-- Logo (Left) -->
+      <rect x="8" y="16" width="100" height="32" rx="4" fill="#333333"/>
+      <text x="58" y="36" font-family="Arial, sans-serif" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ArtisanCrafts</text>
+      
+      <!-- Search Icon (Right) -->
+      <circle cx="275" cy="32" r="16" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+      <circle cx="273" cy="30" r="6" stroke="#666666" stroke-width="2" fill="none"/>
+      <line x1="277" y1="34" x2="280" y2="37" stroke="#666666" stroke-width="2"/>
+      
+      <!-- Cart Icon (Far Right) -->
+      <g transform="translate(303, 20)">
+        <rect x="0" y="0" width="20" height="20" rx="2" fill="none" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="10" cy="10" r="2" fill="#333333"/>
+        <circle cx="32" cy="20" r="8" fill="#FF0000"/>
+        <text x="32" y="24" font-family="Arial, sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         HERO: MAKER SPOTLIGHT (Height: 400px)
+         Components: Full-width maker photo + story
+    ========================================= -->
+    <g id="hero-maker-spotlight" transform="translate(0, 80)">
+      <!-- Hero Background -->
+      <rect x="0" y="0" width="343" height="400" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+      
+      <!-- Maker Photo (60% of viewport height = 240px) -->
+      <rect x="0" y="0" width="343" height="240" fill="#CCCCCC"/>
+      <text x="171.5" y="110" font-family="Arial, sans-serif" font-size="14" fill="#666666" text-anchor="middle">[Maker Portrait]</text>
+      <text x="171.5" y="130" font-family="Arial, sans-serif" font-size="12" fill="#999999" text-anchor="middle">Sarah in her workshop</text>
+      
+      <!-- Story Section -->
+      <g transform="translate(16, 256)">
+        <!-- Label -->
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="10" fill="#666666" font-weight="bold">FEATURED MAKER</text>
+        
+        <!-- Maker Name -->
+        <text x="0" y="24" font-family="Arial, sans-serif" font-size="20" fill="#333333" font-weight="bold">Meet Sarah Chen</text>
+        
+        <!-- Verified Badge -->
+        <circle cx="0" cy="40" r="6" fill="#4CAF50"/>
+        <path d="M -2 40 L -1 42 L 2 38" stroke="#FFFFFF" stroke-width="1" fill="none"/>
+        <text x="12" y="44" font-family="Arial, sans-serif" font-size="10" fill="#666666">Verified Artisan</text>
+        
+        <!-- Story Hook -->
+        <text x="0" y="68" font-family="Arial, sans-serif" font-size="13" fill="#333333">
+          <tspan x="0" dy="0">"I create handmade ceramic</tspan>
+          <tspan x="0" dy="18">tableware inspired by Pacific</tspan>
+          <tspan x="0" dy="18">Northwest nature."</tspan>
+        </text>
+        
+        <!-- CTA Button (Full-width, 48px height for touch) -->
+        <rect x="0" y="120" width="311" height="48" rx="4" fill="#333333"/>
+        <text x="155.5" y="148" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Shop Her Work</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         TRUST SIGNALS BAR (Height: 72px)
+         Components: 3 trust signals (stacked vertically on small screen, or horizontal scroll)
+    ========================================= -->
+    <g id="trust-signals" transform="translate(0, 496)">
+      <rect x="0" y="0" width="343" height="72" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+      
+      <!-- Horizontal scroll container with 3 signals -->
+      <!-- Signal 1: 100% Authentic -->
+      <g transform="translate(12, 16)">
+        <circle cx="12" cy="12" r="12" fill="#4CAF50"/>
+        <path d="M 8 12 L 11 15 L 16 9" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+        <text x="32" y="18" font-family="Arial, sans-serif" font-size="11" fill="#333333" font-weight="bold">100% Handmade</text>
+      </g>
+      
+      <!-- Signal 2: Verified -->
+      <g transform="translate(12, 44)">
+        <rect x="0" y="0" width="24" height="24" rx="12" fill="#2196F3"/>
+        <circle cx="12" cy="9" r="4" fill="#FFFFFF"/>
+        <path d="M 7 17 Q 9.5 15 12 15 Q 14.5 15 17 17" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+        <text x="32" y="18" font-family="Arial, sans-serif" font-size="11" fill="#333333" font-weight="bold">Verified Artisans</text>
+      </g>
+      
+      <!-- Signal 3: Direct Support (Second Column) -->
+      <g transform="translate(180, 30)">
+        <rect x="0" y="2" width="24" height="20" rx="2" fill="#FF9800"/>
+        <path d="M 12 6 L 12 18 M 9 9 L 15 9 M 9 12 L 15 12 M 9 15 L 15 15" stroke="#FFFFFF" stroke-width="1.5"/>
+        <text x="32" y="16" font-family="Arial, sans-serif" font-size="11" fill="#333333" font-weight="bold">Direct Support</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         PRIMARY NAVIGATION (Height: 120px)
+         Components: Stacked CTAs
+    ========================================= -->
+    <g id="primary-navigation" transform="translate(0, 584)">
+      <rect x="0" y="0" width="343" height="136" fill="#FFFFFF"/>
+      
+      <!-- Title -->
+      <text x="171.5" y="24" font-family="Arial, sans-serif" font-size="18" fill="#333333" text-anchor="middle" font-weight="bold">Discover Handmade Goods</text>
+      
+      <!-- Primary CTA: Browse by Maker (Full-width, 48px) -->
+      <rect x="0" y="44" width="343" height="48" rx="4" fill="#333333"/>
+      <text x="171.5" y="72" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Browse by Maker</text>
+      
+      <!-- Secondary CTA: Browse by Category (Full-width, 48px) -->
+      <rect x="0" y="100" width="343" height="48" rx="4" fill="none" stroke="#333333" stroke-width="2"/>
+      <text x="171.5" y="128" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Browse by Category</text>
+    </g>
+    
+    <!-- ========================================
+         GIFT GUIDE TILES (Horizontal Scroll)
+         Height: 280px (3 tiles visible, more off-screen)
+    ========================================= -->
+    <g id="gift-guides" transform="translate(0, 744)">
+      <!-- Section Title -->
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">Shop by Occasion</text>
+      
+      <!-- Horizontal scroll container -->
+      <!-- Note: In actual implementation, this would be a scrollable container -->
+      
+      <!-- Tile 1: Birthday (160px width) -->
+      <g transform="translate(0, 24)">
+        <rect x="0" y="0" width="160" height="220" rx="8" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="8" y="8" width="144" height="160" fill="#CCCCCC"/>
+        <text x="80" y="88" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Gift Image]</text>
+        <text x="80" y="192" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Birthday Gifts</text>
+      </g>
+      
+      <!-- Tile 2: Housewarming (160px width) -->
+      <g transform="translate(172, 24)">
+        <rect x="0" y="0" width="160" height="220" rx="8" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="8" y="8" width="144" height="160" fill="#CCCCCC"/>
+        <text x="80" y="88" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Gift Image]</text>
+        <text x="80" y="192" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Housewarming</text>
+      </g>
+      
+      <!-- Note: More tiles would be off-screen right, accessible via horizontal scroll -->
+      <text x="340" y="124" font-family="Arial, sans-serif" font-size="20" fill="#CCCCCC" text-anchor="end">→</text>
+    </g>
+    
+    <!-- ========================================
+         FEATURED PRODUCTS GRID (2-column)
+         Height: Variable (4 rows = 1600px)
+    ========================================= -->
+    <g id="featured-products" transform="translate(0, 1072)">
+      <!-- Section Title -->
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">Featured Products</text>
+      
+      <!-- Row 1 -->
+      <!-- Product Card 1 -->
+      <g transform="translate(0, 24)">
+        <rect x="0" y="0" width="165" height="310" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <!-- Product Image -->
+        <rect x="4" y="4" width="157" height="180" rx="4" fill="#CCCCCC"/>
+        <text x="82.5" y="94" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+        <!-- Maker Face Overlay -->
+        <circle cx="145" cy="24" r="16" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="145" cy="21" r="5" fill="#333333"/>
+        <path d="M 139 27 Q 142 25 145 25 Q 148 25 151 27" stroke="#333333" stroke-width="1" fill="none"/>
+        <!-- Product Info -->
+        <text x="8" y="204" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Ceramic Plate</text>
+        <text x="8" y="222" font-family="Arial, sans-serif" font-size="11" fill="#666666">by Sarah Chen</text>
+        <text x="8" y="246" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">$48</text>
+        <circle cx="42" cy="242" r="5" fill="#4CAF50"/>
+        <path d="M 40 242 L 41 244 L 44 240" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+      </g>
+      
+      <!-- Product Card 2 -->
+      <g transform="translate(178, 24)">
+        <rect x="0" y="0" width="165" height="310" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="4" y="4" width="157" height="180" rx="4" fill="#CCCCCC"/>
+        <text x="82.5" y="94" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+        <circle cx="145" cy="24" r="16" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="145" cy="21" r="5" fill="#333333"/>
+        <path d="M 139 27 Q 142 25 145 25 Q 148 25 151 27" stroke="#333333" stroke-width="1" fill="none"/>
+        <text x="8" y="204" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Wool Scarf</text>
+        <text x="8" y="222" font-family="Arial, sans-serif" font-size="11" fill="#666666">by Maria Lopez</text>
+        <text x="8" y="246" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">$65</text>
+        <circle cx="42" cy="242" r="5" fill="#4CAF50"/>
+        <path d="M 40 242 L 41 244 L 44 240" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+      </g>
+      
+      <!-- Row 2 -->
+      <g transform="translate(0, 350)">
+        <rect x="0" y="0" width="165" height="310" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="4" y="4" width="157" height="180" rx="4" fill="#CCCCCC"/>
+        <text x="82.5" y="94" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+        <circle cx="145" cy="24" r="16" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="145" cy="21" r="5" fill="#333333"/>
+        <path d="M 139 27 Q 142 25 145 25 Q 148 25 151 27" stroke="#333333" stroke-width="1" fill="none"/>
+        <text x="8" y="204" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Leather Journal</text>
+        <text x="8" y="222" font-family="Arial, sans-serif" font-size="11" fill="#666666">by James Wilson</text>
+        <text x="8" y="246" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">$42</text>
+        <circle cx="42" cy="242" r="5" fill="#4CAF50"/>
+        <path d="M 40 242 L 41 244 L 44 240" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+      </g>
+      
+      <g transform="translate(178, 350)">
+        <rect x="0" y="0" width="165" height="310" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="4" y="4" width="157" height="180" rx="4" fill="#CCCCCC"/>
+        <text x="82.5" y="94" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+        <circle cx="145" cy="24" r="16" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="145" cy="21" r="5" fill="#333333"/>
+        <path d="M 139 27 Q 142 25 145 25 Q 148 25 151 27" stroke="#333333" stroke-width="1" fill="none"/>
+        <text x="8" y="204" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Candle Set</text>
+        <text x="8" y="222" font-family="Arial, sans-serif" font-size="11" fill="#666666">by Emma Davis</text>
+        <text x="8" y="246" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">$36</text>
+        <circle cx="42" cy="242" r="5" fill="#4CAF50"/>
+        <path d="M 40 242 L 41 244 L 44 240" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+      </g>
+      
+      <!-- Row 3 -->
+      <g transform="translate(0, 676)">
+        <rect x="0" y="0" width="165" height="310" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="4" y="4" width="157" height="180" rx="4" fill="#CCCCCC"/>
+        <text x="82.5" y="94" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+        <circle cx="145" cy="24" r="16" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="145" cy="21" r="5" fill="#333333"/>
+        <path d="M 139 27 Q 142 25 145 25 Q 148 25 151 27" stroke="#333333" stroke-width="1" fill="none"/>
+        <text x="8" y="204" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Cutting Board</text>
+        <text x="8" y="222" font-family="Arial, sans-serif" font-size="11" fill="#666666">by Tom Anderson</text>
+        <text x="8" y="246" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">$78</text>
+        <circle cx="42" cy="242" r="5" fill="#4CAF50"/>
+        <path d="M 40 242 L 41 244 L 44 240" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+      </g>
+      
+      <g transform="translate(178, 676)">
+        <rect x="0" y="0" width="165" height="310" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="4" y="4" width="157" height="180" rx="4" fill="#CCCCCC"/>
+        <text x="82.5" y="94" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+        <circle cx="145" cy="24" r="16" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="145" cy="21" r="5" fill="#333333"/>
+        <path d="M 139 27 Q 142 25 145 25 Q 148 25 151 27" stroke="#333333" stroke-width="1" fill="none"/>
+        <text x="8" y="204" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Wall Hanging</text>
+        <text x="8" y="222" font-family="Arial, sans-serif" font-size="11" fill="#666666">by Lisa Chen</text>
+        <text x="8" y="246" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">$92</text>
+        <circle cx="42" cy="242" r="5" fill="#4CAF50"/>
+        <path d="M 40 242 L 41 244 L 44 240" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+      </g>
+      
+      <!-- Row 4 -->
+      <g transform="translate(0, 1002)">
+        <rect x="0" y="0" width="165" height="310" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="4" y="4" width="157" height="180" rx="4" fill="#CCCCCC"/>
+        <text x="82.5" y="94" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+        <circle cx="145" cy="24" r="16" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="145" cy="21" r="5" fill="#333333"/>
+        <path d="M 139 27 Q 142 25 145 25 Q 148 25 151 27" stroke="#333333" stroke-width="1" fill="none"/>
+        <text x="8" y="204" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Soap Set</text>
+        <text x="8" y="222" font-family="Arial, sans-serif" font-size="11" fill="#666666">by Rachel Green</text>
+        <text x="8" y="246" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">$28</text>
+        <circle cx="42" cy="242" r="5" fill="#4CAF50"/>
+        <path d="M 40 242 L 41 244 L 44 240" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+      </g>
+      
+      <g transform="translate(178, 1002)">
+        <rect x="0" y="0" width="165" height="310" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <rect x="4" y="4" width="157" height="180" rx="4" fill="#CCCCCC"/>
+        <text x="82.5" y="94" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+        <circle cx="145" cy="24" r="16" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+        <circle cx="145" cy="21" r="5" fill="#333333"/>
+        <path d="M 139 27 Q 142 25 145 25 Q 148 25 151 27" stroke="#333333" stroke-width="1" fill="none"/>
+        <text x="8" y="204" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Pottery Vase</text>
+        <text x="8" y="222" font-family="Arial, sans-serif" font-size="11" fill="#666666">by David Kim</text>
+        <text x="8" y="246" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">$54</text>
+        <circle cx="42" cy="242" r="5" fill="#4CAF50"/>
+        <path d="M 40 242 L 41 244 L 44 240" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         HOW IT WORKS SECTION (Height: 420px)
+         Components: 3 steps stacked vertically
+    ========================================= -->
+    <g id="how-it-works" transform="translate(0, 2768)">
+      <!-- Section Background -->
+      <rect x="-16" y="0" width="375" height="420" fill="#F5F5F5"/>
+      
+      <!-- Section Title -->
+      <text x="171.5" y="40" font-family="Arial, sans-serif" font-size="18" fill="#333333" text-anchor="middle" font-weight="bold">How It Works</text>
+      
+      <!-- Step 1 -->
+      <g transform="translate(60, 80)">
+        <circle cx="40" cy="30" r="30" fill="#4CAF50"/>
+        <text x="40" y="38" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+        <text x="40" y="88" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Discover Makers</text>
+        <text x="40" y="108" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">Browse authentic artisans</text>
+        <text x="40" y="124" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">and their unique stories</text>
+      </g>
+      
+      <!-- Step 2 -->
+      <g transform="translate(60, 210)">
+        <circle cx="40" cy="30" r="30" fill="#2196F3"/>
+        <text x="40" y="38" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+        <text x="40" y="88" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Shop Authentic</text>
+        <text x="40" y="108" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">Every item is genuinely</text>
+        <text x="40" y="124" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">handmade and verified</text>
+      </g>
+      
+      <!-- Step 3 -->
+      <g transform="translate(60, 340)">
+        <circle cx="40" cy="30" r="30" fill="#FF9800"/>
+        <text x="40" y="38" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+        <text x="40" y="88" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Support Artisans</text>
+        <text x="40" y="108" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">Your purchase directly</text>
+        <text x="40" y="124" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">supports independent makers</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         FOOTER (Height: 400px)
+         Components: Stacked links
+    ========================================= -->
+    <g id="footer" transform="translate(0, 3240)">
+      <!-- Footer Background -->
+      <rect x="-16" y="0" width="375" height="400" fill="#333333"/>
+      
+      <!-- Section: About -->
+      <g transform="translate(0, 32)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold">About ArtisanCrafts</text>
+        <text x="0" y="24" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">Our Story</text>
+        <text x="0" y="44" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">How It Works</text>
+        <text x="0" y="64" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">Meet Our Makers</text>
+      </g>
+      
+      <!-- Section: Shop -->
+      <g transform="translate(0, 128)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold">Shop</text>
+        <text x="0" y="24" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">Browse by Maker</text>
+        <text x="0" y="44" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">Browse by Category</text>
+        <text x="0" y="64" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">Gift Guides</text>
+      </g>
+      
+      <!-- Section: Help -->
+      <g transform="translate(0, 224)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold">Help & Support</text>
+        <text x="0" y="24" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">FAQ</text>
+        <text x="0" y="44" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">Contact Us</text>
+        <text x="0" y="64" font-family="Arial, sans-serif" font-size="12" fill="#CCCCCC">Shipping & Returns</text>
+      </g>
+      
+      <!-- Social Media -->
+      <g transform="translate(0, 320)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold">Follow Us</text>
+        <g transform="translate(0, 16)">
+          <circle cx="16" cy="16" r="14" fill="#FFFFFF"/>
+          <text x="16" y="21" font-family="Arial, sans-serif" font-size="10" fill="#333333" text-anchor="middle" font-weight="bold">fb</text>
+          
+          <circle cx="48" cy="16" r="14" fill="#FFFFFF"/>
+          <text x="48" y="21" font-family="Arial, sans-serif" font-size="10" fill="#333333" text-anchor="middle" font-weight="bold">ig</text>
+          
+          <circle cx="80" cy="16" r="14" fill="#FFFFFF"/>
+          <text x="80" y="21" font-family="Arial, sans-serif" font-size="10" fill="#333333" text-anchor="middle" font-weight="bold">tw</text>
+          
+          <circle cx="112" cy="16" r="14" fill="#FFFFFF"/>
+          <text x="112" y="21" font-family="Arial, sans-serif" font-size="10" fill="#333333" text-anchor="middle" font-weight="bold">pi</text>
+        </g>
+      </g>
+    </g>
+    
+    <!-- Bottom Legal (Outside main content area) -->
+    <g transform="translate(0, 3680)">
+      <rect x="-16" y="0" width="375" height="1" fill="#666666"/>
+      <text x="171.5" y="24" font-family="Arial, sans-serif" font-size="10" fill="#999999" text-anchor="middle">© 2025 ArtisanCrafts</text>
+      <text x="171.5" y="40" font-family="Arial, sans-serif" font-size="9" fill="#999999" text-anchor="middle">Privacy | Terms | Accessibility</text>
+    </g>
+    
+  </g>
+  
+  <!-- Wireframe Meta -->
+  <g transform="translate(16, 3770)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="8" fill="#999999">ArtisanCrafts - Homepage Mobile | 375px | 4-Col Grid | Jim Zhao | Dec 2025</text>
+  </g>
+  
+</svg>

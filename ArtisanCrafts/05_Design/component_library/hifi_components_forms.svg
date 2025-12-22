@@ -1,0 +1,281 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap');
+      
+      .label-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 16.94px;
+        letter-spacing: 0.01em;
+      }
+      
+      .input-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 19.36px;
+      }
+      
+      .placeholder-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 19.36px;
+      }
+      
+      .helper-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 14.52px;
+      }
+      
+      .error-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 14.52px;
+      }
+    </style>
+  </defs>
+  
+  <!-- Title -->
+  <text x="40" y="40" font-family="Inter" font-weight="700" font-size="24" fill="#2C1810">
+    Hi-Fi Form Components — ArtisanCrafts
+  </text>
+  
+  <!-- Section: Text Inputs -->
+  <g id="Section—Text_Inputs">
+    <text x="40" y="100" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Text Inputs
+    </text>
+    
+    <!-- Input Default/Empty -->
+    <g id="Input/Text—default" transform="translate(40, 120)">
+      <text x="0" y="0" class="label-text" fill="#2C1810">Email Address</text>
+      <rect x="0" y="8" width="400" height="48" rx="6" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+      <text x="16" y="40" class="placeholder-text" fill="#978D85">Enter your email</text>
+      <text x="0" y="68" class="helper-text" fill="#6B5D54">We'll never share your email</text>
+    </g>
+    
+    <!-- Input Focus -->
+    <g id="Input/Text—focus" transform="translate(480, 120)">
+      <text x="0" y="0" class="label-text" fill="#2C1810">Email Address</text>
+      <rect x="0" y="8" width="400" height="48" rx="6" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+      <text x="16" y="40" class="input-text" fill="#2C1810">sarah@example.com</text>
+      <text x="0" y="68" class="helper-text" fill="#6B5D54">We'll never share your email</text>
+    </g>
+    
+    <!-- Input Filled -->
+    <g id="Input/Text—filled" transform="translate(920, 120)">
+      <text x="0" y="0" class="label-text" fill="#2C1810">Email Address</text>
+      <rect x="0" y="8" width="400" height="48" rx="6" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+      <text x="16" y="40" class="input-text" fill="#2C1810">sarah@example.com</text>
+      <text x="0" y="68" class="helper-text" fill="#6B5D54">We'll never share your email</text>
+    </g>
+    
+    <!-- Input Error -->
+    <g id="Input/Text—error" transform="translate(40, 240)">
+      <text x="0" y="0" class="label-text" fill="#2C1810">Email Address</text>
+      <rect x="0" y="8" width="400" height="48" rx="6" fill="#F5EFE7" stroke="#C65D47" stroke-width="2"/>
+      <text x="16" y="40" class="input-text" fill="#2C1810">sarah@example</text>
+      <text x="0" y="68" class="error-text" fill="#C65D47">Please enter a valid email address</text>
+    </g>
+    
+    <!-- Input Disabled -->
+    <g id="Input/Text—disabled" transform="translate(480, 240)">
+      <text x="0" y="0" class="label-text" fill="#978D85">Email Address</text>
+      <rect x="0" y="8" width="400" height="48" rx="6" fill="#E8DED0" stroke="#D4C5B9" stroke-width="1" opacity="0.6"/>
+      <text x="16" y="40" class="input-text" fill="#978D85">Not editable</text>
+    </g>
+  </g>
+  
+  <!-- Section: Text Area -->
+  <g id="Section—Text_Area">
+    <text x="40" y="380" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Text Area
+    </text>
+    
+    <!-- Text Area Default -->
+    <g id="Input/TextArea—default" transform="translate(40, 400)">
+      <text x="0" y="0" class="label-text" fill="#2C1810">Message to Artisan</text>
+      <rect x="0" y="8" width="400" height="120" rx="6" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+      <text x="16" y="32" class="placeholder-text" fill="#978D85">Tell the artisan about your custom request...</text>
+      <text x="0" y="140" class="helper-text" fill="#6B5D54">Max 500 characters</text>
+    </g>
+    
+    <!-- Text Area Focus -->
+    <g id="Input/TextArea—focus" transform="translate(480, 400)">
+      <text x="0" y="0" class="label-text" fill="#2C1810">Message to Artisan</text>
+      <rect x="0" y="8" width="400" height="120" rx="6" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+      <text x="16" y="32" class="input-text" fill="#2C1810">I'd love a custom leather wallet</text>
+      <text x="16" y="52" class="input-text" fill="#2C1810">with my initials embossed...</text>
+      <text x="0" y="140" class="helper-text" fill="#6B5D54">Max 500 characters</text>
+    </g>
+  </g>
+  
+  <!-- Section: Select Dropdown -->
+  <g id="Section—Select">
+    <text x="40" y="600" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Select Dropdown
+    </text>
+    
+    <!-- Select Default -->
+    <g id="Input/Select—default" transform="translate(40, 620)">
+      <text x="0" y="0" class="label-text" fill="#2C1810">Quantity</text>
+      <rect x="0" y="8" width="200" height="48" rx="6" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+      <text x="16" y="40" class="input-text" fill="#2C1810">1</text>
+      <!-- Dropdown arrow -->
+      <path d="M 172 32 L 176 36 L 180 32" stroke="#2C1810" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    
+    <!-- Select Open -->
+    <g id="Input/Select—open" transform="translate(280, 620)">
+      <text x="0" y="0" class="label-text" fill="#2C1810">Quantity</text>
+      <rect x="0" y="8" width="200" height="48" rx="6" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+      <text x="16" y="40" class="input-text" fill="#2C1810">1</text>
+      <!-- Dropdown arrow up -->
+      <path d="M 172 36 L 176 32 L 180 36" stroke="#8B6F47" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Dropdown menu -->
+      <rect x="0" y="64" width="200" height="160" rx="6" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1" filter="url(#shadow)"/>
+      <text x="16" y="88" class="input-text" fill="#2C1810">1</text>
+      <rect x="0" y="96" width="200" height="40" fill="#E8D5C4"/>
+      <text x="16" y="120" class="input-text" fill="#2C1810">2</text>
+      <text x="16" y="160" class="input-text" fill="#2C1810">3</text>
+      <text x="16" y="200" class="input-text" fill="#2C1810">4</text>
+    </g>
+    
+    <!-- Dropdown shadow filter -->
+    <defs>
+      <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.1"/>
+      </filter>
+    </defs>
+  </g>
+  
+  <!-- Section: Checkboxes -->
+  <g id="Section—Checkboxes">
+    <text x="40" y="860" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Checkboxes
+    </text>
+    
+    <!-- Checkbox Unchecked -->
+    <g id="Input/Checkbox—unchecked" transform="translate(40, 880)">
+      <rect x="0" y="0" width="24" height="24" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="2"/>
+      <text x="32" y="17" class="input-text" fill="#2C1810">Remember me</text>
+    </g>
+    
+    <!-- Checkbox Checked -->
+    <g id="Input/Checkbox—checked" transform="translate(240, 880)">
+      <rect x="0" y="0" width="24" height="24" rx="4" fill="#8B6F47" stroke="#8B6F47" stroke-width="2"/>
+      <!-- Checkmark -->
+      <path d="M 6 12 L 10 16 L 18 8" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="32" y="17" class="input-text" fill="#2C1810">Remember me</text>
+    </g>
+    
+    <!-- Checkbox Hover -->
+    <g id="Input/Checkbox—hover" transform="translate(440, 880)">
+      <rect x="0" y="0" width="24" height="24" rx="4" fill="#E8D5C4" stroke="#8B6F47" stroke-width="2"/>
+      <text x="32" y="17" class="input-text" fill="#2C1810">Remember me</text>
+    </g>
+    
+    <!-- Checkbox Disabled Unchecked -->
+    <g id="Input/Checkbox—disabled_unchecked" transform="translate(640, 880)">
+      <rect x="0" y="0" width="24" height="24" rx="4" fill="#E8DED0" stroke="#D4C5B9" stroke-width="2" opacity="0.5"/>
+      <text x="32" y="17" class="input-text" fill="#978D85">Remember me</text>
+    </g>
+    
+    <!-- Checkbox Disabled Checked -->
+    <g id="Input/Checkbox—disabled_checked" transform="translate(840, 880)">
+      <rect x="0" y="0" width="24" height="24" rx="4" fill="#D4C5B9" stroke="#D4C5B9" stroke-width="2" opacity="0.5"/>
+      <path d="M 6 12 L 10 16 L 18 8" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+      <text x="32" y="17" class="input-text" fill="#978D85">Remember me</text>
+    </g>
+  </g>
+  
+  <!-- Section: Radio Buttons -->
+  <g id="Section—Radio_Buttons">
+    <text x="40" y="960" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Radio Buttons
+    </text>
+    
+    <!-- Radio Unselected -->
+    <g id="Input/Radio—unselected" transform="translate(40, 980)">
+      <circle cx="12" cy="12" r="11" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="2"/>
+      <text x="32" y="17" class="input-text" fill="#2C1810">Standard Shipping</text>
+    </g>
+    
+    <!-- Radio Selected -->
+    <g id="Input/Radio—selected" transform="translate(240, 980)">
+      <circle cx="12" cy="12" r="11" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+      <circle cx="12" cy="12" r="6" fill="#8B6F47"/>
+      <text x="32" y="17" class="input-text" fill="#2C1810">Express Shipping</text>
+    </g>
+    
+    <!-- Radio Hover -->
+    <g id="Input/Radio—hover" transform="translate(440, 980)">
+      <circle cx="12" cy="12" r="11" fill="#E8D5C4" stroke="#8B6F47" stroke-width="2"/>
+      <text x="32" y="17" class="input-text" fill="#2C1810">Overnight Shipping</text>
+    </g>
+    
+    <!-- Radio Disabled Unselected -->
+    <g id="Input/Radio—disabled_unselected" transform="translate(640, 980)">
+      <circle cx="12" cy="12" r="11" fill="#E8DED0" stroke="#D4C5B9" stroke-width="2" opacity="0.5"/>
+      <text x="32" y="17" class="input-text" fill="#978D85">Currently Unavailable</text>
+    </g>
+    
+    <!-- Radio Disabled Selected -->
+    <g id="Input/Radio—disabled_selected" transform="translate(840, 980)">
+      <circle cx="12" cy="12" r="11" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="2" opacity="0.5"/>
+      <circle cx="12" cy="12" r="6" fill="#D4C5B9" opacity="0.5"/>
+      <text x="32" y="17" class="input-text" fill="#978D85">Currently Unavailable</text>
+    </g>
+  </g>
+  
+  <!-- Section: Toggle Switch -->
+  <g id="Section—Toggle">
+    <text x="40" y="1060" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Toggle Switch
+    </text>
+    
+    <!-- Toggle Off -->
+    <g id="Input/Toggle—off" transform="translate(40, 1080)">
+      <rect x="0" y="0" width="48" height="24" rx="12" fill="#D4C5B9"/>
+      <circle cx="12" cy="12" r="9" fill="#FFFFFF"/>
+      <text x="56" y="17" class="input-text" fill="#2C1810">Email notifications</text>
+    </g>
+    
+    <!-- Toggle On -->
+    <g id="Input/Toggle—on" transform="translate(280, 1080)">
+      <rect x="0" y="0" width="48" height="24" rx="12" fill="#8B6F47"/>
+      <circle cx="36" cy="12" r="9" fill="#FFFFFF"/>
+      <text x="56" y="17" class="input-text" fill="#2C1810">Email notifications</text>
+    </g>
+    
+    <!-- Toggle Disabled Off -->
+    <g id="Input/Toggle—disabled_off" transform="translate(520, 1080)">
+      <rect x="0" y="0" width="48" height="24" rx="12" fill="#E8DED0" opacity="0.5"/>
+      <circle cx="12" cy="12" r="9" fill="#FFFFFF" opacity="0.5"/>
+      <text x="56" y="17" class="input-text" fill="#978D85">Email notifications</text>
+    </g>
+    
+    <!-- Toggle Disabled On -->
+    <g id="Input/Toggle—disabled_on" transform="translate(760, 1080)">
+      <rect x="0" y="0" width="48" height="24" rx="12" fill="#D4C5B9" opacity="0.5"/>
+      <circle cx="36" cy="12" r="9" fill="#FFFFFF" opacity="0.5"/>
+      <text x="56" y="17" class="input-text" fill="#978D85">Email notifications</text>
+    </g>
+  </g>
+  
+  <!-- Annotations -->
+  <g id="Annotations">
+    <text x="40" y="1160" font-family="Inter" font-weight="400" font-size="12" fill="#978D85">
+      Input Height: 48px | Border Radius: 6px | Font: Inter 400 (16px) | Focus Border: Primary-Dark 2px
+    </text>
+    <text x="40" y="1180" font-family="Inter" font-weight="400" font-size="12" fill="#978D85">
+      Label: Inter Semibold 600 (14px) | Helper Text: Inter 400 (12px) | Checkbox/Radio: 24x24px, Border Radius 4px
+    </text>
+  </g>
+</svg>

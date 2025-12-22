@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 375 3600" width="375" height="3600" xmlns="http://www.w3.org/2000/svg">
+  <title>Product Listing Page (PLP) — Mobile Mid-Fi Layout</title>
+  
+  <!-- Background -->
+  <rect width="375" height="3600" fill="#FFFFFF"/>
+  
+  <!-- ===== HEADER (64px sticky) ===== -->
+  <g id="Header—sticky">
+    <rect x="0" y="0" width="375" height="64" fill="#F5EFE7"/>
+    
+    <!-- Back button -->
+    <g id="Button/Icon—back">
+      <text x="16" y="42" font-family="Inter" font-size="24" fill="#8B6F47">←</text>
+    </g>
+    
+    <!-- Logo (centered) -->
+    <g id="Logo">
+      <circle cx="187.5" cy="32" r="16" fill="#8B6F47"/>
+      <text x="187.5" y="36" text-anchor="middle" font-family="Playfair Display" font-size="22" font-weight="700" fill="#FDFBF7">AC</text>
+    </g>
+    
+    <!-- Cart Icon -->
+    <g id="Button/Icon—cart">
+      <text x="343" y="42" font-family="Inter" font-size="24" fill="#8B6F47">🛒</text>
+      <!-- Cart badge -->
+      <circle cx="354" cy="24" r="8" fill="#C65D47"/>
+      <text x="354" y="28" text-anchor="middle" font-family="Inter" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+    </g>
+  </g>
+  
+  <!-- ===== SEARCH & FILTER BAR (56px) ===== -->
+  <g id="Section—SearchFilter">
+    <!-- Search input -->
+    <g id="Form/SearchInput—mobile">
+      <rect x="16" y="76" width="250" height="40" rx="20" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+      <text x="32" y="100" font-family="Inter" font-size="13" fill="#978D85">Search products...</text>
+    </g>
+    
+    <!-- Filter button -->
+    <g id="Button/Secondary—filter">
+      <rect x="282" y="76" width="77" height="40" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="320.5" y="100" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#8B6F47">Filter</text>
+    </g>
+  </g>
+  
+  <!-- ===== PAGE TITLE & CONTROLS ===== -->
+  <g id="Section—PageHeader">
+    <!-- Page Title -->
+    <text x="16" y="160" font-family="Playfair Display" font-size="24" font-weight="700" fill="#2C1810">All Products</text>
+    
+    <!-- Results Count -->
+    <text x="16" y="185" font-family="Inter" font-size="13" fill="#6B5D54">127 handcrafted items</text>
+    
+    <!-- Sort dropdown -->
+    <g id="Form/Dropdown—sort-mobile">
+      <rect x="16" y="200" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+      <text x="32" y="229" font-family="Inter" font-size="14" fill="#2C1810">Sort by: Featured</text>
+      <text x="343" y="229" text-anchor="end" font-family="Inter" font-size="14" fill="#978D85">▼</text>
+    </g>
+  </g>
+  
+  <!-- ===== ACTIVE FILTER CHIPS ===== -->
+  <g id="ActiveFilters—mobile">
+    <text x="16" y="280" font-family="Inter" font-size="12" fill="#6B5D54">Active filters:</text>
+    
+    <!-- Filter Chip: Jewelry -->
+    <g id="Chip—jewelry-mobile">
+      <rect x="100" y="265" width="90" height="28" rx="14" fill="#8B6F47" opacity="0.1"/>
+      <text x="115" y="284" font-family="Inter" font-size="12" fill="#2C1810">Jewelry</text>
+      <text x="178" y="284" font-family="Inter" font-size="14" fill="#8B6F47">×</text>
+    </g>
+    
+    <!-- Clear All -->
+    <text x="210" y="284" font-family="Inter" font-size="12" fill="#8B6F47" font-weight="600">Clear All</text>
+  </g>
+  
+  <!-- ===== PRODUCT GRID (2 columns) ===== -->
+  <g id="ProductGrid—mobile">
+    
+    <!-- ROW 1 -->
+    <!-- Product Card 1 -->
+    <g id="Component/ProductCard—mobile-1">
+      <rect x="16" y="315" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="315" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="97.75" y="396.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <!-- Wishlist icon -->
+      <g id="Button/Icon—heart-m1">
+        <rect x="149.5" y="321" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="163.5" y="336" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="26" y="505" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="26" y="524" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Silver Earrings</text>
+      <text x="26" y="541" font-family="Inter" font-size="11" fill="#6B5D54">by Elena Torres</text>
+      <text x="26" y="565" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$85.00</text>
+    </g>
+    
+    <!-- Product Card 2 -->
+    <g id="Component/ProductCard—mobile-2">
+      <rect x="195.5" y="315" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="315" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="277.25" y="396.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m2">
+        <rect x="329" y="321" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="343" y="336" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="205.5" y="505" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="205.5" y="524" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Gold Necklace</text>
+      <text x="205.5" y="541" font-family="Inter" font-size="11" fill="#6B5D54">by Maria Garcia</text>
+      <text x="205.5" y="565" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$120.00</text>
+    </g>
+    
+    <!-- ROW 2 -->
+    <g id="Component/ProductCard—mobile-3">
+      <rect x="16" y="595" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="595" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="97.75" y="676.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m3">
+        <rect x="149.5" y="601" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="163.5" y="616" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="26" y="785" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="26" y="804" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Brass Ring Set</text>
+      <text x="26" y="821" font-family="Inter" font-size="11" fill="#6B5D54">by Sophie Blanc</text>
+      <text x="26" y="845" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$68.00</text>
+    </g>
+    
+    <g id="Component/ProductCard—mobile-4">
+      <rect x="195.5" y="595" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="595" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="277.25" y="676.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m4">
+        <rect x="329" y="601" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="343" y="616" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="205.5" y="785" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="205.5" y="804" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Pearl Bracelet</text>
+      <text x="205.5" y="821" font-family="Inter" font-size="11" fill="#6B5D54">by Keiko Tanaka</text>
+      <text x="205.5" y="845" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$95.00</text>
+    </g>
+    
+    <!-- ROW 3 -->
+    <g id="Component/ProductCard—mobile-5">
+      <rect x="16" y="875" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="875" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="97.75" y="956.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m5">
+        <rect x="149.5" y="881" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="163.5" y="896" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="26" y="1065" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="26" y="1084" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Turquoise Pendant</text>
+      <text x="26" y="1101" font-family="Inter" font-size="11" fill="#6B5D54">by David Chen</text>
+      <text x="26" y="1125" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$78.00</text>
+    </g>
+    
+    <g id="Component/ProductCard—mobile-6">
+      <rect x="195.5" y="875" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="875" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="277.25" y="956.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m6">
+        <rect x="329" y="881" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="343" y="896" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="205.5" y="1065" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="205.5" y="1084" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Copper Cuff</text>
+      <text x="205.5" y="1101" font-family="Inter" font-size="11" fill="#6B5D54">by Marco Rossi</text>
+      <text x="205.5" y="1125" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$92.00</text>
+    </g>
+    
+    <!-- ROW 4 -->
+    <g id="Component/ProductCard—mobile-7">
+      <rect x="16" y="1155" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1155" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="97.75" y="1236.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m7">
+        <rect x="149.5" y="1161" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="163.5" y="1176" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="26" y="1345" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="26" y="1364" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Gemstone Ring</text>
+      <text x="26" y="1381" font-family="Inter" font-size="11" fill="#6B5D54">by Elena Torres</text>
+      <text x="26" y="1405" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$145.00</text>
+    </g>
+    
+    <g id="Component/ProductCard—mobile-8">
+      <rect x="195.5" y="1155" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1155" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="277.25" y="1236.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m8">
+        <rect x="329" y="1161" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="343" y="1176" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="205.5" y="1345" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="205.5" y="1364" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Beaded Anklet</text>
+      <text x="205.5" y="1381" font-family="Inter" font-size="11" fill="#6B5D54">by Sarah Martinez</text>
+      <text x="205.5" y="1405" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$52.00</text>
+    </g>
+    
+    <!-- ROW 5 -->
+    <g id="Component/ProductCard—mobile-9">
+      <rect x="16" y="1435" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1435" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="97.75" y="1516.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m9">
+        <rect x="149.5" y="1441" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="163.5" y="1456" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="26" y="1625" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="26" y="1644" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Leather Cuff</text>
+      <text x="26" y="1661" font-family="Inter" font-size="11" fill="#6B5D54">by Margaret Flynn</text>
+      <text x="26" y="1685" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$45.00</text>
+    </g>
+    
+    <g id="Component/ProductCard—mobile-10">
+      <rect x="195.5" y="1435" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1435" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="277.25" y="1516.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m10">
+        <rect x="329" y="1441" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="343" y="1456" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="205.5" y="1625" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="205.5" y="1644" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Wire Wrap Ring</text>
+      <text x="205.5" y="1661" font-family="Inter" font-size="11" fill="#6B5D54">by Sophie Blanc</text>
+      <text x="205.5" y="1685" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$38.00</text>
+    </g>
+    
+    <!-- ROW 6 -->
+    <g id="Component/ProductCard—mobile-11">
+      <rect x="16" y="1715" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1715" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="97.75" y="1796.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m11">
+        <rect x="149.5" y="1721" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="163.5" y="1736" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="26" y="1905" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="26" y="1924" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Charm Bracelet</text>
+      <text x="26" y="1941" font-family="Inter" font-size="11" fill="#6B5D54">by Keiko Tanaka</text>
+      <text x="26" y="1965" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$110.00</text>
+    </g>
+    
+    <g id="Component/ProductCard—mobile-12">
+      <rect x="195.5" y="1715" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1715" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="277.25" y="1796.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m12">
+        <rect x="329" y="1721" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="343" y="1736" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="205.5" y="1905" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="205.5" y="1924" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Hammered Hoops</text>
+      <text x="205.5" y="1941" font-family="Inter" font-size="11" fill="#6B5D54">by Elena Torres</text>
+      <text x="205.5" y="1965" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$72.00</text>
+    </g>
+    
+    <!-- ROW 7 -->
+    <g id="Component/ProductCard—mobile-13">
+      <rect x="16" y="1995" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1995" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="97.75" y="2076.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m13">
+        <rect x="149.5" y="2001" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="163.5" y="2016" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="26" y="2185" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="26" y="2204" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Stone Pendant</text>
+      <text x="26" y="2221" font-family="Inter" font-size="11" fill="#6B5D54">by Maria Garcia</text>
+      <text x="26" y="2245" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$88.00</text>
+    </g>
+    
+    <g id="Component/ProductCard—mobile-14">
+      <rect x="195.5" y="1995" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1995" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="277.25" y="2076.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m14">
+        <rect x="329" y="2001" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="343" y="2016" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="205.5" y="2185" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="205.5" y="2204" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Stud Earrings</text>
+      <text x="205.5" y="2221" font-family="Inter" font-size="11" fill="#6B5D54">by David Chen</text>
+      <text x="205.5" y="2245" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$42.00</text>
+    </g>
+    
+    <!-- ROW 8 -->
+    <g id="Component/ProductCard—mobile-15">
+      <rect x="16" y="2275" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="2275" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="97.75" y="2356.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m15">
+        <rect x="149.5" y="2281" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="163.5" y="2296" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="26" y="2465" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="26" y="2484" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Vintage Brooch</text>
+      <text x="26" y="2501" font-family="Inter" font-size="11" fill="#6B5D54">by Marco Rossi</text>
+      <text x="26" y="2525" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$65.00</text>
+    </g>
+    
+    <g id="Component/ProductCard—mobile-16">
+      <rect x="195.5" y="2275" width="163.5" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="2275" width="163.5" height="163.5" rx="8" fill="#E8DED0"/>
+      <text x="277.25" y="2356.75" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">[Image]</text>
+      <g id="Button/Icon—heart-m16">
+        <rect x="329" y="2281" width="28" height="28" rx="50%" fill="#FFFFFF" opacity="0.95" stroke="#E8DED0" stroke-width="1"/>
+        <text x="343" y="2296" text-anchor="middle" font-size="14">♡</text>
+      </g>
+      <text x="205.5" y="2465" font-family="Inter" font-size="10" font-weight="600" fill="#978D85">JEWELRY</text>
+      <text x="205.5" y="2484" font-family="Playfair Display" font-size="14" font-weight="600" fill="#2C1810">Resin Ring</text>
+      <text x="205.5" y="2501" font-family="Inter" font-size="11" fill="#6B5D54">by Sophie Blanc</text>
+      <text x="205.5" y="2525" font-family="Inter" font-size="16" font-weight="700" fill="#8B6F47">$35.00</text>
+    </g>
+    
+  </g>
+  
+  <!-- ===== LOAD MORE BUTTON ===== -->
+  <g id="Button/Secondary—loadmore">
+    <rect x="16" y="2575" width="343" height="56" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+    <text x="187.5" y="2608" text-anchor="middle" font-family="Inter" font-size="16" font-weight="600" fill="#8B6F47">Load More Products</text>
+  </g>
+  
+  <!-- ===== PAGINATION INFO ===== -->
+  <text x="187.5" y="2665" text-anchor="middle" font-family="Inter" font-size="13" fill="#6B5D54">Showing 16 of 127 items</text>
+  <text x="187.5" y="2685" text-anchor="middle" font-family="Inter" font-size="13" fill="#978D85">Page 1 of 8</text>
+  
+  <!-- ===== FOOTER ===== -->
+  <g id="Footer—mobile">
+    <rect x="0" y="2750" width="375" height="320" fill="#F5EFE7"/>
+    
+    <g id="FooterSection—about-mobile">
+      <text x="16" y="2790" font-family="Inter" font-size="14" font-weight="600" fill="#2C1810">About</text>
+      <text x="16" y="2815" font-family="Inter" font-size="13" fill="#6B5D54">Our Story</text>
+      <text x="16" y="2835" font-family="Inter" font-size="13" fill="#6B5D54">How It Works</text>
+      <text x="16" y="2855" font-family="Inter" font-size="13" fill="#6B5D54">Artisans</text>
+    </g>
+    
+    <g id="FooterSection—support-mobile">
+      <text x="16" y="2900" font-family="Inter" font-size="14" font-weight="600" fill="#2C1810">Support</text>
+      <text x="16" y="2925" font-family="Inter" font-size="13" fill="#6B5D54">Contact Us</text>
+      <text x="16" y="2945" font-family="Inter" font-size="13" fill="#6B5D54">FAQ</text>
+      <text x="16" y="2965" font-family="Inter" font-size="13" fill="#6B5D54">Shipping</text>
+    </g>
+    
+    <g id="FooterSection—policies-mobile">
+      <text x="16" y="3010" font-family="Inter" font-size="14" font-weight="600" fill="#2C1810">Policies</text>
+      <text x="16" y="3035" font-family="Inter" font-size="13" fill="#6B5D54">Privacy</text>
+      <text x="16" y="3055" font-family="Inter" font-size="13" fill="#6B5D54">Terms</text>
+      <text x="16" y="3075" font-family="Inter" font-size="13" fill="#6B5D54">Returns</text>
+    </g>
+    
+    <text x="187.5" y="3125" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">© 2025 ArtisanCrafts. All rights reserved.</text>
+  </g>
+  
+  <!-- ===== FILTER MODAL INDICATOR (NOTE) ===== -->
+  <g id="Note—FilterModal" opacity="0.7">
+    <rect x="16" y="3180" width="343" height="380" rx="8" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+    <text x="187.5" y="3210" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#2C1810">Filter Modal (Bottom Sheet)</text>
+    <text x="187.5" y="3235" text-anchor="middle" font-family="Inter" font-size="11" fill="#6B5D54">Triggered by "Filter" button</text>
+    
+    <!-- Mock filter sections -->
+    <text x="32" y="3270" font-family="Inter" font-size="12" fill="#2C1810">Category ▼</text>
+    <line x1="32" y1="3280" x2="343" y2="3280" stroke="#D4C5B9" stroke-width="1"/>
+    
+    <text x="32" y="3310" font-family="Inter" font-size="12" fill="#2C1810">Price Range ▼</text>
+    <line x1="32" y1="3320" x2="343" y2="3320" stroke="#D4C5B9" stroke-width="1"/>
+    
+    <text x="32" y="3350" font-family="Inter" font-size="12" fill="#2C1810">Maker ▼</text>
+    <line x1="32" y1="3360" x2="343" y2="3360" stroke="#D4C5B9" stroke-width="1"/>
+    
+    <text x="32" y="3390" font-family="Inter" font-size="12" fill="#2C1810">Values ▼</text>
+    <line x1="32" y1="3400" x2="343" y2="3400" stroke="#D4C5B9" stroke-width="1"/>
+    
+    <text x="32" y="3430" font-family="Inter" font-size="12" fill="#2C1810">Availability ▼</text>
+    <line x1="32" y1="3440" x2="343" y2="3440" stroke="#D4C5B9" stroke-width="1"/>
+    
+    <!-- Apply button -->
+    <rect x="32" y="3470" width="311" height="56" rx="4" fill="#8B6F47"/>
+    <text x="187.5" y="3503" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#FDFBF7">Apply Filters (123)</text>
+  </g>
+  
+</svg>

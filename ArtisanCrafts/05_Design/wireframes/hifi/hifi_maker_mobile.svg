@@ -1,0 +1,137 @@
+<svg width="375" height="2400" viewBox="0 0 375 2400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="makerHero" x="0" y="0" width="375" height="280" patternUnits="userSpaceOnUse">
+      <rect width="375" height="280" fill="#C4A57B"/>
+      <ellipse cx="187" cy="140" rx="100" ry="120" fill="#8B6F47" opacity="0.3"/>
+    </pattern>
+  </defs>
+  
+  <rect width="375" height="2400" fill="#FDFBF7"/>
+  
+  <!-- Header -->
+  <rect width="375" height="64" fill="#2C1810"/>
+  <g transform="translate(16, 20)">
+    <path d="M0 12 L8 6 L8 18 Z" fill="#FDFBF7"/>
+  </g>
+  <circle cx="187.5" cy="32" r="18" fill="#8B6F47"/>
+  <text x="187.5" y="41" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="20" text-anchor="middle">AC</text>
+  
+  <!-- Hero Image -->
+  <rect y="64" width="375" height="280" fill="url(#makerHero)"/>
+  
+  <!-- Maker Photo -->
+  <circle cx="187.5" cy="324" r="50" fill="#8B6F47" stroke="#FDFBF7" stroke-width="4"/>
+  
+  <!-- Maker Info -->
+  <g transform="translate(16, 394)">
+    <text x="171.5" y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="28" text-anchor="middle">Sarah Martinez</text>
+    <text x="171.5" y="28" fill="#6B5D54" font-family="Inter" font-size="13" text-anchor="middle">🌍 Portland, Oregon</text>
+    <text x="171.5" y="48" fill="#8B6F47" font-family="Inter" font-size="13" text-anchor="middle">Ceramic Artist & Potter</text>
+  </g>
+  
+  <!-- Action Buttons -->
+  <g transform="translate(16, 470)">
+    <rect width="163.5" height="40" fill="#8B6F47"/>
+    <text x="82" y="26" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="13" text-anchor="middle">Follow</text>
+    <rect x="179.5" width="163.5" height="40" fill="transparent" stroke="#8B6F47" stroke-width="2"/>
+    <text x="261" y="26" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13" text-anchor="middle">Message</text>
+  </g>
+  
+  <!-- Bio Section -->
+  <g transform="translate(16, 542)">
+    <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="16">About Sarah</text>
+    <text y="28" fill="#6B5D54" font-family="Inter" font-size="13">
+      <tspan x="0" dy="0">I've been throwing clay for 15 years, inspired</tspan>
+      <tspan x="0" dy="20">by traditional Japanese pottery techniques.</tspan>
+      <tspan x="0" dy="20">Each bowl is handcrafted and unique,</tspan>
+      <tspan x="0" dy="20">celebrating the natural imperfections that</tspan>
+      <tspan x="0" dy="20">make handmade special.</tspan>
+    </text>
+    <text y="156" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="12">Read more →</text>
+  </g>
+  
+  <!-- Values -->
+  <g transform="translate(16, 734)">
+    <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="16">My Values</text>
+    <g transform="translate(0, 28)">
+      <rect width="163.5" height="56" rx="4" fill="#F5EFE7"/>
+      <text x="82" y="34" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="11" text-anchor="middle">🌱 Sustainability</text>
+      
+      <rect x="179.5" width="163.5" height="56" rx="4" fill="#F5EFE7"/>
+      <text x="261" y="34" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="11" text-anchor="middle">♀️ Women-Owned</text>
+      
+      <rect y="68" width="163.5" height="56" rx="4" fill="#F5EFE7"/>
+      <text x="82" y="102" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="11" text-anchor="middle">💜 Community</text>
+      
+      <rect x="179.5" y="68" width="163.5" height="56" rx="4" fill="#F5EFE7"/>
+      <text x="261" y="102" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="11" text-anchor="middle">🤝 Fair Trade</text>
+    </g>
+  </g>
+  
+  <!-- Products Section -->
+  <g transform="translate(16, 958)">
+    <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="18">Shop Sarah's Work</text>
+    <text x="270" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">View All →</text>
+    
+    <g transform="translate(0, 28)">
+      <rect width="163.5" height="220" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="163.5" rx="6" fill="#E8DCC8"/>
+      <g transform="translate(8, 173)">
+        <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">CERAMICS</text>
+        <text y="18" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="13">Bowl</text>
+        <text y="38" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$45.00</text>
+      </g>
+      
+      <rect x="179.5" width="163.5" height="220" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="163.5" rx="6" fill="#E0D5C0"/>
+      <g transform="translate(187.5, 173)">
+        <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">CERAMICS</text>
+        <text y="18" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="13">Vase</text>
+        <text y="38" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$65.00</text>
+      </g>
+      
+      <rect y="244" width="163.5" height="220" rx="6" fill="#FFFFFF"/>
+      <rect y="244" width="163.5" height="163.5" rx="6" fill="#DED0BA"/>
+      <g transform="translate(8, 417)">
+        <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">CERAMICS</text>
+        <text y="18" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="13">Plates</text>
+        <text y="38" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$38.00</text>
+      </g>
+      
+      <rect x="179.5" y="244" width="163.5" height="220" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" y="244" width="163.5" height="163.5" rx="6" fill="#D8CBAF"/>
+      <g transform="translate(187.5, 417)">
+        <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">CERAMICS</text>
+        <text y="18" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="13">Mug</text>
+        <text y="38" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$28.00</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Reviews -->
+  <g transform="translate(16, 1474)">
+    <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="18">Customer Love</text>
+    <text x="270" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">View All →</text>
+    
+    <rect y="28" width="343" height="100" rx="6" fill="#FFFFFF"/>
+    <g transform="translate(16, 48)">
+      <text y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="12">⭐⭐⭐⭐⭐ Jessica L.</text>
+      <text y="24" fill="#6B5D54" font-family="Inter" font-size="11">"Sarah's work is exquisite. The quality</text>
+      <text y="40" fill="#6B5D54" font-family="Inter" font-size="11">and attention to detail is exceptional."</text>
+    </g>
+    
+    <rect y="140" width="343" height="100" rx="6" fill="#FFFFFF"/>
+    <g transform="translate(16, 160)">
+      <text y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="12">⭐⭐⭐⭐⭐ James C.</text>
+      <text y="24" fill="#6B5D54" font-family="Inter" font-size="11">"Beautiful pieces and a wonderful</text>
+      <text y="40" fill="#6B5D54" font-family="Inter" font-size="11">artist. Highly recommend!"</text>
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <rect y="2200" width="375" height="200" fill="#2C1810"/>
+  <g transform="translate(16, 2224)">
+    <text y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">About</text>
+    <text y="140" fill="#978D85" font-family="Inter" font-size="10">© 2025 ArtisanCrafts</text>
+  </g>
+</svg>

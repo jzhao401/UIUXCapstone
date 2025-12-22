@@ -1,0 +1,285 @@
+<svg width="1920" height="3200" viewBox="0 0 1920 3200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1920" height="3200" fill="#F5F5F5"/>
+  
+  <!-- Title -->
+  <text x="60" y="60" fill="#2C1810" font-family="Inter" font-weight="700" font-size="32">ArtisanCrafts Component Library - Navigation</text>
+  <text x="60" y="95" fill="#6B5D54" font-family="Inter" font-size="16">Headers, Footers, Navigation Elements</text>
+  
+  <!-- DESKTOP HEADER -->
+  <g id="desktop-header" transform="translate(60, 140)">
+    <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="20">Desktop Header (1440×64px)</text>
+    <text x="0" y="25" fill="#6B5D54" font-family="Inter" font-size="13">Sticky navigation bar - appears on all desktop screens</text>
+    
+    <g transform="translate(0, 50)">
+      <rect width="1440" height="64" fill="#2C1810"/>
+      
+      <!-- Logo -->
+      <g transform="translate(100, 11)">
+        <circle cx="20" cy="21" r="21.5" fill="#8B6F47"/>
+        <text x="20" y="32" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="28" text-anchor="middle">AC</text>
+      </g>
+      
+      <!-- Search Bar -->
+      <g transform="translate(420, 12)">
+        <rect width="600" height="40" rx="4" fill="#FDFBF7" fill-opacity="0.1" stroke="#8B6F47" stroke-width="1"/>
+        <text x="20" y="26" fill="#978D85" font-family="Inter" font-size="14">Search for handcrafted items...</text>
+        <path d="M570 20 m-8 0 a8 8 0 1 0 0.1 0 M575 25 L580 30" stroke="#8B6F47" stroke-width="2" stroke-linecap="round" fill="none"/>
+      </g>
+      
+      <!-- Cart Icon with Badge -->
+      <g transform="translate(1296, 12)">
+        <rect width="44" height="40" rx="4" fill="transparent"/>
+        <path d="M22 16 L24 28 L32 28 L34 16 Z M22 16 L20 12 M34 16 L36 12" stroke="#8B6F47" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="25" cy="30" r="1.5" fill="#8B6F47"/>
+        <circle cx="31" cy="30" r="1.5" fill="#8B6F47"/>
+        <circle cx="37" cy="14" r="8" fill="#C65D47"/>
+        <text x="37" y="18" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="10" text-anchor="middle">3</text>
+      </g>
+    </g>
+    
+    <!-- Specifications -->
+    <g transform="translate(0, 140)">
+      <text x="0" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="11" letter-spacing="1">SPECIFICATIONS</text>
+      <text x="0" y="20" fill="#2C1810" font-family="Inter" font-size="13">• Dimensions: 1440×64px</text>
+      <text x="0" y="38" fill="#2C1810" font-family="Inter" font-size="13">• Background: #2C1810 (Charcoal)</text>
+      <text x="0" y="56" fill="#2C1810" font-family="Inter" font-size="13">• Logo: 43×43px circle, positioned at 100px from left</text>
+      <text x="0" y="74" fill="#2C1810" font-family="Inter" font-size="13">• Search bar: 600×40px, centered horizontally</text>
+      <text x="0" y="92" fill="#2C1810" font-family="Inter" font-size="13">• Cart icon: 44×40px with notification badge</text>
+      <text x="0" y="110" fill="#2C1810" font-family="Inter" font-size="13">• Position: Fixed/Sticky at top</text>
+    </g>
+  </g>
+  
+  <!-- MOBILE HEADER -->
+  <g id="mobile-header" transform="translate(60, 520)">
+    <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="20">Mobile Header (375×64px)</text>
+    <text x="0" y="25" fill="#6B5D54" font-family="Inter" font-size="13">Compact navigation with hamburger menu</text>
+    
+    <g transform="translate(0, 50)">
+      <rect width="375" height="64" fill="#2C1810"/>
+      
+      <!-- Hamburger Menu -->
+      <g transform="translate(16, 16)">
+        <rect width="32" height="32" fill="transparent"/>
+        <line x1="8" y1="10" x2="24" y2="10" stroke="#FDFBF7" stroke-width="2" stroke-linecap="round"/>
+        <line x1="8" y1="16" x2="24" y2="16" stroke="#FDFBF7" stroke-width="2" stroke-linecap="round"/>
+        <line x1="8" y1="22" x2="24" y2="22" stroke="#FDFBF7" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      
+      <!-- Logo -->
+      <circle cx="187.5" cy="32" r="18" fill="#8B6F47"/>
+      <text x="187.5" y="41" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="20" text-anchor="middle">AC</text>
+      
+      <!-- Cart Icon with Badge -->
+      <g transform="translate(327, 16)">
+        <path d="M16 12 L18 20 L22 20 L24 12" stroke="#8B6F47" stroke-width="1.5" fill="none"/>
+        <circle cx="19" cy="22" r="1" fill="#8B6F47"/>
+        <circle cx="21" cy="22" r="1" fill="#8B6F47"/>
+        <circle cx="28" cy="10" r="6" fill="#C65D47"/>
+        <text x="28" y="13" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="8" text-anchor="middle">3</text>
+      </g>
+    </g>
+    
+    <!-- Specifications -->
+    <g transform="translate(0, 140)">
+      <text x="0" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="11" letter-spacing="1">SPECIFICATIONS</text>
+      <text x="0" y="20" fill="#2C1810" font-family="Inter" font-size="13">• Dimensions: 375×64px</text>
+      <text x="0" y="38" fill="#2C1810" font-family="Inter" font-size="13">• Hamburger icon: 32×32px tap target, 16px from left</text>
+      <text x="0" y="56" fill="#2C1810" font-family="Inter" font-size="13">• Logo: 36×36px circle, centered</text>
+      <text x="0" y="74" fill="#2C1810" font-family="Inter" font-size="13">• Cart icon: 32×32px tap target, 16px from right</text>
+      <text x="0" y="92" fill="#2C1810" font-family="Inter" font-size="13">• Badge: 12×12px circle, #C65D47</text>
+    </g>
+  </g>
+  
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <g id="mobile-drawer" transform="translate(520, 520)">
+    <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="20">Mobile Navigation Drawer (280×812px)</text>
+    <text x="0" y="25" fill="#6B5D54" font-family="Inter" font-size="13">Slide-out menu panel from left</text>
+    
+    <g transform="translate(0, 50)">
+      <!-- Scrim -->
+      <rect width="375" height="812" fill="#000000" fill-opacity="0.5"/>
+      
+      <!-- Drawer Panel -->
+      <rect width="280" height="812" fill="#FDFBF7"/>
+      
+      <!-- Header -->
+      <g transform="translate(20, 24)">
+        <circle cx="20" cy="20" r="20" fill="#8B6F47"/>
+        <text x="20" y="30" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="22" text-anchor="middle">AC</text>
+        <g transform="translate(220, 12)">
+          <line x1="0" y1="0" x2="16" y2="16" stroke="#2C1810" stroke-width="2" stroke-linecap="round"/>
+          <line x1="16" y1="0" x2="0" y2="16" stroke="#2C1810" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </g>
+      
+      <!-- Primary Navigation -->
+      <g transform="translate(20, 96)">
+        <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10" letter-spacing="1">SHOP</text>
+        <text x="0" y="36" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Browse by Maker</text>
+        <text x="0" y="72" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Browse by Category</text>
+        <text x="0" y="108" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Gift Guides</text>
+        <text x="0" y="144" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">New Arrivals</text>
+        <text x="0" y="180" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Best Sellers</text>
+      </g>
+      
+      <!-- Secondary Navigation -->
+      <g transform="translate(20, 332)">
+        <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10" letter-spacing="1">ABOUT</text>
+        <text x="0" y="36" fill="#2C1810" font-family="Inter" font-size="14">Our Story</text>
+        <text x="0" y="68" fill="#2C1810" font-family="Inter" font-size="14">How It Works</text>
+        <text x="0" y="100" fill="#2C1810" font-family="Inter" font-size="14">Meet the Artisans</text>
+        <text x="0" y="132" fill="#2C1810" font-family="Inter" font-size="14">Sustainability</text>
+      </g>
+      
+      <!-- Support Links -->
+      <g transform="translate(20, 524)">
+        <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10" letter-spacing="1">SUPPORT</text>
+        <text x="0" y="36" fill="#2C1810" font-family="Inter" font-size="14">Contact Us</text>
+        <text x="0" y="68" fill="#2C1810" font-family="Inter" font-size="14">FAQ</text>
+        <text x="0" y="100" fill="#2C1810" font-family="Inter" font-size="14">Shipping & Returns</text>
+      </g>
+      
+      <!-- Bottom Action -->
+      <g transform="translate(20, 720)">
+        <rect width="240" height="40" fill="#8B6F47"/>
+        <text x="120" y="26" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="14" text-anchor="middle">Sign In</text>
+      </g>
+    </g>
+    
+    <!-- Specifications -->
+    <g transform="translate(0, 890)">
+      <text x="0" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="11" letter-spacing="1">SPECIFICATIONS</text>
+      <text x="0" y="20" fill="#2C1810" font-family="Inter" font-size="13">• Panel width: 280px (74% of screen)</text>
+      <text x="0" y="38" fill="#2C1810" font-family="Inter" font-size="13">• Height: Full viewport (812px example)</text>
+      <text x="0" y="56" fill="#2C1810" font-family="Inter" font-size="13">• Scrim: #000000 @ 50% opacity</text>
+      <text x="0" y="74" fill="#2C1810" font-family="Inter" font-size="13">• Padding: 20px horizontal</text>
+      <text x="0" y="92" fill="#2C1810" font-family="Inter" font-size="13">• Sections: Shop (5), About (4), Support (3)</text>
+      <text x="0" y="110" fill="#2C1810" font-family="Inter" font-size="13">• Animation: Slide from left, 300ms ease</text>
+    </g>
+  </g>
+  
+  <!-- BREADCRUMB -->
+  <g id="breadcrumb" transform="translate(60, 1580)">
+    <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="20">Breadcrumb Navigation</text>
+    <text x="0" y="25" fill="#6B5D54" font-family="Inter" font-size="13">Page hierarchy indicator</text>
+    
+    <g transform="translate(0, 50)">
+      <rect width="400" height="48" fill="#FFFFFF" rx="4"/>
+      <g transform="translate(20, 24)">
+        <text x="0" y="0" fill="#8B6F47" font-family="Inter" font-size="13">Home</text>
+        <text x="45" y="0" fill="#978D85" font-family="Inter" font-size="13">/</text>
+        <text x="60" y="0" fill="#8B6F47" font-family="Inter" font-size="13">Ceramics</text>
+        <text x="120" y="0" fill="#978D85" font-family="Inter" font-size="13">/</text>
+        <text x="135" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="13">Handcrafted Bowl</text>
+      </g>
+    </g>
+    
+    <!-- Specifications -->
+    <g transform="translate(0, 125)">
+      <text x="0" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="11" letter-spacing="1">SPECIFICATIONS</text>
+      <text x="0" y="20" fill="#2C1810" font-family="Inter" font-size="13">• Links: #8B6F47 (clickable)</text>
+      <text x="0" y="38" fill="#2C1810" font-family="Inter" font-size="13">• Separator: / in #978D85</text>
+      <text x="0" y="56" fill="#2C1810" font-family="Inter" font-size="13">• Current page: #2C1810, bold, non-clickable</text>
+      <text x="0" y="74" fill="#2C1810" font-family="Inter" font-size="13">• Font size: 13px</text>
+    </g>
+  </g>
+  
+  <!-- DESKTOP FOOTER -->
+  <g id="desktop-footer" transform="translate(60, 1840)">
+    <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="20">Desktop Footer (1440×200px)</text>
+    <text x="0" y="25" fill="#6B5D54" font-family="Inter" font-size="13">3-column layout with links and copyright</text>
+    
+    <g transform="translate(0, 50)">
+      <rect width="1440" height="200" fill="#2C1810"/>
+      
+      <g transform="translate(100, 32)">
+        <!-- About Column -->
+        <g id="footerAbout">
+          <text x="0" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="14">About</text>
+          <text x="0" y="26" fill="#978D85" font-family="Inter" font-size="13">Our Story</text>
+          <text x="0" y="46" fill="#978D85" font-family="Inter" font-size="13">How It Works</text>
+          <text x="0" y="66" fill="#978D85" font-family="Inter" font-size="13">Artisans</text>
+        </g>
+        
+        <!-- Support Column -->
+        <g transform="translate(250, 0)">
+          <text x="0" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="14">Support</text>
+          <text x="0" y="26" fill="#978D85" font-family="Inter" font-size="13">Contact Us</text>
+          <text x="0" y="46" fill="#978D85" font-family="Inter" font-size="13">FAQ</text>
+          <text x="0" y="66" fill="#978D85" font-family="Inter" font-size="13">Shipping</text>
+        </g>
+        
+        <!-- Policies Column -->
+        <g transform="translate(500, 0)">
+          <text x="0" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="14">Policies</text>
+          <text x="0" y="26" fill="#978D85" font-family="Inter" font-size="13">Privacy</text>
+          <text x="0" y="46" fill="#978D85" font-family="Inter" font-size="13">Terms</text>
+          <text x="0" y="66" fill="#978D85" font-family="Inter" font-size="13">Returns</text>
+        </g>
+        
+        <!-- Copyright -->
+        <text x="0" y="144" fill="#978D85" font-family="Inter" font-size="12">© 2025 ArtisanCrafts. All rights reserved.</text>
+      </g>
+    </g>
+    
+    <!-- Specifications -->
+    <g transform="translate(0, 275)">
+      <text x="0" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="11" letter-spacing="1">SPECIFICATIONS</text>
+      <text x="0" y="20" fill="#2C1810" font-family="Inter" font-size="13">• Dimensions: 1440×200px</text>
+      <text x="0" y="38" fill="#2C1810" font-family="Inter" font-size="13">• Background: #2C1810</text>
+      <text x="0" y="56" fill="#2C1810" font-family="Inter" font-size="13">• Columns: 3 (250px spacing)</text>
+      <text x="0" y="74" fill="#2C1810" font-family="Inter" font-size="13">• Headings: #FDFBF7, 14px, bold italic</text>
+      <text x="0" y="92" fill="#2C1810" font-family="Inter" font-size="13">• Links: #978D85, 13px, 20px line height</text>
+      <text x="0" y="110" fill="#2C1810" font-family="Inter" font-size="13">• Copyright: 12px, bottom left</text>
+    </g>
+  </g>
+  
+  <!-- MOBILE FOOTER -->
+  <g id="mobile-footer" transform="translate(60, 2340)">
+    <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="20">Mobile Footer (375×200px)</text>
+    <text x="0" y="25" fill="#6B5D54" font-family="Inter" font-size="13">Stacked layout for mobile screens</text>
+    
+    <g transform="translate(0, 50)">
+      <rect width="375" height="200" fill="#2C1810"/>
+      
+      <g transform="translate(16, 24)">
+        <!-- About Section -->
+        <text x="0" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">About</text>
+        <text x="0" y="22" fill="#978D85" font-family="Inter" font-size="11">Our Story</text>
+        
+        <!-- Support Section -->
+        <text x="120" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">Support</text>
+        <text x="120" y="22" fill="#978D85" font-family="Inter" font-size="11">Contact</text>
+        
+        <!-- Legal Section -->
+        <text x="240" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">Legal</text>
+        <text x="240" y="22" fill="#978D85" font-family="Inter" font-size="11">Privacy</text>
+        
+        <!-- Copyright -->
+        <text x="0" y="140" fill="#978D85" font-family="Inter" font-size="10">© 2025 ArtisanCrafts</text>
+      </g>
+    </g>
+    
+    <!-- Specifications -->
+    <g transform="translate(0, 275)">
+      <text x="0" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="11" letter-spacing="1">SPECIFICATIONS</text>
+      <text x="0" y="20" fill="#2C1810" font-family="Inter" font-size="13">• Dimensions: 375×200px</text>
+      <text x="0" y="38" fill="#2C1810" font-family="Inter" font-size="13">• Layout: 3 columns side-by-side (compact)</text>
+      <text x="0" y="56" fill="#2C1810" font-family="Inter" font-size="13">• Headings: #FDFBF7, 12px, bold</text>
+      <text x="0" y="74" fill="#2C1810" font-family="Inter" font-size="13">• Links: #978D85, 11px</text>
+      <text x="0" y="92" fill="#2C1810" font-family="Inter" font-size="13">• Copyright: 10px, bottom</text>
+    </g>
+  </g>
+  
+  <!-- Usage Guidelines -->
+  <g transform="translate(60, 2840)">
+    <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="24">Usage Guidelines</text>
+    <text x="0" y="35" fill="#6B5D54" font-family="Inter" font-size="14">• Headers are sticky/fixed at top of viewport</text>
+    <text x="0" y="58" fill="#6B5D54" font-family="Inter" font-size="14">• Mobile drawer animates from left on hamburger tap</text>
+    <text x="0" y="81" fill="#6B5D54" font-family="Inter" font-size="14">• Cart badge updates dynamically with item count</text>
+    <text x="0" y="104" fill="#6B5D54" font-family="Inter" font-size="14">• Breadcrumbs appear below header on detail pages</text>
+    <text x="0" y="127" fill="#6B5D54" font-family="Inter" font-size="14">• Footer stays at bottom of page content (not fixed)</text>
+    <text x="0" y="150" fill="#6B5D54" font-family="Inter" font-size="14">• All navigation links have hover state: opacity 0.8</text>
+  </g>
+</svg>

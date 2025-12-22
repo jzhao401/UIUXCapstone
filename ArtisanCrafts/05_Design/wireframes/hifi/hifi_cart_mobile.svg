@@ -1,0 +1,104 @@
+<svg width="375" height="1600" viewBox="0 0 375 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="cartMobile1" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="#E8DCC8"/>
+      <circle cx="40" cy="40" r="20" fill="#D4C4A8"/>
+    </pattern>
+  </defs>
+  
+  <rect width="375" height="1600" fill="#FDFBF7"/>
+  
+  <!-- Header -->
+  <rect width="375" height="64" fill="#2C1810"/>
+  <g transform="translate(16, 20)">
+    <path d="M0 12 L8 6 L8 18 Z" fill="#FDFBF7"/>
+    <text x="24" y="18" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="14">Back</text>
+  </g>
+  <circle cx="187.5" cy="32" r="18" fill="#8B6F47"/>
+  <text x="187.5" y="41" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="20" text-anchor="middle">AC</text>
+  
+  <!-- Page Header -->
+  <g transform="translate(16, 88)">
+    <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="24">Your Cart</text>
+    <text y="28" fill="#8B6F47" font-family="Inter" font-size="13">3 items</text>
+  </g>
+  
+  <!-- Cart Items -->
+  <g transform="translate(16, 152)">
+    <!-- Item 1 -->
+    <rect width="343" height="120" rx="6" fill="#FFFFFF"/>
+    <rect x="12" y="10" width="80" height="80" rx="4" fill="url(#cartMobile1)"/>
+    <g transform="translate(104, 20)">
+      <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Handcrafted Bowl</text>
+      <text y="20" fill="#6B5D54" font-family="Inter" font-size="11">by Sarah Martinez</text>
+      <text y="46" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$45.00</text>
+      <text y="70" fill="#C65D47" font-family="Inter" font-weight="700" font-style="italic" font-size="11">Remove</text>
+    </g>
+    <text x="315" y="30" fill="#6B5D54" font-family="Inter" font-size="11">Qty: 1</text>
+    
+    <!-- Item 2 -->
+    <rect y="140" width="343" height="120" rx="6" fill="#FFFFFF"/>
+    <rect x="12" y="150" width="80" height="80" rx="4" fill="#E0D5C0"/>
+    <g transform="translate(104, 160)">
+      <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Woven Scarf</text>
+      <text y="20" fill="#6B5D54" font-family="Inter" font-size="11">by Maria Garcia</text>
+      <text y="46" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$62.00</text>
+      <text y="70" fill="#C65D47" font-family="Inter" font-weight="700" font-style="italic" font-size="11">Remove</text>
+    </g>
+    <text x="315" y="170" fill="#6B5D54" font-family="Inter" font-size="11">Qty: 1</text>
+    
+    <!-- Item 3 -->
+    <rect y="280" width="343" height="120" rx="6" fill="#FFFFFF"/>
+    <rect x="12" y="290" width="80" height="80" rx="4" fill="#DED0BA"/>
+    <g transform="translate(104, 300)">
+      <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Silver Earrings</text>
+      <text y="20" fill="#6B5D54" font-family="Inter" font-size="11">by Elena Torres</text>
+      <text y="46" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="13">$85.00</text>
+      <text y="70" fill="#C65D47" font-family="Inter" font-weight="700" font-style="italic" font-size="11">Remove</text>
+    </g>
+    <text x="315" y="310" fill="#6B5D54" font-family="Inter" font-size="11">Qty: 1</text>
+  </g>
+  
+  <!-- Promo Code -->
+  <g transform="translate(16, 592)">
+    <rect width="343" height="48" rx="4" fill="#F5EFE7" stroke="#E8DCC8" stroke-width="1"/>
+    <text x="16" y="30" fill="#978D85" font-family="Inter" font-size="13">Enter promo code</text>
+    <rect x="243" y="8" width="84" height="32" fill="#8B6F47"/>
+    <text x="285" y="29" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="11" text-anchor="middle">Apply</text>
+  </g>
+  
+  <!-- Order Summary -->
+  <g transform="translate(16, 672)">
+    <rect width="343" height="280" rx="8" fill="#F5EFE7"/>
+    <g transform="translate(20, 24)">
+      <text y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="16">Order Summary</text>
+      <text y="36" fill="#6B5D54" font-family="Inter" font-size="13">Subtotal: $192.00</text>
+      <text y="60" fill="#6B5D54" font-family="Inter" font-size="13">Shipping: TBD</text>
+      <text y="84" fill="#6B5D54" font-family="Inter" font-size="13">Tax: TBD</text>
+      <rect y="104" width="303" height="1" fill="#E8DCC8"/>
+      <text y="130" fill="#6B5D54" font-family="Inter" font-size="13">Total:</text>
+      <text y="162" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="22">$192.00</text>
+      
+      <rect y="188" width="303" height="44" rx="4" fill="#000000"/>
+      <text x="151.5" y="215" fill="#FFFFFF" font-family="Inter" font-weight="700" font-style="italic" font-size="13" text-anchor="middle">Pay with Apple Pay</text>
+    </g>
+  </g>
+  
+  <!-- Checkout Button -->
+  <g transform="translate(16, 984)">
+    <rect width="343" height="52" fill="#8B6F47"/>
+    <text x="171.5" y="34" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="16" text-anchor="middle">Proceed to Checkout</text>
+  </g>
+  
+  <!-- Security Badge -->
+  <g transform="translate(16, 1060)">
+    <text x="171.5" y="0" fill="#5B8C5A" font-family="Inter" font-size="11" text-anchor="middle">🔒 Secure Checkout</text>
+  </g>
+  
+  <!-- Footer -->
+  <rect y="1400" width="375" height="200" fill="#2C1810"/>
+  <g transform="translate(16, 1424)">
+    <text y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">About</text>
+    <text y="140" fill="#978D85" font-family="Inter" font-size="10">© 2025 ArtisanCrafts</text>
+  </g>
+</svg>

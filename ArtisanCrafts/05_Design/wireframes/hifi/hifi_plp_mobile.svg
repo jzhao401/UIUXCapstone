@@ -1,0 +1,112 @@
+<svg width="375" height="3600" viewBox="0 0 375 3600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="plpProduct" x="0" y="0" width="163.5" height="200" patternUnits="userSpaceOnUse">
+      <rect width="163.5" height="200" fill="#E8DCC8"/>
+      <circle cx="82" cy="100" r="35" fill="#D4C4A8" opacity="0.6"/>
+    </pattern>
+  </defs>
+  
+  <rect width="375" height="3600" fill="#FDFBF7"/>
+  
+  <!-- Header -->
+  <rect width="375" height="64" fill="#2C1810"/>
+  <g transform="translate(16, 16)">
+    <line x1="8" y1="10" x2="24" y2="10" stroke="#FDFBF7" stroke-width="2"/>
+    <line x1="8" y1="16" x2="24" y2="16" stroke="#FDFBF7" stroke-width="2"/>
+    <line x1="8" y1="22" x2="24" y2="22" stroke="#FDFBF7" stroke-width="2"/>
+  </g>
+  <circle cx="187.5" cy="32" r="18" fill="#8B6F47"/>
+  <text x="187.5" y="41" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="20" text-anchor="middle">AC</text>
+  
+  <!-- Page Header -->
+  <g transform="translate(16, 88)">
+    <text x="0" y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="24">All Products</text>
+    <text x="0" y="24" fill="#6B5D54" font-family="Inter" font-size="13">Showing 127 items</text>
+  </g>
+  
+  <!-- Filter & Sort -->
+  <g transform="translate(16, 148)">
+    <rect width="240" height="40" rx="4" fill="#F5EFE7" stroke="#E8DCC8" stroke-width="1"/>
+    <text x="12" y="26" fill="#2C1810" font-family="Inter" font-weight="700" font-size="13">🔍 Filter</text>
+    <rect x="260" width="100" height="40" rx="4" fill="#F5EFE7" stroke="#E8DCC8" stroke-width="1"/>
+    <text x="280" y="26" fill="#2C1810" font-family="Inter" font-size="13">Sort ▼</text>
+  </g>
+  
+  <!-- Product Grid (16 products in 2 columns) -->
+  <g transform="translate(16, 212)">
+    <!-- Row 1 -->
+    <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+    <rect width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    <g transform="translate(8, 210)">
+      <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">JEWELRY</text>
+      <text y="20" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Silver Earrings</text>
+      <text y="40" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="14">$85.00</text>
+    </g>
+    
+    <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+    <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    <g transform="translate(187.5, 210)">
+      <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">JEWELRY</text>
+      <text y="20" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Gold Necklace</text>
+      <text y="40" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="14">$120.00</text>
+    </g>
+    
+    <!-- Rows 2-8 (similar pattern) -->
+    <g transform="translate(0, 284)">
+      <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+      <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    </g>
+    <g transform="translate(0, 568)">
+      <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+      <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    </g>
+    <g transform="translate(0, 852)">
+      <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+      <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    </g>
+    <g transform="translate(0, 1136)">
+      <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+      <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    </g>
+    <g transform="translate(0, 1420)">
+      <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+      <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    </g>
+    <g transform="translate(0, 1704)">
+      <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+      <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    </g>
+    <g transform="translate(0, 1988)">
+      <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+      <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#plpProduct)"/>
+    </g>
+  </g>
+  
+  <!-- Load More -->
+  <g transform="translate(16, 2536)">
+    <rect width="343" height="48" rx="4" fill="transparent" stroke="#8B6F47" stroke-width="2"/>
+    <text x="171.5" y="31" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="14" text-anchor="middle">Load More Products</text>
+  </g>
+  
+  <!-- Footer -->
+  <rect y="3400" width="375" height="200" fill="#2C1810"/>
+  <g transform="translate(16, 3424)">
+    <text y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">About</text>
+    <text y="22" fill="#978D85" font-family="Inter" font-size="11">Our Story</text>
+    <text x="0" y="140" fill="#978D85" font-family="Inter" font-size="10">© 2025 ArtisanCrafts</text>
+  </g>
+</svg>

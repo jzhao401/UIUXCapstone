@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 375 3600" width="375" height="3600" xmlns="http://www.w3.org/2000/svg">
+  <title>Artisan Profile & Process — Mobile Mid-Fi Layout</title>
+  
+  <!-- Background -->
+  <rect width="375" height="3600" fill="#FFFFFF"/>
+  
+  <!-- ===== HEADER (64px sticky) ===== -->
+  <g id="Header—sticky">
+    <rect x="0" y="0" width="375" height="64" fill="#F5EFE7"/>
+    <g id="Logo">
+      <circle cx="32" cy="32" r="16" fill="#8B6F47"/>
+      <text x="32" y="36" text-anchor="middle" font-family="Playfair Display" font-size="20" font-weight="700" fill="#FDFBF7">AC</text>
+    </g>
+    <g id="Button/Icon—back">
+      <text x="343" y="40" font-family="Inter" font-size="18" fill="#8B6F47">←</text>
+    </g>
+  </g>
+  
+  <!-- ===== HERO IMAGE (full-width, 60% viewport height = 400px) ===== -->
+  <g id="Section—Hero">
+    <rect x="0" y="64" width="375" height="400" fill="#D4C5B9"/>
+    <text x="187.5" y="264" text-anchor="middle" font-family="Inter" font-size="12" fill="#978D85">[Maker in Studio Photo]</text>
+  </g>
+  
+  <!-- ===== MAKER HEADER (stacked) ===== -->
+  <g id="Section—MakerHeader">
+    <!-- Name -->
+    <text x="16" y="504" font-family="Playfair Display" font-size="28" font-weight="700" fill="#2C1810">Sarah Martinez</text>
+    <!-- Location -->
+    <text x="16" y="535" font-family="Inter" font-size="13" fill="#6B5D54">🌍 Portland, Oregon</text>
+    <!-- Title -->
+    <text x="16" y="558" font-family="Inter" font-size="12" fill="#8B6F47">Ceramic Artist & Potter</text>
+  </g>
+  
+  <!-- ===== FOLLOW BUTTONS (stacked, full-width) ===== -->
+  <g id="Section—FollowButtons">
+    <g id="Button/Secondary—instagram">
+      <rect x="16" y="575" width="343" height="40" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="187.5" y="600" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#8B6F47">Follow on Instagram</text>
+    </g>
+    
+    <g id="Button/Secondary—email">
+      <rect x="16" y="625" width="343" height="40" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="187.5" y="650" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#8B6F47">Get Email Updates</text>
+    </g>
+  </g>
+  
+  <!-- ===== BIO SECTION ===== -->
+  <g id="Section—Bio">
+    <text x="16" y="715" font-family="Playfair Display" font-size="18" font-weight="700" fill="#2C1810">About Sarah</text>
+    <text x="16" y="745" font-family="Inter" font-size="12" fill="#6B5D54">I've been throwing clay for 15 years,</text>
+    <text x="16" y="762" font-family="Inter" font-size="12" fill="#6B5D54">inspired by traditional Japanese pottery</text>
+    <text x="16" y="779" font-family="Inter" font-size="12" fill="#6B5D54">techniques. Each bowl is handcrafted</text>
+    <text x="16" y="796" font-family="Inter" font-size="12" fill="#6B5D54">and unique, celebrating the natural</text>
+    <text x="16" y="813" font-family="Inter" font-size="12" fill="#6B5D54">imperfections that make handmade special.</text>
+    <text x="16" y="830" font-family="Inter" font-size="12" fill="#6B5D54">My work supports sustainable practices.</text>
+  </g>
+  
+  <!-- ===== PROCESS PHOTOS (horizontal scroll, noted) ===== -->
+  <g id="Section—ProcessPhotos">
+    <text x="16" y="880" font-family="Playfair Display" font-size="18" font-weight="700" fill="#2C1810">How I Make It</text>
+    <text x="16" y="905" font-family="Inter" font-size="9" fill="#C65D47">Horizontal scroll — 6 photos</text>
+    
+    <!-- Photos in row (horizontal scroll) -->
+    <g id="ProcessPhoto—1">
+      <rect x="16" y="920" width="160" height="160" rx="6" fill="#E8DED0"/>
+    </g>
+    <g id="ProcessPhoto—2">
+      <rect x="196" y="920" width="160" height="160" rx="6" fill="#E8DED0"/>
+    </g>
+    <g id="ProcessPhoto—3">
+      <rect x="376" y="920" width="160" height="160" rx="6" fill="#E8DED0"/>
+    </g>
+  </g>
+  
+  <!-- ===== VALUES CARDS (stacked) ===== -->
+  <g id="Section—Values">
+    <text x="16" y="1130" font-family="Playfair Display" font-size="18" font-weight="700" fill="#2C1810">My Values</text>
+    
+    <g id="ValueCard—1">
+      <rect x="16" y="1150" width="343" height="80" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="32" y="1172" font-family="Inter" font-size="12" font-weight="600" fill="#8B6F47">🌱 Sustainability</text>
+      <text x="32" y="1193" font-family="Inter" font-size="11" fill="#6B5D54">Locally sourced clay and eco-friendly kiln</text>
+    </g>
+    
+    <g id="ValueCard—2">
+      <rect x="16" y="1250" width="343" height="80" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="32" y="1272" font-family="Inter" font-size="12" font-weight="600" fill="#8B6F47">♀️ Women-Owned</text>
+      <text x="32" y="1293" font-family="Inter" font-size="11" fill="#6B5D54">Independent artist, 100% ownership</text>
+    </g>
+    
+    <g id="ValueCard—3">
+      <rect x="16" y="1350" width="343" height="80" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="32" y="1372" font-family="Inter" font-size="12" font-weight="600" fill="#8B6F47">💜 Community</text>
+      <text x="32" y="1393" font-family="Inter" font-size="11" fill="#6B5D54">Supporting local art education programs</text>
+    </g>
+  </g>
+  
+  <!-- ===== SHOP THIS MAKER (2-column grid) ===== -->
+  <g id="Section—ShopThisMaker">
+    <text x="16" y="1480" font-family="Playfair Display" font-size="18" font-weight="700" fill="#2C1810">Shop Sarah's Work</text>
+    
+    <!-- Card 1 -->
+    <g id="Component/ProductCard—1">
+      <rect x="16" y="1500" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1500" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="97.75" y="1581" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Prod]</text>
+      <text x="24" y="1688" font-family="Inter" font-size="9" fill="#978D85">CERAMICS</text>
+      <text x="24" y="1706" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Bowl</text>
+      <text x="24" y="1726" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$45</text>
+    </g>
+    
+    <!-- Card 2 -->
+    <g id="Component/ProductCard—2">
+      <rect x="195.5" y="1500" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1500" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="277.25" y="1581" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Prod]</text>
+      <text x="203.5" y="1688" font-family="Inter" font-size="9" fill="#978D85">CERAMICS</text>
+      <text x="203.5" y="1706" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Vase</text>
+      <text x="203.5" y="1726" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$65</text>
+    </g>
+    
+    <!-- Card 3 -->
+    <g id="Component/ProductCard—3">
+      <rect x="16" y="1800" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="16" y="1800" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="97.75" y="1881" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Prod]</text>
+      <text x="24" y="1988" font-family="Inter" font-size="9" fill="#978D85">CERAMICS</text>
+      <text x="24" y="2006" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Plates</text>
+      <text x="24" y="2026" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$38</text>
+    </g>
+    
+    <!-- Card 4 -->
+    <g id="Component/ProductCard—4">
+      <rect x="195.5" y="1800" width="163.5" height="260" rx="6" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="195.5" y="1800" width="163.5" height="163.5" rx="6" fill="#E8DED0"/>
+      <text x="277.25" y="1881" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Prod]</text>
+      <text x="203.5" y="1988" font-family="Inter" font-size="9" fill="#978D85">CERAMICS</text>
+      <text x="203.5" y="2006" font-family="Playfair Display" font-size="12" font-weight="600" fill="#2C1810">Mug</text>
+      <text x="203.5" y="2026" font-family="Inter" font-size="12" font-weight="700" fill="#8B6F47">$28</text>
+    </g>
+  </g>
+  
+  <!-- ===== CUSTOMER REVIEWS ===== -->
+  <g id="Section—Reviews">
+    <text x="16" y="2120" font-family="Playfair Display" font-size="18" font-weight="700" fill="#2C1810">Customer Love</text>
+    
+    <g id="ReviewCard—1">
+      <rect x="16" y="2140" width="343" height="130" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="24" y="2163" font-family="Inter" font-size="11" font-weight="600" fill="#2C1810">⭐⭐⭐⭐⭐ Jessica L.</text>
+      <text x="24" y="2183" font-family="Inter" font-size="11" fill="#6B5D54">"Sarah's work is exquisite.</text>
+      <text x="24" y="2200" font-family="Inter" font-size="11" fill="#6B5D54">The quality is exceptional."</text>
+    </g>
+    
+    <g id="ReviewCard—2">
+      <rect x="16" y="2290" width="343" height="130" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="24" y="2313" font-family="Inter" font-size="11" font-weight="600" fill="#2C1810">⭐⭐⭐⭐⭐ James C.</text>
+      <text x="24" y="2333" font-family="Inter" font-size="11" fill="#6B5D54">"Beautiful pieces and a</text>
+      <text x="24" y="2350" font-family="Inter" font-size="11" fill="#6B5D54">wonderful artist. Highly recommend!"</text>
+    </g>
+  </g>
+  
+  <!-- ===== INSTAGRAM FEED (2-column grid) ===== -->
+  <g id="Section—Instagram">
+    <text x="16" y="2460" font-family="Playfair Display" font-size="18" font-weight="700" fill="#2C1810">Follow on Instagram</text>
+    
+    <!-- Row 1 -->
+    <rect x="16" y="2480" width="163.5" height="163.5" rx="6" fill="#D4C5B9"/>
+    <rect x="195.5" y="2480" width="163.5" height="163.5" rx="6" fill="#D4C5B9"/>
+    
+    <!-- Row 2 -->
+    <rect x="16" y="2664" width="163.5" height="163.5" rx="6" fill="#D4C5B9"/>
+    <rect x="195.5" y="2664" width="163.5" height="163.5" rx="6" fill="#D4C5B9"/>
+    
+    <!-- Row 3 -->
+    <rect x="16" y="2848" width="163.5" height="163.5" rx="6" fill="#D4C5B9"/>
+    <rect x="195.5" y="2848" width="163.5" height="163.5" rx="6" fill="#D4C5B9"/>
+  </g>
+  
+  <!-- ===== FOOTER ===== -->
+  <g id="Footer—mobile">
+    <rect x="0" y="3200" width="375" height="400" fill="#F5EFE7"/>
+    <text x="16" y="3230" font-family="Inter" font-size="11" font-weight="600" fill="#2C1810">About</text>
+    <text x="16" y="3250" font-family="Inter" font-size="10" fill="#6B5D54">Our Story</text>
+    <text x="150" y="3230" font-family="Inter" font-size="11" font-weight="600" fill="#2C1810">Support</text>
+    <text x="150" y="3250" font-family="Inter" font-size="10" fill="#6B5D54">Contact</text>
+    <text x="280" y="3230" font-family="Inter" font-size="11" font-weight="600" fill="#2C1810">Policies</text>
+    <text x="280" y="3250" font-family="Inter" font-size="10" fill="#6B5D54">Privacy</text>
+    <text x="16" y="3350" font-family="Inter" font-size="9" fill="#978D85">© 2025 ArtisanCrafts</text>
+  </g>
+  
+</svg>

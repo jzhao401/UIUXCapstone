@@ -1,0 +1,774 @@
+<svg viewBox="0 0 1920 6400" xmlns="http://www.w3.org/2000/svg">
+  <!-- ArtisanCrafts Complete Component Library -->
+  <!-- Version 1.0 | Designer: Jim Zhao | Date: December 21, 2024 -->
+  
+  <defs>
+    <!-- Fonts -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Inter:wght@400;600;700&amp;display=swap');
+      
+      .playfair { font-family: 'Playfair Display', serif; }
+      .inter { font-family: 'Inter', sans-serif; }
+      
+      /* Typography Styles */
+      .h1 { font-size: 48px; font-weight: 700; line-height: 1.33; letter-spacing: -0.5px; }
+      .h2 { font-size: 36px; font-weight: 700; line-height: 1.33; letter-spacing: -0.3px; }
+      .h3 { font-size: 28px; font-weight: 700; line-height: 1.33; letter-spacing: -0.2px; }
+      .h4 { font-size: 18px; font-weight: 700; line-height: 1.21; }
+      .body-large { font-size: 18px; font-weight: 400; line-height: 1.21; }
+      .body { font-size: 16px; font-weight: 400; line-height: 1.21; }
+      .body-small { font-size: 14px; font-weight: 400; line-height: 1.21; }
+      .label { font-size: 14px; font-weight: 600; line-height: 1.21; letter-spacing: 0.5px; }
+      .caption { font-size: 12px; font-weight: 400; line-height: 1.21; }
+      .overline { font-size: 12px; font-weight: 700; line-height: 1.21; letter-spacing: 1px; text-transform: uppercase; }
+      .button-text { font-size: 16px; font-weight: 600; line-height: 1.21; letter-spacing: 0.5px; }
+    </style>
+    
+    <!-- Icons -->
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" 
+            stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    
+    <symbol id="icon-heart-filled" viewBox="0 0 24 24">
+      <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" 
+            fill="currentColor"/>
+    </symbol>
+    
+    <symbol id="icon-cart" viewBox="0 0 24 24">
+      <path d="M9 2L7.17 4H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-4.17L15 2H9z" 
+            stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6 8v13a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8" 
+            stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+      <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </symbol>
+    
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    
+    <symbol id="icon-x" viewBox="0 0 24 24">
+      <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    
+    <symbol id="icon-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+      <line x1="12" y1="16" x2="12" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="12" y1="8" x2="12.01" y2="8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    
+    <symbol id="icon-alert" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+      <line x1="12" y1="8" x2="12" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="12" y1="16" x2="12.01" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    
+    <!-- Shimmer gradient for skeleton loaders -->
+    <linearGradient id="shimmer-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E8DED0;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#E8DED0;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1920" height="6400" fill="#FDFBF7"/>
+  
+  <!-- Header Section -->
+  <g id="header">
+    <text x="100" y="80" class="playfair h1" fill="#2C1810">ArtisanCrafts Component Library</text>
+    <text x="100" y="120" class="inter body" fill="#6B5D54">Version 1.0 | Designer: Jim Zhao | December 2024</text>
+    <line x1="100" y1="140" x2="1820" y2="140" stroke="#E8DED0" stroke-width="2"/>
+    <text x="100" y="180" class="inter body-small" fill="#6B5D54">Complete visual specification for all UI components with states, typography, spacing, and accessibility compliance</text>
+  </g>
+  
+  <!-- Section 1: BUTTONS -->
+  <g id="section-buttons" transform="translate(0, 240)">
+    <text x="100" y="0" class="playfair h2" fill="#2C1810">1. Buttons</text>
+    <line x1="100" y1="20" x2="500" y2="20" stroke="#8B6F47" stroke-width="3"/>
+    
+    <!-- 1.1 Primary Buttons -->
+    <g id="primary-buttons" transform="translate(100, 60)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">1.1 Primary Button</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">200×48px | Inter 16px 600 | Border Radius 4px</text>
+      
+      <!-- Default State -->
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="#8B6F47"/>
+        <text x="100" y="31" class="inter button-text" fill="#FDFBF7" text-anchor="middle">Add to Cart</text>
+        <text x="100" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Default</text>
+      </g>
+      
+      <!-- Hover State -->
+      <g transform="translate(240, 60)">
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="#6B5D54" filter="drop-shadow(0 4px 12px rgba(44, 24, 16, 0.15))"/>
+        <text x="100" y="31" class="inter button-text" fill="#FDFBF7" text-anchor="middle">Add to Cart</text>
+        <text x="100" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Hover</text>
+      </g>
+      
+      <!-- Disabled State -->
+      <g transform="translate(480, 60)">
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="#D4C5B9"/>
+        <text x="100" y="31" class="inter button-text" fill="#978D85" text-anchor="middle">Add to Cart</text>
+        <text x="100" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Disabled</text>
+      </g>
+      
+      <!-- Focus State -->
+      <g transform="translate(720, 60)">
+        <rect x="-2" y="-2" width="204" height="52" rx="6" fill="none" stroke="#2C1810" stroke-width="2"/>
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="#8B6F47"/>
+        <text x="100" y="31" class="inter button-text" fill="#FDFBF7" text-anchor="middle">Add to Cart</text>
+        <text x="100" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Focus</text>
+      </g>
+    </g>
+    
+    <!-- 1.2 Secondary Buttons -->
+    <g id="secondary-buttons" transform="translate(100, 240)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">1.2 Secondary Button</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">200×48px | 2px Border | Inter 16px 600</text>
+      
+      <!-- Default State -->
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+        <text x="100" y="31" class="inter button-text" fill="#8B6F47" text-anchor="middle">View Details</text>
+        <text x="100" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Default</text>
+      </g>
+      
+      <!-- Hover State -->
+      <g transform="translate(240, 60)">
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="#F5EFE7" stroke="#8B6F47" stroke-width="2"/>
+        <text x="100" y="31" class="inter button-text" fill="#6B5D54" text-anchor="middle">View Details</text>
+        <text x="100" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Hover</text>
+      </g>
+      
+      <!-- Disabled State -->
+      <g transform="translate(480, 60)">
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="none" stroke="#D4C5B9" stroke-width="2"/>
+        <text x="100" y="31" class="inter button-text" fill="#D4C5B9" text-anchor="middle">View Details</text>
+        <text x="100" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Disabled</text>
+      </g>
+      
+      <!-- Focus State -->
+      <g transform="translate(720, 60)">
+        <rect x="-2" y="-2" width="204" height="52" rx="6" fill="none" stroke="#2C1810" stroke-width="2"/>
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+        <text x="100" y="31" class="inter button-text" fill="#8B6F47" text-anchor="middle">View Details</text>
+        <text x="100" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Focus</text>
+      </g>
+    </g>
+    
+    <!-- 1.3 Text Link Buttons -->
+    <g id="text-link-buttons" transform="translate(100, 420)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">1.3 Text Link Button</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">Inter 16px 600 | Underline on hover</text>
+      
+      <g transform="translate(0, 60)">
+        <text x="0" y="0" class="inter button-text" fill="#8B6F47">Learn More</text>
+        <text x="0" y="28" class="inter caption" fill="#978D85">Default</text>
+      </g>
+      
+      <g transform="translate(240, 60)">
+        <text x="0" y="0" class="inter button-text" fill="#6B5D54" text-decoration="underline">Learn More</text>
+        <text x="0" y="28" class="inter caption" fill="#978D85">Hover</text>
+      </g>
+    </g>
+    
+    <!-- 1.4 Icon Buttons -->
+    <g id="icon-buttons" transform="translate(100, 560)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">1.4 Icon Buttons</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">48×48px Circle | 24×24px Icon | 2px Border</text>
+      
+      <!-- Wishlist Default -->
+      <g transform="translate(24, 84)">
+        <circle cx="0" cy="0" r="23" fill="none" stroke="#8B6F47" stroke-width="2"/>
+        <use href="#icon-heart" x="-12" y="-12" width="24" height="24" color="#8B6F47"/>
+        <text x="0" y="52" class="inter caption" fill="#978D85" text-anchor="middle">Wishlist</text>
+      </g>
+      
+      <!-- Wishlist Hover -->
+      <g transform="translate(124, 84)">
+        <circle cx="0" cy="0" r="23" fill="#F5EFE7" stroke="#8B6F47" stroke-width="2"/>
+        <use href="#icon-heart" x="-12" y="-12" width="24" height="24" color="#8B6F47"/>
+        <text x="0" y="52" class="inter caption" fill="#978D85" text-anchor="middle">Hover</text>
+      </g>
+      
+      <!-- Wishlist Active -->
+      <g transform="translate(224, 84)">
+        <circle cx="0" cy="0" r="23" fill="#8B6F47" stroke="#8B6F47" stroke-width="2"/>
+        <use href="#icon-heart-filled" x="-12" y="-12" width="24" height="24" color="#FDFBF7"/>
+        <text x="0" y="52" class="inter caption" fill="#978D85" text-anchor="middle">Active</text>
+      </g>
+      
+      <!-- Cart Icon -->
+      <g transform="translate(324, 84)">
+        <circle cx="0" cy="0" r="23" fill="none" stroke="#8B6F47" stroke-width="2"/>
+        <use href="#icon-cart" x="-12" y="-12" width="24" height="24" color="#8B6F47"/>
+        <text x="0" y="52" class="inter caption" fill="#978D85" text-anchor="middle">Cart</text>
+      </g>
+      
+      <!-- Search Icon -->
+      <g transform="translate(424, 84)">
+        <circle cx="0" cy="0" r="23" fill="none" stroke="#8B6F47" stroke-width="2"/>
+        <use href="#icon-search" x="-12" y="-12" width="24" height="24" color="#8B6F47"/>
+        <text x="0" y="52" class="inter caption" fill="#978D85" text-anchor="middle">Search</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Section 2: FORM ELEMENTS -->
+  <g id="section-forms" transform="translate(0, 1080)">
+    <text x="100" y="0" class="playfair h2" fill="#2C1810">2. Form Elements</text>
+    <line x1="100" y1="20" x2="500" y2="20" stroke="#8B6F47" stroke-width="3"/>
+    
+    <!-- 2.1 Text Inputs -->
+    <g id="text-inputs" transform="translate(100, 60)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">2.1 Text Input</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">320×48px | Border Radius 4px | Inter 16px</text>
+      
+      <!-- Label Example -->
+      <text x="0" y="70" class="inter label" fill="#6B5D54">Email Address</text>
+      
+      <!-- Default State -->
+      <g transform="translate(0, 84)">
+        <rect x="0" y="0" width="320" height="48" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="16" y="30" class="inter body" fill="#978D85">Enter your email</text>
+        <text x="160" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Default</text>
+      </g>
+      
+      <!-- Focused State -->
+      <g transform="translate(360, 84)">
+        <rect x="-2" y="-2" width="324" height="52" rx="6" fill="rgba(139, 111, 71, 0.1)"/>
+        <rect x="0" y="0" width="320" height="48" rx="4" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+        <text x="16" y="30" class="inter body" fill="#2C1810">john@example.com</text>
+        <text x="160" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Focused</text>
+      </g>
+      
+      <!-- Error State -->
+      <g transform="translate(720, 84)">
+        <rect x="-2" y="-2" width="324" height="52" rx="6" fill="rgba(198, 93, 71, 0.1)"/>
+        <rect x="0" y="0" width="320" height="48" rx="4" fill="#FFFFFF" stroke="#C65D47" stroke-width="2"/>
+        <text x="16" y="30" class="inter body" fill="#2C1810">john@invalid</text>
+        <text x="0" y="68" class="inter caption" fill="#C65D47">Invalid email address</text>
+      </g>
+      
+      <!-- Disabled State -->
+      <g transform="translate(1080, 84)">
+        <rect x="0" y="0" width="320" height="48" rx="4" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="16" y="30" class="inter body" fill="#978D85">Field disabled</text>
+        <text x="160" y="68" class="inter caption" fill="#978D85" text-anchor="middle">Disabled</text>
+      </g>
+    </g>
+    
+    <!-- 2.2 Search Input -->
+    <g id="search-input" transform="translate(100, 280)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">2.2 Search Input</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">400×48px | Border Radius 24px (Pill) | Background #F5EFE7</text>
+      
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="400" height="48" rx="24" fill="#F5EFE7"/>
+        <use href="#icon-search" x="16" y="12" width="24" height="24" color="#978D85"/>
+        <text x="52" y="30" class="inter body" fill="#978D85">Search for handcrafted items...</text>
+      </g>
+    </g>
+    
+    <!-- 2.3 Checkboxes -->
+    <g id="checkboxes" transform="translate(100, 420)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">2.3 Checkboxes</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">24×24px | Border Radius 4px | 2px Border</text>
+      
+      <!-- Unchecked -->
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="24" height="24" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="2"/>
+        <text x="36" y="18" class="inter body" fill="#2C1810">Newsletter updates</text>
+        <text x="12" y="48" class="inter caption" fill="#978D85" text-anchor="middle">Unchecked</text>
+      </g>
+      
+      <!-- Checked -->
+      <g transform="translate(280, 60)">
+        <rect x="0" y="0" width="24" height="24" rx="4" fill="#8B6F47" stroke="#8B6F47" stroke-width="2"/>
+        <use href="#icon-check" x="2" y="2" width="20" height="20" color="#FDFBF7"/>
+        <text x="36" y="18" class="inter body" fill="#2C1810">Newsletter updates</text>
+        <text x="12" y="48" class="inter caption" fill="#978D85" text-anchor="middle">Checked</text>
+      </g>
+      
+      <!-- Indeterminate -->
+      <g transform="translate(560, 60)">
+        <rect x="0" y="0" width="24" height="24" rx="4" fill="#8B6F47" stroke="#8B6F47" stroke-width="2"/>
+        <line x1="6" y1="12" x2="18" y2="12" stroke="#FDFBF7" stroke-width="2" stroke-linecap="round"/>
+        <text x="36" y="18" class="inter body" fill="#2C1810">Newsletter updates</text>
+        <text x="12" y="48" class="inter caption" fill="#978D85" text-anchor="middle">Indeterminate</text>
+      </g>
+      
+      <!-- Disabled -->
+      <g transform="translate(840, 60)">
+        <rect x="0" y="0" width="24" height="24" rx="4" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="2"/>
+        <text x="36" y="18" class="inter body" fill="#978D85">Newsletter updates</text>
+        <text x="12" y="48" class="inter caption" fill="#978D85" text-anchor="middle">Disabled</text>
+      </g>
+    </g>
+    
+    <!-- 2.4 Radio Buttons -->
+    <g id="radio-buttons" transform="translate(100, 580)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">2.4 Radio Buttons</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">24×24px Outer Circle | 12×12px Inner Circle</text>
+      
+      <!-- Unselected -->
+      <g transform="translate(12, 72)">
+        <circle cx="0" cy="0" r="11" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="2"/>
+        <text x="24" y="6" class="inter body" fill="#2C1810">Standard Shipping</text>
+        <text x="0" y="36" class="inter caption" fill="#978D85" text-anchor="middle">Unselected</text>
+      </g>
+      
+      <!-- Selected -->
+      <g transform="translate(292, 72)">
+        <circle cx="0" cy="0" r="11" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+        <circle cx="0" cy="0" r="6" fill="#8B6F47"/>
+        <text x="24" y="6" class="inter body" fill="#2C1810">Standard Shipping</text>
+        <text x="0" y="36" class="inter caption" fill="#978D85" text-anchor="middle">Selected</text>
+      </g>
+      
+      <!-- Disabled -->
+      <g transform="translate(572, 72)">
+        <circle cx="0" cy="0" r="11" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="2"/>
+        <text x="24" y="6" class="inter body" fill="#978D85">Standard Shipping</text>
+        <text x="0" y="36" class="inter caption" fill="#978D85" text-anchor="middle">Disabled</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Section 3: PRODUCT CARDS -->
+  <g id="section-product-cards" transform="translate(0, 1900)">
+    <text x="100" y="0" class="playfair h2" fill="#2C1810">3. Product Cards</text>
+    <line x1="100" y1="20" x2="500" y2="20" stroke="#8B6F47" stroke-width="3"/>
+    
+    <!-- 3.1 Standard Product Card -->
+    <g id="standard-card" transform="translate(100, 60)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">3.1 Standard Product Card (Desktop)</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">280×420px | Border Radius 8px | 1:1 Image Ratio</text>
+      
+      <!-- Card Default State -->
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="280" height="420" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+        <!-- Product Image Area -->
+        <rect x="0" y="0" width="280" height="280" rx="8" fill="#E8DED0"/>
+        <text x="140" y="140" class="inter caption" fill="#978D85" text-anchor="middle">Product Image</text>
+        <text x="140" y="160" class="inter caption" fill="#978D85" text-anchor="middle">280×280px</text>
+        
+        <!-- Wishlist Icon -->
+        <circle cx="248" cy="32" r="18" fill="rgba(255, 255, 255, 0.95)"/>
+        <use href="#icon-heart" x="236" y="20" width="24" height="24" color="#8B6F47"/>
+        
+        <!-- Badge -->
+        <rect x="12" y="12" width="48" height="28" rx="14" fill="#C65D47"/>
+        <text x="36" y="29" class="inter overline" fill="#FDFBF7" text-anchor="middle">NEW</text>
+        
+        <!-- Content Area -->
+        <text x="16" y="308" class="inter overline" fill="#978D85">CERAMICS</text>
+        <text x="16" y="338" class="playfair" font-size="18" font-weight="700" fill="#2C1810">Handcrafted Bowl</text>
+        <text x="16" y="362" class="inter body-small" fill="#6B5D54">by Sarah Martinez</text>
+        <text x="16" y="398" class="inter" font-size="20" font-weight="700" fill="#8B6F47">$45.00</text>
+        
+        <text x="140" y="450" class="inter caption" fill="#978D85" text-anchor="middle">Default State</text>
+      </g>
+      
+      <!-- Card Hover State -->
+      <g transform="translate(320, 60)">
+        <rect x="0" y="0" width="280" height="420" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1" filter="drop-shadow(0 8px 24px rgba(44, 24, 16, 0.12))"/>
+        <rect x="0" y="0" width="280" height="280" rx="8" fill="#E8DED0"/>
+        <text x="140" y="140" class="inter caption" fill="#978D85" text-anchor="middle">Product Image</text>
+        <text x="140" y="160" class="inter caption" fill="#978D85" text-anchor="middle">Scaled 1.02</text>
+        
+        <circle cx="248" cy="32" r="18" fill="rgba(255, 255, 255, 0.95)"/>
+        <use href="#icon-heart" x="236" y="20" width="24" height="24" color="#8B6F47"/>
+        
+        <rect x="12" y="12" width="48" height="28" rx="14" fill="#C65D47"/>
+        <text x="36" y="29" class="inter overline" fill="#FDFBF7" text-anchor="middle">NEW</text>
+        
+        <text x="16" y="308" class="inter overline" fill="#978D85">CERAMICS</text>
+        <text x="16" y="338" class="playfair" font-size="18" font-weight="700" fill="#2C1810">Handcrafted Bowl</text>
+        <text x="16" y="362" class="inter body-small" fill="#6B5D54">by Sarah Martinez</text>
+        <text x="16" y="398" class="inter" font-size="20" font-weight="700" fill="#8B6F47">$45.00</text>
+        
+        <text x="140" y="450" class="inter caption" fill="#978D85" text-anchor="middle">Hover State</text>
+      </g>
+      
+      <!-- Card with Filled Heart -->
+      <g transform="translate(640, 60)">
+        <rect x="0" y="0" width="280" height="420" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+        <rect x="0" y="0" width="280" height="280" rx="8" fill="#E8DED0"/>
+        <text x="140" y="140" class="inter caption" fill="#978D85" text-anchor="middle">Product Image</text>
+        
+        <circle cx="248" cy="32" r="18" fill="rgba(255, 255, 255, 0.95)"/>
+        <use href="#icon-heart-filled" x="236" y="20" width="24" height="24" color="#8B6F47"/>
+        
+        <rect x="12" y="12" width="52" height="28" rx="14" fill="#8B6F47"/>
+        <text x="38" y="29" class="inter overline" fill="#FDFBF7" text-anchor="middle">SALE</text>
+        
+        <text x="16" y="308" class="inter overline" fill="#978D85">JEWELRY</text>
+        <text x="16" y="338" class="playfair" font-size="18" font-weight="700" fill="#2C1810">Silver Pendant</text>
+        <text x="16" y="362" class="inter body-small" fill="#6B5D54">by James Chen</text>
+        <text x="16" y="398" class="inter" font-size="20" font-weight="700" fill="#8B6F47">$68.00</text>
+        
+        <text x="140" y="450" class="inter caption" fill="#978D85" text-anchor="middle">Wishlisted</text>
+      </g>
+    </g>
+    
+    <!-- 3.2 Compact Product Card (Mobile) -->
+    <g id="compact-card" transform="translate(100, 600)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">3.2 Compact Product Card (Mobile)</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">180×260px | Optimized for mobile grid</text>
+      
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="180" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+        <rect x="0" y="0" width="180" height="180" rx="8" fill="#E8DED0"/>
+        <text x="90" y="90" class="inter caption" fill="#978D85" text-anchor="middle">Image</text>
+        <text x="90" y="106" class="inter caption" fill="#978D85" text-anchor="middle">180×180px</text>
+        
+        <circle cx="158" cy="22" r="16" fill="rgba(255, 255, 255, 0.95)"/>
+        <use href="#icon-heart" x="148" y="12" width="20" height="20" color="#8B6F47"/>
+        
+        <text x="12" y="208" class="inter" font-size="14" font-weight="600" fill="#2C1810">Handmade Mug</text>
+        <text x="12" y="228" class="inter caption" fill="#6B5D54">by Sarah Martinez</text>
+        <text x="12" y="250" class="inter" font-size="16" font-weight="700" fill="#8B6F47">$32.00</text>
+      </g>
+      
+      <g transform="translate(220, 60)">
+        <rect x="0" y="0" width="180" height="260" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+        <rect x="0" y="0" width="180" height="180" rx="8" fill="#E8DED0"/>
+        <text x="90" y="90" class="inter caption" fill="#978D85" text-anchor="middle">Image</text>
+        
+        <circle cx="158" cy="22" r="16" fill="rgba(255, 255, 255, 0.95)"/>
+        <use href="#icon-heart-filled" x="148" y="12" width="20" height="20" color="#8B6F47"/>
+        
+        <rect x="8" y="8" width="48" height="24" rx="12" fill="#C65D47"/>
+        <text x="32" y="22" class="inter caption" font-weight="700" fill="#FDFBF7" text-anchor="middle">NEW</text>
+        
+        <text x="12" y="208" class="inter" font-size="14" font-weight="600" fill="#2C1810">Wool Blanket</text>
+        <text x="12" y="228" class="inter caption" fill="#6B5D54">by Emma Johnson</text>
+        <text x="12" y="250" class="inter" font-size="16" font-weight="700" fill="#8B6F47">$125.00</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Section 4: NAVIGATION -->
+  <g id="section-navigation" transform="translate(0, 2900)">
+    <text x="100" y="0" class="playfair h2" fill="#2C1810">4. Navigation Components</text>
+    <line x1="100" y1="20" x2="600" y2="20" stroke="#8B6F47" stroke-width="3"/>
+    
+    <!-- 4.1 Breadcrumbs -->
+    <g id="breadcrumbs" transform="translate(100, 60)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">4.1 Breadcrumbs</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">Inter 14px | 20px spacing between elements</text>
+      
+      <g transform="translate(0, 60)">
+        <text x="0" y="0" class="inter body-small" fill="#8B6F47" text-decoration="underline">Home</text>
+        <text x="55" y="0" class="inter body-small" fill="#978D85">/</text>
+        <text x="75" y="0" class="inter body-small" fill="#8B6F47" text-decoration="underline">Shop</text>
+        <text x="120" y="0" class="inter body-small" fill="#978D85">/</text>
+        <text x="140" y="0" class="inter body-small" fill="#8B6F47" text-decoration="underline">Ceramics</text>
+        <text x="215" y="0" class="inter body-small" fill="#978D85">/</text>
+        <text x="235" y="0" class="inter body-small" font-weight="700" fill="#2C1810">Handcrafted Bowl</text>
+      </g>
+    </g>
+    
+    <!-- 4.2 Tabs -->
+    <g id="tabs" transform="translate(100, 200)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">4.2 Tabs</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">48px height | 3px active indicator | Inter 16px</text>
+      
+      <g transform="translate(0, 60)">
+        <!-- Tab Container -->
+        <line x1="0" y1="48" x2="600" y2="48" stroke="#E8DED0" stroke-width="1"/>
+        
+        <!-- Active Tab -->
+        <g>
+          <text x="24" y="31" class="inter body" font-weight="600" fill="#8B6F47">Overview</text>
+          <line x1="0" y1="48" x2="100" y2="48" stroke="#8B6F47" stroke-width="3"/>
+        </g>
+        
+        <!-- Inactive Tab -->
+        <g>
+          <text x="144" y="31" class="inter body" fill="#978D85">Reviews</text>
+        </g>
+        
+        <!-- Inactive Tab -->
+        <g>
+          <text x="256" y="31" class="inter body" fill="#978D85">Shipping</text>
+        </g>
+        
+        <!-- Hover Tab -->
+        <g>
+          <text x="380" y="31" class="inter body" fill="#6B5D54">About Artisan</text>
+        </g>
+        
+        <text x="0" y="80" class="inter caption" fill="#978D85">Active | Inactive | Inactive | Hover</text>
+      </g>
+    </g>
+    
+    <!-- 4.3 Pagination -->
+    <g id="pagination" transform="translate(100, 360)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">4.3 Pagination</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">40×40px buttons | 12px spacing | Border Radius 4px</text>
+      
+      <g transform="translate(0, 60)">
+        <!-- Previous (disabled) -->
+        <rect x="0" y="0" width="40" height="40" rx="4" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="20" y="27" class="inter body" fill="#D4C5B9" text-anchor="middle">‹</text>
+        
+        <!-- Page 1 (active) -->
+        <rect x="52" y="0" width="40" height="40" rx="4" fill="#8B6F47"/>
+        <text x="72" y="27" class="inter body" fill="#FDFBF7" text-anchor="middle">1</text>
+        
+        <!-- Page 2 -->
+        <rect x="104" y="0" width="40" height="40" rx="4" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="124" y="27" class="inter body" fill="#978D85" text-anchor="middle">2</text>
+        
+        <!-- Page 3 -->
+        <rect x="156" y="0" width="40" height="40" rx="4" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="176" y="27" class="inter body" fill="#978D85" text-anchor="middle">3</text>
+        
+        <!-- Ellipsis -->
+        <text x="220" y="27" class="inter body" fill="#978D85" text-anchor="middle">...</text>
+        
+        <!-- Page 10 -->
+        <rect x="244" y="0" width="40" height="40" rx="4" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="264" y="27" class="inter body" fill="#978D85" text-anchor="middle">10</text>
+        
+        <!-- Next -->
+        <rect x="296" y="0" width="40" height="40" rx="4" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="316" y="27" class="inter body" fill="#978D85" text-anchor="middle">›</text>
+        
+        <!-- Hover state example -->
+        <rect x="360" y="0" width="40" height="40" rx="4" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="380" y="27" class="inter body" fill="#2C1810" text-anchor="middle">5</text>
+        <text x="380" y="58" class="inter caption" fill="#978D85" text-anchor="middle">Hover</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Section 5: BADGES & TAGS -->
+  <g id="section-badges" transform="translate(0, 3640)">
+    <text x="100" y="0" class="playfair h2" fill="#2C1810">5. Badges & Status Indicators</text>
+    <line x1="100" y1="20" x2="640" y2="20" stroke="#8B6F47" stroke-width="3"/>
+    
+    <!-- 5.1 Status Badges -->
+    <g id="status-badges" transform="translate(100, 60)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">5.1 Status Badges</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">28px height | Border Radius 14px | Inter 12px 700 uppercase</text>
+      
+      <!-- NEW Badge -->
+      <g transform="translate(26, 74)">
+        <rect x="-26" y="-14" width="52" height="28" rx="14" fill="#C65D47"/>
+        <text x="0" y="5" class="inter overline" fill="#FDFBF7" text-anchor="middle">NEW</text>
+        <text x="0" y="34" class="inter caption" fill="#978D85" text-anchor="middle">New Items</text>
+      </g>
+      
+      <!-- SALE Badge -->
+      <g transform="translate(128, 74)">
+        <rect x="-28" y="-14" width="56" height="28" rx="14" fill="#8B6F47"/>
+        <text x="0" y="5" class="inter overline" fill="#FDFBF7" text-anchor="middle">SALE</text>
+        <text x="0" y="34" class="inter caption" fill="#978D85" text-anchor="middle">On Sale</text>
+      </g>
+      
+      <!-- FEATURED Badge -->
+      <g transform="translate(248, 74)">
+        <rect x="-48" y="-14" width="96" height="28" rx="14" fill="#6B5D54"/>
+        <text x="0" y="5" class="inter overline" fill="#FDFBF7" text-anchor="middle">FEATURED</text>
+        <text x="0" y="34" class="inter caption" fill="#978D85" text-anchor="middle">Featured</text>
+      </g>
+      
+      <!-- LIMITED Badge -->
+      <g transform="translate(378, 74)">
+        <rect x="-38" y="-14" width="76" height="28" rx="14" fill="#2C1810"/>
+        <text x="0" y="5" class="inter overline" fill="#FDFBF7" text-anchor="middle">LIMITED</text>
+        <text x="0" y="34" class="inter caption" fill="#978D85" text-anchor="middle">Limited Stock</text>
+      </g>
+    </g>
+    
+    <!-- 5.2 Category Tags -->
+    <g id="category-tags" transform="translate(100, 220)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">5.2 Category Tags (Filters)</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">32px height | Border Radius 4px | Inter 14px</text>
+      
+      <!-- Inactive -->
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="100" height="32" rx="4" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="50" y="21" class="inter body-small" fill="#6B5D54" text-anchor="middle">Ceramics</text>
+        <text x="50" y="52" class="inter caption" fill="#978D85" text-anchor="middle">Inactive</text>
+      </g>
+      
+      <!-- Active -->
+      <g transform="translate(140, 60)">
+        <rect x="0" y="0" width="100" height="32" rx="4" fill="#8B6F47" stroke="#8B6F47" stroke-width="1"/>
+        <text x="50" y="21" class="inter body-small" fill="#FDFBF7" text-anchor="middle">Jewelry</text>
+        <text x="50" y="52" class="inter caption" fill="#978D85" text-anchor="middle">Active</text>
+      </g>
+      
+      <!-- Hover -->
+      <g transform="translate(280, 60)">
+        <rect x="0" y="0" width="100" height="32" rx="4" fill="#F5EFE7" stroke="#8B6F47" stroke-width="1"/>
+        <text x="50" y="21" class="inter body-small" fill="#6B5D54" text-anchor="middle">Textiles</text>
+        <text x="50" y="52" class="inter caption" fill="#978D85" text-anchor="middle">Hover</text>
+      </g>
+      
+      <!-- Additional tags -->
+      <g transform="translate(420, 60)">
+        <rect x="0" y="0" width="100" height="32" rx="4" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="50" y="21" class="inter body-small" fill="#6B5D54" text-anchor="middle">Woodwork</text>
+      </g>
+      
+      <g transform="translate(560, 60)">
+        <rect x="0" y="0" width="100" height="32" rx="4" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="50" y="21" class="inter body-small" fill="#6B5D54" text-anchor="middle">Fiber Arts</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Section 6: ALERTS & NOTIFICATIONS -->
+  <g id="section-alerts" transform="translate(0, 4100)">
+    <text x="100" y="0" class="playfair h2" fill="#2C1810">6. Alerts & Notifications</text>
+    <line x1="100" y1="20" x2="640" y2="20" stroke="#8B6F47" stroke-width="3"/>
+    
+    <!-- 6.1 Success Alert -->
+    <g id="success-alert" transform="translate(100, 60)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">6.1 Success Alert</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">Min 64px height | Border Radius 8px | 2px border</text>
+      
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="700" height="80" rx="8" fill="#F5EFE7" stroke="#8B6F47" stroke-width="2"/>
+        <circle cx="40" cy="40" r="16" fill="none" stroke="#8B6F47" stroke-width="2"/>
+        <use href="#icon-check" x="30" y="30" width="20" height="20" color="#8B6F47"/>
+        <text x="76" y="35" class="inter body" font-weight="600" fill="#2C1810">Item added to cart</text>
+        <text x="76" y="55" class="inter body-small" fill="#6B5D54">You now have 3 items in your cart.</text>
+      </g>
+    </g>
+    
+    <!-- 6.2 Error Alert -->
+    <g id="error-alert" transform="translate(100, 220)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">6.2 Error Alert</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">Min 64px height | Border Radius 8px | 2px border</text>
+      
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="700" height="80" rx="8" fill="#FEF5F3" stroke="#C65D47" stroke-width="2"/>
+        <circle cx="40" cy="40" r="16" fill="none" stroke="#C65D47" stroke-width="2"/>
+        <use href="#icon-alert" x="30" y="30" width="20" height="20" color="#C65D47"/>
+        <text x="76" y="35" class="inter body" font-weight="600" fill="#2C1810">Payment failed</text>
+        <text x="76" y="55" class="inter body-small" fill="#6B5D54">Please check your payment information and try again.</text>
+        <use href="#icon-x" x="668" y="28" width="24" height="24" color="#978D85"/>
+      </g>
+    </g>
+    
+    <!-- 6.3 Info Alert -->
+    <g id="info-alert" transform="translate(100, 380)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">6.3 Info Alert</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">Min 64px height | Border Radius 8px | 1px border</text>
+      
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="700" height="80" rx="8" fill="#F5F7FA" stroke="#6B5D54" stroke-width="1"/>
+        <circle cx="40" cy="40" r="16" fill="none" stroke="#6B5D54" stroke-width="2"/>
+        <use href="#icon-info" x="30" y="30" width="20" height="20" color="#6B5D54"/>
+        <text x="76" y="35" class="inter body" font-weight="600" fill="#2C1810">Free shipping on orders over $100</text>
+        <text x="76" y="55" class="inter body-small" fill="#6B5D54">You're only $35 away from free shipping!</text>
+      </g>
+    </g>
+    
+    <!-- 6.4 Warning Alert -->
+    <g id="warning-alert" transform="translate(100, 540)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">6.4 Warning Alert</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">Min 64px height | Border Radius 8px | 2px border</text>
+      
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="700" height="80" rx="8" fill="#FEF8F3" stroke="#D4A574" stroke-width="2"/>
+        <circle cx="40" cy="40" r="16" fill="none" stroke="#D4A574" stroke-width="2"/>
+        <use href="#icon-alert" x="30" y="30" width="20" height="20" color="#D4A574"/>
+        <text x="76" y="35" class="inter body" font-weight="600" fill="#2C1810">Only 2 items left in stock</text>
+        <text x="76" y="55" class="inter body-small" fill="#6B5D54">Order soon to secure this handcrafted item.</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Section 7: LOADING & EMPTY STATES -->
+  <g id="section-loading" transform="translate(0, 4960)">
+    <text x="100" y="0" class="playfair h2" fill="#2C1810">7. Loading & Empty States</text>
+    <line x1="100" y1="20" x2="640" y2="20" stroke="#8B6F47" stroke-width="3"/>
+    
+    <!-- 7.1 Loading Spinner -->
+    <g id="loading-spinner" transform="translate(100, 60)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">7.1 Loading Spinner</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">40px diameter | 3px stroke | Continuous rotation animation</text>
+      
+      <g transform="translate(60, 100)">
+        <circle cx="0" cy="0" r="20" fill="none" stroke="#E8DED0" stroke-width="3"/>
+        <path d="M 0,-20 A 20,20 0 0,1 14.14,-14.14" fill="none" stroke="#8B6F47" stroke-width="3" stroke-linecap="round"/>
+        <text x="0" y="48" class="inter caption" fill="#978D85" text-anchor="middle">Loading...</text>
+      </g>
+      
+      <g transform="translate(220, 100)">
+        <circle cx="0" cy="0" r="16" fill="none" stroke="#E8DED0" stroke-width="2.5"/>
+        <path d="M 0,-16 A 16,16 0 0,1 11.31,-11.31" fill="none" stroke="#8B6F47" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="0" y="40" class="inter caption" fill="#978D85" text-anchor="middle">Small (32px)</text>
+      </g>
+      
+      <g transform="translate(360, 100)">
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#E8DED0" stroke-width="3.5"/>
+        <path d="M 0,-24 A 24,24 0 0,1 16.97,-16.97" fill="none" stroke="#8B6F47" stroke-width="3.5" stroke-linecap="round"/>
+        <text x="0" y="56" class="inter caption" fill="#978D85" text-anchor="middle">Large (48px)</text>
+      </g>
+    </g>
+    
+    <!-- 7.2 Progress Bar -->
+    <g id="progress-bar" transform="translate(100, 300)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">7.2 Progress Bar</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">8px height | Border Radius 4px | Flexible width</text>
+      
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="500" height="8" rx="4" fill="#E8DED0"/>
+        <rect x="0" y="0" width="300" height="8" rx="4" fill="#8B6F47"/>
+        <text x="250" y="32" class="inter caption" fill="#978D85" text-anchor="middle">60% Complete</text>
+      </g>
+      
+      <g transform="translate(0, 100)">
+        <rect x="0" y="0" width="500" height="8" rx="4" fill="#E8DED0"/>
+        <rect x="0" y="0" width="150" height="8" rx="4" fill="#8B6F47"/>
+        <text x="250" y="32" class="inter caption" fill="#978D85" text-anchor="middle">30% Complete</text>
+      </g>
+      
+      <g transform="translate(0, 140)">
+        <rect x="0" y="0" width="500" height="8" rx="4" fill="#E8DED0"/>
+        <rect x="0" y="0" width="450" height="8" rx="4" fill="#8B6F47"/>
+        <text x="250" y="32" class="inter caption" fill="#978D85" text-anchor="middle">90% Complete</text>
+      </g>
+    </g>
+    
+    <!-- 7.3 Skeleton Loader -->
+    <g id="skeleton-loader" transform="translate(100, 540)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">7.3 Skeleton Loader (Product Card)</text>
+      <text x="0" y="24" class="inter caption" fill="#978D85">Matches final content structure | Shimmer animation</text>
+      
+      <g transform="translate(0, 60)">
+        <rect x="0" y="0" width="280" height="420" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+        <rect x="0" y="0" width="280" height="280" rx="8" fill="#F5EFE7"/>
+        <rect x="80" y="0" width="120" height="280" fill="url(#shimmer-gradient)" opacity="0.5"/>
+        
+        <rect x="16" y="296" width="80" height="12" rx="4" fill="#E8DED0"/>
+        <rect x="16" y="320" width="200" height="16" rx="4" fill="#E8DED0"/>
+        <rect x="16" y="348" width="140" height="12" rx="4" fill="#E8DED0"/>
+        <rect x="16" y="380" width="100" height="20" rx="4" fill="#E8DED0"/>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Section 8: COLOR PALETTE & TYPOGRAPHY -->
+  <g id="section-design-tokens" transform="translate(0, 5820)">
+    <text x="100" y="0" class="playfair h2" fill="#2C1810">8. Design System Reference</text>
+    <line x1="100" y1="20" x2="640" y2="20" stroke="#8B6F47" stroke-width="3"/>
+    
+    <!-- Color Palette -->
+    <g id="color-palette" transform="translate(100, 60)">
+      <text x="0" y="0" class="inter h4" fill="#2C1810">Color Palette</text>
+      <text x="0

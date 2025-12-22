@@ -1,0 +1,205 @@
+<svg width="1440" height="2400" viewBox="0 0 1440 2400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="prodImg" x="0" y="0" width="235" height="280" patternUnits="userSpaceOnUse">
+      <rect width="235" height="280" fill="#E8DCC8"/>
+      <circle cx="117" cy="140" r="50" fill="#D4C4A8" opacity="0.5"/>
+    </pattern>
+  </defs>
+  
+  <rect width="1440" height="2400" fill="#FDFBF7"/>
+  
+  <!-- Header -->
+  <g id="header">
+    <rect width="1440" height="64" fill="#2C1810"/>
+    <circle cx="120" cy="32" r="21.5" fill="#8B6F47"/>
+    <text x="120" y="43" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="28" text-anchor="middle">AC</text>
+    <rect x="420" y="12" width="600" height="40" rx="4" fill="#FDFBF7" fill-opacity="0.1" stroke="#8B6F47" stroke-width="1"/>
+    <text x="440" y="38" fill="#978D85" font-family="Inter" font-size="14">Search for handcrafted items...</text>
+    <circle cx="1333" cy="32" r="8" fill="#C65D47"/>
+    <text x="1333" y="36" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="10" text-anchor="middle">3</text>
+  </g>
+  
+  <!-- Breadcrumb -->
+  <g transform="translate(100, 92)">
+    <text x="0" y="0" fill="#978D85" font-family="Inter" font-size="14">Home</text>
+    <text x="45" y="0" fill="#978D85" font-family="Inter" font-size="14">/</text>
+    <text x="55" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="14">Browse Products</text>
+  </g>
+  
+  <!-- Page Header -->
+  <g transform="translate(100, 125)">
+    <text x="0" y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="32">All Products</text>
+    <text x="0" y="31" fill="#6B5D54" font-family="Inter" font-size="14">Showing 127 handcrafted items</text>
+    <rect x="989" y="-18" width="240" height="48" rx="4" fill="transparent" stroke="#8B6F47" stroke-width="1"/>
+    <text x="1019" y="11" fill="#2C1810" font-family="Inter" font-size="14">Sort by: Featured</text>
+    <text x="1204" y="11" fill="#978D85" font-family="Inter" font-size="14">▼</text>
+  </g>
+  
+  <!-- Main Content -->
+  <g transform="translate(100, 198)">
+    <!-- Sidebar Filters -->
+    <g id="sidebar">
+      <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Filter Products</text>
+      <text x="216" y="3" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="13">Clear All</text>
+      
+      <!-- Category Filter -->
+      <g transform="translate(0, 48)">
+        <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="14">Category</text>
+        <rect x="0" y="17" width="16" height="16" rx="2" fill="#8B6F47" stroke="#8B6F47" stroke-width="1"/>
+        <text x="6" y="28" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="10">✓</text>
+        <text x="24" y="29" fill="#2C1810" font-family="Inter" font-weight="700" font-size="13">Jewelry</text>
+        <text x="207" y="29" fill="#978D85" font-family="Inter" font-size="13">(31)</text>
+      </g>
+      
+      <!-- Price Range -->
+      <g transform="translate(0, 200)">
+        <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-size="14">Price Range</text>
+        <rect x="0" y="24" width="232" height="4" rx="2" fill="#E8DCC8"/>
+        <rect x="0" y="24" width="116" height="4" rx="2" fill="#8B6F47"/>
+        <circle cx="116" cy="26" r="8" fill="#8B6F47"/>
+        <text x="0" y="57" fill="#2C1810" font-family="Inter" font-size="13">$25</text>
+        <text x="201" y="57" fill="#2C1810" font-family="Inter" font-size="13">$150</text>
+      </g>
+    </g>
+    
+    <!-- Product Grid -->
+    <g transform="translate(320, 0)">
+      <!-- Active Filter Chip -->
+      <g>
+        <rect x="101" y="-2" width="100" height="32" rx="16" fill="#F5EFE7"/>
+        <text x="121" y="18" fill="#2C1810" font-family="Inter" font-size="12">Jewelry</text>
+        <text x="176" y="18" fill="#8B6F47" font-family="Inter" font-size="14">×</text>
+      </g>
+      
+      <!-- Products Row 1 -->
+      <g transform="translate(0, 48)">
+        <g id="prod1">
+          <rect width="235" height="370" rx="8" fill="#FFFFFF"/>
+          <rect width="235" height="280" rx="8" fill="url(#prodImg)"/>
+          <circle cx="215" cy="20" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+          <text x="215" y="27" font-size="16" text-anchor="middle">♡</text>
+          <g transform="translate(16, 296)">
+            <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="11">JEWELRY</text>
+            <text y="25" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-size="16">Silver Earrings</text>
+            <text y="44" fill="#6B5D54" font-family="Inter" font-size="12">by Elena Torres</text>
+            <text y="70" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="18">$85.00</text>
+          </g>
+        </g>
+        
+        <g transform="translate(265, 0)">
+          <rect width="235" height="370" rx="8" fill="#FFFFFF"/>
+          <rect width="235" height="280" rx="8" fill="url(#prodImg)"/>
+          <circle cx="215" cy="20" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+          <text x="215" y="27" font-size="16" text-anchor="middle">♡</text>
+          <g transform="translate(16, 296)">
+            <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="11">JEWELRY</text>
+            <text y="25" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-size="16">Gold Necklace</text>
+            <text y="44" fill="#6B5D54" font-family="Inter" font-size="12">by Maria Garcia</text>
+            <text y="70" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="18">$120.00</text>
+          </g>
+        </g>
+        
+        <g transform="translate(530, 0)">
+          <rect width="235" height="370" rx="8" fill="#FFFFFF"/>
+          <rect width="235" height="280" rx="8" fill="url(#prodImg)"/>
+          <circle cx="215" cy="20" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+          <text x="215" y="27" font-size="16" text-anchor="middle">♡</text>
+          <g transform="translate(16, 296)">
+            <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="11">JEWELRY</text>
+            <text y="25" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-size="16">Brass Ring Set</text>
+            <text y="44" fill="#6B5D54" font-family="Inter" font-size="12">by Sophie Blanc</text>
+            <text y="70" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="18">$68.00</text>
+          </g>
+        </g>
+        
+        <g transform="translate(795, 0)">
+          <rect width="235" height="370" rx="8" fill="#FFFFFF"/>
+          <rect width="235" height="280" rx="8" fill="url(#prodImg)"/>
+          <circle cx="215" cy="20" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+          <text x="215" y="27" font-size="16" text-anchor="middle">♡</text>
+          <g transform="translate(16, 296)">
+            <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="11">JEWELRY</text>
+            <text y="25" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-size="16">Pearl Bracelet</text>
+            <text y="44" fill="#6B5D54" font-family="Inter" font-size="12">by Keiko Tanaka</text>
+            <text y="70" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="18">$95.00</text>
+          </g>
+        </g>
+      </g>
+      
+      <!-- Products Row 2 -->
+      <g transform="translate(0, 438)">
+        <g id="prod5">
+          <rect width="235" height="370" rx="8" fill="#FFFFFF"/>
+          <rect width="235" height="280" rx="8" fill="url(#prodImg)"/>
+          <circle cx="215" cy="20" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+          <text x="215" y="27" font-size="16" text-anchor="middle">♡</text>
+          <g transform="translate(16, 296)">
+            <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="11">JEWELRY</text>
+            <text y="25" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-size="16">Turquoise Pendant</text>
+            <text y="44" fill="#6B5D54" font-family="Inter" font-size="12">by David Chen</text>
+            <text y="70" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="18">$78.00</text>
+          </g>
+        </g>
+        
+        <g transform="translate(265, 0)">
+          <rect width="235" height="370" rx="8" fill="#FFFFFF"/>
+          <rect width="235" height="280" rx="8" fill="url(#prodImg)"/>
+          <circle cx="215" cy="20" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+          <text x="215" y="27" font-size="16" text-anchor="middle">♡</text>
+          <g transform="translate(16, 296)">
+            <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="11">JEWELRY</text>
+            <text y="25" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-size="16">Copper Cuff</text>
+            <text y="44" fill="#6B5D54" font-family="Inter" font-size="12">by Marco Rossi</text>
+            <text y="70" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="18">$92.00</text>
+          </g>
+        </g>
+        
+        <g transform="translate(530, 0)">
+          <rect width="235" height="370" rx="8" fill="#FFFFFF"/>
+          <rect width="235" height="280" rx="8" fill="url(#prodImg)"/>
+          <circle cx="215" cy="20" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+          <text x="215" y="27" font-size="16" text-anchor="middle">♡</text>
+          <g transform="translate(16, 296)">
+            <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="11">JEWELRY</text>
+            <text y="25" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-size="16">Gemstone Ring</text>
+            <text y="44" fill="#6B5D54" font-family="Inter" font-size="12">by Elena Torres</text>
+            <text y="70" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="18">$145.00</text>
+          </g>
+        </g>
+        
+        <g transform="translate(795, 0)">
+          <rect width="235" height="370" rx="8" fill="#FFFFFF"/>
+          <rect width="235" height="280" rx="8" fill="url(#prodImg)"/>
+          <circle cx="215" cy="20" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+          <text x="215" y="27" font-size="16" text-anchor="middle">♡</text>
+          <g transform="translate(16, 296)">
+            <text y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="11">JEWELRY</text>
+            <text y="25" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-size="16">Beaded Anklet</text>
+            <text y="44" fill="#6B5D54" font-family="Inter" font-size="12">by Sarah Martinez</text>
+            <text y="70" fill="#8B6F47" font-family="Inter" font-weight="700" font-size="18">$52.00</text>
+          </g>
+        </g>
+      </g>
+      
+      <!-- Pagination -->
+      <g transform="translate(0, 1258)">
+        <text x="0" y="0" fill="#6B5D54" font-family="Inter" font-size="14">Page 1 of 11</text>
+        <rect x="770" y="-18" width="100" height="48" rx="4" fill="transparent" stroke="#8B6F47" stroke-width="1"/>
+        <text x="820" y="11" fill="#2C1810" font-family="Inter" font-size="14" text-anchor="middle">← Previous</text>
+        <rect x="890" y="-18" width="100" height="48" rx="4" fill="#8B6F47"/>
+        <text x="940" y="11" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="14" text-anchor="middle">Next →</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <g transform="translate(0, 2200)">
+    <rect width="1440" height="200" fill="#2C1810"/>
+    <g transform="translate(100, 32)">
+      <text x="0" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="14">About</text>
+      <text x="250" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="14">Support</text>
+      <text x="500" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="14">Policies</text>
+      <text x="0" y="144" fill="#978D85" font-family="Inter" font-size="12">© 2025 ArtisanCrafts. All rights reserved.</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="375" height="812" fill="#000000" fill-opacity="0.5"/>
+  
+  <!-- Drawer Panel -->
+  <g id="drawer">
+    <rect width="280" height="812" fill="#FDFBF7"/>
+    
+    <!-- Header -->
+    <g transform="translate(20, 24)">
+      <circle cx="20" cy="20" r="20" fill="#8B6F47"/>
+      <text x="20" y="30" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="22" text-anchor="middle">AC</text>
+      <g transform="translate(220, 12)">
+        <line x1="0" y1="0" x2="16" y2="16" stroke="#2C1810" stroke-width="2" stroke-linecap="round"/>
+        <line x1="16" y1="0" x2="0" y2="16" stroke="#2C1810" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+    
+    <!-- Primary Navigation -->
+    <g transform="translate(20, 96)">
+      <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10" letter-spacing="1">SHOP</text>
+      <text x="0" y="36" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Browse by Maker</text>
+      <text x="0" y="72" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Browse by Category</text>
+      <text x="0" y="108" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Gift Guides</text>
+      <text x="0" y="144" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">New Arrivals</text>
+      <text x="0" y="180" fill="#2C1810" font-family="Inter" font-weight="700" font-size="16">Best Sellers</text>
+    </g>
+    
+    <!-- Secondary Navigation -->
+    <g transform="translate(20, 332)">
+      <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10" letter-spacing="1">ABOUT</text>
+      <text x="0" y="36" fill="#2C1810" font-family="Inter" font-size="14">Our Story</text>
+      <text x="0" y="68" fill="#2C1810" font-family="Inter" font-size="14">How It Works</text>
+      <text x="0" y="100" fill="#2C1810" font-family="Inter" font-size="14">Meet the Artisans</text>
+      <text x="0" y="132" fill="#2C1810" font-family="Inter" font-size="14">Sustainability</text>
+    </g>
+    
+    <!-- Support Links -->
+    <g transform="translate(20, 524)">
+      <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10" letter-spacing="1">SUPPORT</text>
+      <text x="0" y="36" fill="#2C1810" font-family="Inter" font-size="14">Contact Us</text>
+      <text x="0" y="68" fill="#2C1810" font-family="Inter" font-size="14">FAQ</text>
+      <text x="0" y="100" fill="#2C1810" font-family="Inter" font-size="14">Shipping & Returns</text>
+    </g>
+    
+    <!-- Bottom Actions -->
+    <g transform="translate(20, 720)">
+      <rect width="240" height="40" fill="#8B6F47"/>
+      <text x="120" y="26" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="14" text-anchor="middle">Sign In</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,336 @@
+<svg viewBox="0 0 375 4200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="4200" fill="#FFFFFF"/>
+  
+  <!-- Content Container -->
+  <g transform="translate(16, 0)">
+    
+    <!-- ========================================
+         STICKY HEADER
+    ========================================= -->
+    <g id="header">
+      <rect x="0" y="0" width="343" height="64" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+      
+      <!-- Back Button -->
+      <g transform="translate(8, 24)">
+        <circle cx="12" cy="12" r="12" fill="#F5F5F5"/>
+        <path d="M 15 8 L 9 12 L 15 16" stroke="#333333" stroke-width="2" fill="none"/>
+      </g>
+      
+      <text x="171.5" y="40" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Artisan Profile</text>
+      
+      <!-- Share Icon -->
+      <g transform="translate(315, 28)">
+        <circle cx="8" cy="8" r="8" fill="none" stroke="#333333" stroke-width="1.5"/>
+        <path d="M 8 4 L 8 12 M 5 7 L 8 4 L 11 7" stroke="#333333" stroke-width="1.5" fill="none"/>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         HERO: WORKSPACE IMAGE (Height: 375px = 60% viewport)
+    ========================================= -->
+    <g id="hero" transform="translate(0, 80)">
+      <rect x="0" y="0" width="343" height="240" fill="#CCCCCC"/>
+      <text x="171.5" y="110" font-family="Arial, sans-serif" font-size="14" fill="#666666" text-anchor="middle">[Workspace Photo]</text>
+      <text x="171.5" y="130" font-family="Arial, sans-serif" font-size="12" fill="#999999" text-anchor="middle">Sarah in her Portland studio</text>
+    </g>
+    
+    <!-- ========================================
+         MAKER HEADER
+    ========================================= -->
+    <g id="maker-info" transform="translate(0, 336)">
+      <!-- Name -->
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="24" fill="#333333" font-weight="bold">Sarah Chen</text>
+      
+      <!-- Location -->
+      <g transform="translate(0, 20)">
+        <circle cx="6" cy="6" r="5" fill="#2196F3"/>
+        <text x="16" y="10" font-family="Arial, sans-serif" font-size="13" fill="#666666">Portland, Oregon</text>
+      </g>
+      
+      <!-- Verified Badge -->
+      <g transform="translate(140, 16)">
+        <circle cx="6" cy="6" r="6" fill="#4CAF50"/>
+        <path d="M 3 6 L 5 9 L 9 3" stroke="#FFFFFF" stroke-width="1" fill="none"/>
+        <text x="16" y="10" font-family="Arial, sans-serif" font-size="12" fill="#666666">Verified</text>
+      </g>
+      
+      <!-- Specialty Tags -->
+      <g transform="translate(0, 48)">
+        <rect x="0" y="0" width="80" height="24" rx="12" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="40" y="16" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">Ceramics</text>
+        
+        <rect x="88" y="0" width="90" height="24" rx="12" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="133" y="16" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">Tableware</text>
+        
+        <rect x="186" y="0" width="100" height="24" rx="12" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="236" y="16" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">Wheel-Thrown</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         FOLLOW CTAs (Stacked)
+    ========================================= -->
+    <g id="follow-ctas" transform="translate(0, 476)">
+      <!-- Follow Instagram -->
+      <rect x="0" y="0" width="343" height="48" rx="4" fill="#333333"/>
+      <text x="171.5" y="32" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Follow on Instagram</text>
+      
+      <!-- Get Email Updates -->
+      <rect x="0" y="56" width="343" height="48" rx="4" fill="none" stroke="#333333" stroke-width="2"/>
+      <text x="171.5" y="88" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Get Email Updates</text>
+    </g>
+    
+    <!-- ========================================
+         BIO (First-Person, 200-300 words)
+    ========================================= -->
+    <g id="bio" transform="translate(0, 572)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">About Sarah</text>
+      
+      <g transform="translate(0, 28)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#333333" line-height="1.6">
+          <tspan x="0" dy="0">"I've been working with clay for over 15 years, and</tspan>
+          <tspan x="0" dy="20">every piece I create is a labor of love. Growing up in</tspan>
+          <tspan x="0" dy="20">Taiwan, I was surrounded by traditional pottery</tspan>
+          <tspan x="0" dy="20">techniques that have been passed down for</tspan>
+          <tspan x="0" dy="20">generations.</tspan>
+          
+          <tspan x="0" dy="32">When I moved to Portland in 2010, I was inspired by</tspan>
+          <tspan x="0" dy="20">the natural beauty of the Pacific Northwest—the deep</tspan>
+          <tspan x="0" dy="20">greens of the forests, the blues of the ocean, and the</tspan>
+          <tspan x="0" dy="20">organic textures of the landscape.</tspan>
+          
+          <tspan x="0" dy="32">I work from my studio in Southeast Portland, where I</tspan>
+          <tspan x="0" dy="20">wheel-throw each piece by hand. Every plate, bowl,</tspan>
+          <tspan x="0" dy="20">and mug is unique—no two are exactly alike. I use</tspan>
+          <tspan x="0" dy="20">locally sourced stoneware clay and develop my own</tspan>
+          <tspan x="0" dy="20">glazes using food-safe, lead-free materials.</tspan>
+          
+          <tspan x="0" dy="32">What drives me is knowing that my pieces become</tspan>
+          <tspan x="0" dy="20">part of your daily rituals—your morning coffee,</tspan>
+          <tspan x="0" dy="20">family dinners, celebrations with friends. Thank you</tspan>
+          <tspan x="0" dy="20">for supporting independent makers."</tspan>
+        </text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         HOW I MAKE IT (Horizontal Scroll Gallery)
+    ========================================= -->
+    <g id="process" transform="translate(0, 1088)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">How I Make It</text>
+      
+      <!-- Horizontal Scroll Container (6 photos) -->
+      <g transform="translate(0, 28)">
+        <!-- Photo 1 -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="240" height="200" rx="8" fill="#CCCCCC"/>
+          <text x="120" y="90" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Process 1]</text>
+          <text x="120" y="110" font-family="Arial, sans-serif" font-size="11" fill="#999999" text-anchor="middle">Preparing clay</text>
+        </g>
+        
+        <!-- Photo 2 (Partially visible) -->
+        <g transform="translate(252, 0)">
+          <rect x="0" y="0" width="240" height="200" rx="8" fill="#CCCCCC"/>
+          <text x="91" y="90" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Process 2]</text>
+          <text x="91" y="110" font-family="Arial, sans-serif" font-size="11" fill="#999999" text-anchor="middle">Wheel-throwing →</text>
+        </g>
+      </g>
+      
+      <!-- Scroll Indicator -->
+      <text x="290" y="134" font-family="Arial, sans-serif" font-size="24" fill="#CCCCCC">→</text>
+    </g>
+    
+    <!-- ========================================
+         VALUES & PRACTICES (Stacked Cards)
+    ========================================= -->
+    <g id="values" transform="translate(0, 1356)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">Values & Practices</text>
+      
+      <!-- Card 1: Materials -->
+      <g transform="translate(0, 28)">
+        <rect x="0" y="0" width="343" height="140" rx="8" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <circle cx="28" cy="28" r="16" fill="#4CAF50"/>
+        <text x="28" y="34" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">🌱</text>
+        
+        <text x="20" y="68" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Materials Sourcing</text>
+        <text x="20" y="92" font-family="Arial, sans-serif" font-size="12" fill="#666666">
+          <tspan x="20" dy="0">I source stoneware clay from local Oregon</tspan>
+          <tspan x="20" dy="16">suppliers. All glazes are mixed in-studio</tspan>
+          <tspan x="20" dy="16">using natural minerals.</tspan>
+        </text>
+      </g>
+      
+      <!-- Card 2: Sustainability -->
+      <g transform="translate(0, 184)">
+        <rect x="0" y="0" width="343" height="140" rx="8" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <circle cx="28" cy="28" r="16" fill="#2196F3"/>
+        <text x="28" y="34" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">♻️</text>
+        
+        <text x="20" y="68" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Sustainability Efforts</text>
+        <text x="20" y="92" font-family="Arial, sans-serif" font-size="12" fill="#666666">
+          <tspan x="20" dy="0">My studio runs on solar power. I recycle</tspan>
+          <tspan x="20" dy="16">100% of clay scraps and use biodegradable</tspan>
+          <tspan x="20" dy="16">packaging materials.</tspan>
+        </text>
+      </g>
+      
+      <!-- Card 3: Community -->
+      <g transform="translate(0, 340)">
+        <rect x="0" y="0" width="343" height="140" rx="8" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <circle cx="28" cy="28" r="16" fill="#FF9800"/>
+        <text x="28" y="34" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">❤️</text>
+        
+        <text x="20" y="68" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Community Giving</text>
+        <text x="20" y="92" font-family="Arial, sans-serif" font-size="12" fill="#666666">
+          <tspan x="20" dy="0">5% of proceeds support local arts education</tspan>
+          <tspan x="20" dy="16">in Portland schools. I also teach free pottery</tspan>
+          <tspan x="20" dy="16">workshops quarterly.</tspan>
+        </text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         SHOP THIS MAKER (2-Column Grid)
+    ========================================= -->
+    <g id="shop-maker" transform="translate(0, 1884)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">Shop Sarah's Work</text>
+      
+      <g transform="translate(0, 32)">
+        <!-- Row 1 -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="165" height="300" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="149" height="180" rx="4" fill="#CCCCCC"/>
+          <text x="82.5" y="98" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="12" y="208" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Dinner Plate</text>
+          <text x="12" y="236" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">$48</text>
+          <text x="12" y="258" font-family="Arial, sans-serif" font-size="11" fill="#666666">★★★★★ (127)</text>
+        </g>
+        
+        <g transform="translate(178, 0)">
+          <rect x="0" y="0" width="165" height="300" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="149" height="180" rx="4" fill="#CCCCCC"/>
+          <text x="82.5" y="98" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="12" y="208" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Bowl Set</text>
+          <text x="12" y="236" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">$52</text>
+          <text x="12" y="258" font-family="Arial, sans-serif" font-size="11" fill="#666666">★★★★★ (89)</text>
+        </g>
+        
+        <!-- Row 2 -->
+        <g transform="translate(0, 316)">
+          <rect x="0" y="0" width="165" height="300" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="149" height="180" rx="4" fill="#CCCCCC"/>
+          <text x="82.5" y="98" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="12" y="208" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Mug Set</text>
+          <text x="12" y="236" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">$84</text>
+          <text x="12" y="258" font-family="Arial, sans-serif" font-size="11" fill="#666666">★★★★★ (156)</text>
+        </g>
+        
+        <g transform="translate(178, 316)">
+          <rect x="0" y="0" width="165" height="300" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="149" height="180" rx="4" fill="#CCCCCC"/>
+          <text x="82.5" y="98" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="12" y="208" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Platter</text>
+          <text x="12" y="236" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">$98</text>
+          <text x="12" y="258" font-family="Arial, sans-serif" font-size="11" fill="#666666">★★★★★ (72)</text>
+        </g>
+        
+        <!-- Row 3 -->
+        <g transform="translate(0, 632)">
+          <rect x="0" y="0" width="165" height="300" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="149" height="180" rx="4" fill="#CCCCCC"/>
+          <text x="82.5" y="98" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="12" y="208" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Vase</text>
+          <text x="12" y="236" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">$68</text>
+          <text x="12" y="258" font-family="Arial, sans-serif" font-size="11" fill="#666666">★★★★★ (94)</text>
+        </g>
+        
+        <g transform="translate(178, 632)">
+          <rect x="0" y="0" width="165" height="300" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="8" y="8" width="149" height="180" rx="4" fill="#CCCCCC"/>
+          <text x="82.5" y="98" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">[Product]</text>
+          <text x="12" y="208" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Tea Cups</text>
+          <text x="12" y="236" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">$36</text>
+          <text x="12" y="258" font-family="Arial, sans-serif" font-size="11" fill="#666666">★★★★★ (103)</text>
+        </g>
+      </g>
+      
+      <!-- View All Button -->
+      <g transform="translate(21.5, 980)">
+        <rect x="0" y="0" width="300" height="48" rx="4" fill="#333333"/>
+        <text x="150" y="32" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Shop All from Sarah</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         CUSTOMER REVIEWS
+    ========================================= -->
+    <g id="reviews" transform="translate(0, 2960)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">What Customers Say</text>
+      
+      <g transform="translate(0, 28)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">4.9</text>
+        <text x="32" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">★★★★★</text>
+        <text x="0" y="20" font-family="Arial, sans-serif" font-size="12" fill="#666666">(444 reviews)</text>
+      </g>
+      
+      <!-- Review Card 1 -->
+      <g transform="translate(0, 76)">
+        <rect x="0" y="0" width="343" height="140" rx="8" fill="#F5F5F5"/>
+        <text x="16" y="24" font-family="Arial, sans-serif" font-size="13" fill="#FF9800">★★★★★</text>
+        <text x="16" y="48" font-family="Arial, sans-serif" font-size="12" fill="#333333">
+          <tspan x="16" dy="0">"Every piece from Sarah is a work of art.</tspan>
+          <tspan x="16" dy="16">The quality and attention to detail are</tspan>
+          <tspan x="16" dy="16">unmatched!"</tspan>
+        </text>
+        <text x="16" y="116" font-family="Arial, sans-serif" font-size="11" fill="#999999">— Jessica M., Verified Buyer</text>
+      </g>
+      
+      <!-- Review Card 2 -->
+      <g transform="translate(0, 232)">
+        <rect x="0" y="0" width="343" height="140" rx="8" fill="#F5F5F5"/>
+        <text x="16" y="24" font-family="Arial, sans-serif" font-size="13" fill="#FF9800">★★★★★</text>
+        <text x="16" y="48" font-family="Arial, sans-serif" font-size="12" fill="#333333">
+          <tspan x="16" dy="0">"I love supporting Sarah's work. Her story</tspan>
+          <tspan x="16" dy="16">and values align perfectly with what I care</tspan>
+          <tspan x="16" dy="16">about."</tspan>
+        </text>
+        <text x="16" y="116" font-family="Arial, sans-serif" font-size="11" fill="#999999">— David K., Verified Buyer</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         INSTAGRAM FEED PREVIEW
+    ========================================= -->
+    <g id="instagram" transform="translate(0, 3380)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">Follow @sarahchenporcelain</text>
+      
+      <!-- Instagram Grid (2x3) -->
+      <g transform="translate(0, 32)">
+        <rect x="0" y="0" width="110" height="110" rx="4" fill="#CCCCCC"/>
+        <rect x="116.5" y="0" width="110" height="110" rx="4" fill="#CCCCCC"/>
+        <rect x="233" y="0" width="110" height="110" rx="4" fill="#CCCCCC"/>
+        
+        <rect x="0" y="116" width="110" height="110" rx="4" fill="#CCCCCC"/>
+        <rect x="116.5" y="116" width="110" height="110" rx="4" fill="#CCCCCC"/>
+        <rect x="233" y="116" width="110" height="110" rx="4" fill="#CCCCCC"/>
+      </g>
+      
+      <!-- Follow Button -->
+      <g transform="translate(71.5, 258)">
+        <rect x="0" y="0" width="200" height="48" rx="4" fill="#333333"/>
+        <text x="100" y="32" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Follow on Instagram</text>
+      </g>
+    </g>
+    
+  </g>
+  
+  <!-- Wireframe Meta -->
+  <g transform="translate(16, 4170)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="8" fill="#999999">ArtisanCrafts - Artisan Profile Mobile | 375px | 4-Col Grid | Jim Zhao | Dec 2025</text>
+  </g>
+  
+</svg>

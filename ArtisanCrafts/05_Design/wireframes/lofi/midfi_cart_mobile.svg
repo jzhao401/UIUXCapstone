@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 375 1600" width="375" height="1600" xmlns="http://www.w3.org/2000/svg">
+  <title>Shopping Cart — Mobile Mid-Fi Layout</title>
+  
+  <!-- Background -->
+  <rect width="375" height="1600" fill="#FFFFFF"/>
+  
+  <!-- ===== HEADER (64px sticky) ===== -->
+  <g id="Header—sticky-cart">
+    <rect x="0" y="0" width="375" height="64" fill="#F5EFE7"/>
+    
+    <!-- Back button -->
+    <g id="Button/Icon—back">
+      <text x="20" y="42" font-family="Inter" font-size="24" fill="#8B6F47">←</text>
+    </g>
+    
+    <!-- Title -->
+    <text x="187.5" y="42" text-anchor="middle" font-family="Playfair Display" font-size="18" font-weight="600" fill="#2C1810">Shopping Cart</text>
+    
+    <!-- Hamburger menu -->
+    <g id="Button/Icon—hamburger">
+      <line x1="331" y1="26" x2="355" y2="26" stroke="#8B6F47" stroke-width="2" stroke-linecap="round"/>
+      <line x1="331" y1="32" x2="355" y2="32" stroke="#8B6F47" stroke-width="2" stroke-linecap="round"/>
+      <line x1="331" y1="38" x2="355" y2="38" stroke="#8B6F47" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+  
+  <!-- ===== CART ITEM COUNT (40px) ===== -->
+  <g id="CartCount">
+    <text x="16" y="95" font-family="Inter" font-size="14" fill="#6B5D54">3 items in your cart</text>
+  </g>
+  
+  <!-- ===== CART ITEMS (3 items, ~680px) ===== -->
+  <g id="Section—CartItems">
+    
+    <!-- Cart Item 1 -->
+    <g id="Component/CartItem—1">
+      <rect x="16" y="120" width="343" height="200" rx="8" fill="#F5EFE7"/>
+      
+      <!-- Product image -->
+      <rect x="24" y="128" width="120" height="120" rx="6" fill="#E8DED0"/>
+      <text x="84" y="188" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Image]</text>
+      
+      <!-- Remove button (X) -->
+      <g id="Button/Icon—remove-1">
+        <circle cx="337" cy="136" r="12" fill="#FFFFFF"/>
+        <line x1="332" y1="131" x2="342" y2="141" stroke="#C65D47" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="342" y1="131" x2="332" y2="141" stroke="#C65D47" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+      
+      <!-- Product info -->
+      <text x="156" y="145" font-family="Playfair Display" font-size="15" font-weight="600" fill="#2C1810">Handcrafted Bowl</text>
+      <text x="156" y="165" font-family="Inter" font-size="12" fill="#6B5D54">by Sarah Martinez</text>
+      <text x="156" y="185" font-family="Inter" font-size="10" fill="#978D85">Ceramics</text>
+      
+      <!-- Price -->
+      <text x="156" y="215" font-family="Inter" font-size="18" font-weight="700" fill="#8B6F47">$45.00</text>
+      
+      <!-- Quantity controls (compact) -->
+      <g id="QuantityControl—1">
+        <rect x="156" y="228" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+        
+        <!-- Minus -->
+        <g id="Button/Icon—qty-minus-1">
+          <line x1="170" y1="244" x2="184" y2="244" stroke="#8B6F47" stroke-width="2"/>
+        </g>
+        
+        <!-- Quantity -->
+        <text x="206" y="249" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#2C1810">1</text>
+        
+        <!-- Plus -->
+        <g id="Button/Icon—qty-plus-1">
+          <line x1="228" y1="244" x2="242" y2="244" stroke="#8B6F47" stroke-width="2"/>
+          <line x1="235" y1="237" x2="235" y2="251" stroke="#8B6F47" stroke-width="2"/>
+        </g>
+      </g>
+      
+      <!-- Wishlist link -->
+      <text x="272" y="249" font-family="Inter" font-size="11" fill="#8B6F47">♡ Save</text>
+    </g>
+    
+    <!-- Cart Item 2 -->
+    <g id="Component/CartItem—2">
+      <rect x="16" y="340" width="343" height="200" rx="8" fill="#F5EFE7"/>
+      
+      <rect x="24" y="348" width="120" height="120" rx="6" fill="#E8DED0"/>
+      <text x="84" y="408" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Image]</text>
+      
+      <g id="Button/Icon—remove-2">
+        <circle cx="337" cy="356" r="12" fill="#FFFFFF"/>
+        <line x1="332" y1="351" x2="342" y2="361" stroke="#C65D47" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="342" y1="351" x2="332" y2="361" stroke="#C65D47" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+      
+      <text x="156" y="365" font-family="Playfair Display" font-size="15" font-weight="600" fill="#2C1810">Silver Earrings</text>
+      <text x="156" y="385" font-family="Inter" font-size="12" fill="#6B5D54">by Elena Torres</text>
+      <text x="156" y="405" font-family="Inter" font-size="10" fill="#978D85">Jewelry</text>
+      
+      <text x="156" y="435" font-family="Inter" font-size="18" font-weight="700" fill="#8B6F47">$85.00</text>
+      
+      <g id="QuantityControl—2">
+        <rect x="156" y="448" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+        <g id="Button/Icon—qty-minus-2">
+          <line x1="170" y1="464" x2="184" y2="464" stroke="#8B6F47" stroke-width="2"/>
+        </g>
+        <text x="206" y="469" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#2C1810">1</text>
+        <g id="Button/Icon—qty-plus-2">
+          <line x1="228" y1="464" x2="242" y2="464" stroke="#8B6F47" stroke-width="2"/>
+          <line x1="235" y1="457" x2="235" y2="471" stroke="#8B6F47" stroke-width="2"/>
+        </g>
+      </g>
+      
+      <text x="272" y="469" font-family="Inter" font-size="11" fill="#8B6F47">♡ Save</text>
+    </g>
+    
+    <!-- Cart Item 3 -->
+    <g id="Component/CartItem—3">
+      <rect x="16" y="560" width="343" height="200" rx="8" fill="#F5EFE7"/>
+      
+      <rect x="24" y="568" width="120" height="120" rx="6" fill="#E8DED0"/>
+      <text x="84" y="628" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">[Image]</text>
+      
+      <g id="Button/Icon—remove-3">
+        <circle cx="337" cy="576" r="12" fill="#FFFFFF"/>
+        <line x1="332" y1="571" x2="342" y2="581" stroke="#C65D47" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="342" y1="571" x2="332" y2="581" stroke="#C65D47" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+      
+      <text x="156" y="585" font-family="Playfair Display" font-size="15" font-weight="600" fill="#2C1810">Woven Scarf</text>
+      <text x="156" y="605" font-family="Inter" font-size="12" fill="#6B5D54">by Maria Garcia</text>
+      <text x="156" y="625" font-family="Inter" font-size="10" fill="#978D85">Textiles</text>
+      
+      <text x="156" y="655" font-family="Inter" font-size="18" font-weight="700" fill="#8B6F47">$62.00</text>
+      
+      <g id="QuantityControl—3">
+        <rect x="156" y="668" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+        <g id="Button/Icon—qty-minus-3">
+          <line x1="170" y1="684" x2="184" y2="684" stroke="#8B6F47" stroke-width="2"/>
+        </g>
+        <text x="206" y="689" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#2C1810">1</text>
+        <g id="Button/Icon—qty-plus-3">
+          <line x1="228" y1="684" x2="242" y2="684" stroke="#8B6F47" stroke-width="2"/>
+          <line x1="235" y1="677" x2="235" y2="691" stroke="#8B6F47" stroke-width="2"/>
+        </g>
+      </g>
+      
+      <text x="272" y="689" font-family="Inter" font-size="11" fill="#8B6F47">♡ Save</text>
+    </g>
+  </g>
+  
+  <!-- ===== PROMO CODE (80px) ===== -->
+  <g id="PromoCode">
+    <text x="16" y="805" font-family="Inter" font-size="13" font-weight="600" fill="#2C1810">Have a promo code?</text>
+    
+    <rect x="16" y="820" width="240" height="48" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+    <text x="28" y="848" font-family="Inter" font-size="13" fill="#978D85">Enter code</text>
+    
+    <g id="Button/Secondary—apply">
+      <rect x="272" y="820" width="87" height="48" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="315.5" y="848" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#8B6F47">Apply</text>
+    </g>
+  </g>
+  
+  <!-- ===== ORDER SUMMARY (280px) ===== -->
+  <g id="Section—OrderSummary">
+    <!-- Background card -->
+    <rect x="16" y="908" width="343" height="280" rx="8" fill="#F5EFE7"/>
+    
+    <!-- Title -->
+    <text x="32" y="940" font-family="Playfair Display" font-size="16" font-weight="600" fill="#2C1810">Order Summary</text>
+    
+    <!-- Subtotal -->
+    <text x="32" y="975" font-family="Inter" font-size="14" fill="#6B5D54">Subtotal (3 items)</text>
+    <text x="327" y="975" text-anchor="end" font-family="Inter" font-size="14" fill="#2C1810">$192.00</text>
+    
+    <!-- Shipping -->
+    <text x="32" y="1005" font-family="Inter" font-size="14" fill="#6B5D54">Shipping</text>
+    <text x="327" y="1005" text-anchor="end" font-family="Inter" font-size="14" fill="#5B8C5A" font-weight="600">FREE</text>
+    
+    <!-- Shipping note -->
+    <text x="32" y="1025" font-family="Inter" font-size="11" fill="#978D85">Free on orders over $50</text>
+    
+    <!-- Tax -->
+    <text x="32" y="1055" font-family="Inter" font-size="14" fill="#6B5D54">Estimated tax</text>
+    <text x="327" y="1055" text-anchor="end" font-family="Inter" font-size="14" fill="#2C1810">$15.36</text>
+    
+    <!-- Divider -->
+    <line x1="32" y1="1075" x2="327" y2="1075" stroke="#D4C5B9" stroke-width="1"/>
+    
+    <!-- Total -->
+    <text x="32" y="1110" font-family="Inter" font-size="16" font-weight="700" fill="#2C1810">Total</text>
+    <text x="327" y="1110" text-anchor="end" font-family="Inter" font-size="20" font-weight="700" fill="#8B6F47">$207.36</text>
+    
+    <!-- Checkout Button -->
+    <g id="Button/Primary—checkout">
+      <rect x="32" y="1130" width="295" height="56" rx="4" fill="#8B6F47"/>
+      <text x="179.5" y="1163" text-anchor="middle" font-family="Inter" font-size="16" font-weight="600" fill="#FDFBF7">Proceed to Checkout</text>
+    </g>
+  </g>
+  
+  <!-- ===== SECURITY BADGE (60px) ===== -->
+  <g id="SecurityBadge">
+    <text x="187.5" y="1235" text-anchor="middle" font-family="Inter" font-size="11" fill="#978D85">🔒 Secure Checkout</text>
+    <text x="187.5" y="1253" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">Your information is protected</text>
+  </g>
+  
+  <!-- ===== CONTINUE SHOPPING (60px) ===== -->
+  <g id="ContinueShopping">
+    <g id="Button/Text—continue">
+      <rect x="16" y="1280" width="343" height="48" rx="4" fill="none"/>
+      <text x="187.5" y="1308" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#8B6F47">← Continue Shopping</text>
+    </g>
+  </g>
+  
+  <!-- ===== FOOTER (compact, 160px) ===== -->
+  <g id="Footer—cart-mobile">
+    <rect x="0" y="1360" width="375" height="160" fill="#F5EFE7"/>
+    
+    <text x="187.5" y="1400" text-anchor="middle" font-family="Inter" font-size="11" fill="#6B5D54">Need help? Contact us</text>
+    
+    <text x="187.5" y="1440" text-anchor="middle" font-family="Inter" font-size="18" fill="#8B6F47">📷 🐦 📌</text>
+    
+    <text x="187.5" y="1480" text-anchor="middle" font-family="Inter" font-size="10" fill="#978D85">© 2025 ArtisanCrafts.</text>
+  </g>
+  
+</svg>

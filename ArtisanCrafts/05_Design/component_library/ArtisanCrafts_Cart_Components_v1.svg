@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1920 3200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Inter:wght@400;600;700&amp;display=swap');
+      .playfair { font-family: 'Playfair Display', serif; }
+      .inter { font-family: 'Inter', sans-serif; }
+    </style>
+    
+    <symbol id="trash" viewBox="0 0 24 24">
+      <path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6h14z" 
+            stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    
+    <symbol id="minus" viewBox="0 0 24 24">
+      <line x1="5" y1="12" x2="19" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    
+    <symbol id="plus" viewBox="0 0 24 24">
+      <line x1="12" y1="5" x2="12" y2="19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <line x1="5" y1="12" x2="19" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+  
+  <rect width="1920" height="3200" fill="#FDFBF7"/>
+  
+  <!-- Header -->
+  <text x="100" y="80" font-family="'Playfair Display', serif" font-size="48" font-weight="700" fill="#2C1810">Cart Components</text>
+  <text x="100" y="120" font-family="'Inter', sans-serif" font-size="16" fill="#6B5D54">ArtisanCrafts E-Commerce | Designer: Jim Zhao | December 21, 2024</text>
+  <line x1="100" y1="145" x2="1820" y2="145" stroke="#E8DED0" stroke-width="2"/>
+  
+  <!-- Section 1: Quantity Selector -->
+  <g transform="translate(0, 200)">
+    <text x="100" y="0" font-family="'Playfair Display', serif" font-size="36" font-weight="700" fill="#2C1810">1. Quantity Selector</text>
+    <line x1="100" y1="25" x2="550" y2="25" stroke="#8B6F47" stroke-width="3"/>
+    
+    <text x="100" y="75" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">1.1 Standard Quantity Selector</text>
+    <text x="100" y="97" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">120×48px | Border: 1px #D4C5B9 | 48×48px touch targets</text>
+    
+    <!-- Default State -->
+    <g transform="translate(100, 130)">
+      <rect width="120" height="48" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+      
+      <!-- Minus Button -->
+      <rect width="48" height="48" rx="4" fill="none"/>
+      <use href="#minus" x="12" y="12" width="24" height="24" color="#8B6F47"/>
+      <line x1="48" y1="0" x2="48" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+      
+      <!-- Quantity Display -->
+      <text x="60" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810" text-anchor="middle">1</text>
+      
+      <!-- Plus Button -->
+      <line x1="72" y1="0" x2="72" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+      <use href="#plus" x="84" y="12" width="24" height="24" color="#8B6F47"/>
+      
+      <text x="60" y="75" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Default</text>
+    </g>
+    
+    <!-- Hover State (Minus) -->
+    <g transform="translate(260, 130)">
+      <rect width="120" height="48" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+      
+      <rect width="48" height="48" rx="4" fill="#F5EFE7"/>
+      <use href="#minus" x="12" y="12" width="24" height="24" color="#6B5D54"/>
+      <line x1="48" y1="0" x2="48" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+      
+      <text x="60" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810" text-anchor="middle">2</text>
+      
+      <line x1="72" y1="0" x2="72" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+      <use href="#plus" x="84" y="12" width="24" height="24" color="#8B6F47"/>
+      
+      <text x="60" y="75" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Hover (Minus)</text>
+    </g>
+    
+    <!-- Hover State (Plus) -->
+    <g transform="translate(420, 130)">
+      <rect width="120" height="48" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+      
+      <use href="#minus" x="12" y="12" width="24" height="24" color="#8B6F47"/>
+      <line x1="48" y1="0" x2="48" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+      
+      <text x="60" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810" text-anchor="middle">3</text>
+      
+      <line x1="72" y1="0" x2="72" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+      <rect x="72" width="48" height="48" rx="4" fill="#F5EFE7"/>
+      <use href="#plus" x="84" y="12" width="24" height="24" color="#6B5D54"/>
+      
+      <text x="60" y="75" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Hover (Plus)</text>
+    </g>
+    
+    <!-- Disabled State (Min Reached) -->
+    <g transform="translate(580, 130)">
+      <rect width="120" height="48" rx="4" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+      
+      <use href="#minus" x="12" y="12" width="24" height="24" color="#D4C5B9"/>
+      <line x1="48" y1="0" x2="48" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+      
+      <text x="60" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#978D85" text-anchor="middle">1</text>
+      
+      <line x1="72" y1="0" x2="72" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+      <use href="#plus" x="84" y="12" width="24" height="24" color="#8B6F47"/>
+      
+      <text x="60" y="75" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Min (1)</text>
+    </g>
+  </g>
+  
+  <!-- Section 2: Cart Item Row -->
+  <g transform="translate(0, 500)">
+    <text x="100" y="0" font-family="'Playfair Display', serif" font-size="36" font-weight="700" fill="#2C1810">2. Cart Item Row</text>
+    <line x1="100" y1="25" x2="500" y2="25" stroke="#8B6F47" stroke-width="3"/>
+    
+    <text x="100" y="75" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">2.1 Desktop Cart Item</text>
+    <text x="100" y="97" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">Full width | 120px height | 1px border-bottom</text>
+    
+    <!-- Desktop Cart Item -->
+    <g transform="translate(100, 130)">
+      <rect width="1200" height="120" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Product Image -->
+      <rect x="16" y="20" width="80" height="80" rx="4" fill="#E8DED0"/>
+      <text x="56" y="65" font-family="'Inter', sans-serif" font-size="10" fill="#978D85" text-anchor="middle">80×80px</text>
+      
+      <!-- Product Info -->
+      <text x="112" y="45" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810">Handcrafted Ceramic Bowl</text>
+      <text x="112" y="68" font-family="'Inter', sans-serif" font-size="14" fill="#6B5D54">by Sarah Martinez</text>
+      <text x="112" y="90" font-family="'Inter', sans-serif" font-size="14" fill="#978D85">Color: Natural Clay</text>
+      
+      <!-- Price -->
+      <text x="700" y="65" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#8B6F47">$45.00</text>
+      
+      <!-- Quantity Selector -->
+      <g transform="translate(850, 36)">
+        <rect width="120" height="48" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+        <use href="#minus" x="12" y="12" width="24" height="24" color="#8B6F47"/>
+        <line x1="48" y1="0" x2="48" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="60" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810" text-anchor="middle">2</text>
+        <line x1="72" y1="0" x2="72" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+        <use href="#plus" x="84" y="12" width="24" height="24" color="#8B6F47"/>
+      </g>
+      
+      <!-- Subtotal -->
+      <text x="1020" y="65" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">$90.00</text>
+      
+      <!-- Remove Button -->
+      <g transform="translate(1136, 36)">
+        <rect width="48" height="48" rx="24" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <use href="#trash" x="12" y="12" width="24" height="24" color="#978D85"/>
+      </g>
+      
+      <text x="600" y="155" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Desktop Cart Item (Default State)</text>
+    </g>
+    
+    <!-- Desktop Cart Item (Hover) -->
+    <g transform="translate(100, 330)">
+      <rect width="1200" height="120" fill="#FDFBF7" stroke="#8B6F47" stroke-width="1"/>
+      
+      <rect x="16" y="20" width="80" height="80" rx="4" fill="#E8DED0"/>
+      <text x="56" y="65" font-family="'Inter', sans-serif" font-size="10" fill="#978D85" text-anchor="middle">80×80px</text>
+      
+      <text x="112" y="45" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810">Handcrafted Ceramic Bowl</text>
+      <text x="112" y="68" font-family="'Inter', sans-serif" font-size="14" fill="#6B5D54">by Sarah Martinez</text>
+      <text x="112" y="90" font-family="'Inter', sans-serif" font-size="14" fill="#978D85">Color: Natural Clay</text>
+      
+      <text x="700" y="65" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#8B6F47">$45.00</text>
+      
+      <g transform="translate(850, 36)">
+        <rect width="120" height="48" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+        <use href="#minus" x="12" y="12" width="24" height="24" color="#8B6F47"/>
+        <line x1="48" y1="0" x2="48" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="60" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810" text-anchor="middle">2</text>
+        <line x1="72" y1="0" x2="72" y2="48" stroke="#D4C5B9" stroke-width="1"/>
+        <use href="#plus" x="84" y="12" width="24" height="24" color="#8B6F47"/>
+      </g>
+      
+      <text x="1020" y="65" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">$90.00</text>
+      
+      <g transform="translate(1136, 36)">
+        <rect width="48" height="48" rx="24" fill="#FEF5F3" stroke="#C65D47" stroke-width="1"/>
+        <use href="#trash" x="12" y="12" width="24" height="24" color="#C65D47"/>
+      </g>
+      
+      <text x="600" y="155" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Desktop Cart Item (Hover State - Remove Button)</text>
+    </g>
+  </g>
+  
+  <!-- Section 3: Mobile Cart Item -->
+  <g transform="translate(0, 1000)">
+    <text x="100" y="0" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">2.2 Mobile Cart Item</text>
+    <text x="100" y="22" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">343px width | Auto height | Stacked layout</text>
+    
+    <g transform="translate(100, 55)">
+      <rect width="343" height="180" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Product Image -->
+      <rect x="16" y="16" width="100" height="100" rx="4" fill="#E8DED0"/>
+      <text x="66" y="71" font-family="'Inter', sans-serif" font-size="10" fill="#978D85" text-anchor="middle">100×100px</text>
+      
+      <!-- Product Info -->
+      <text x="132" y="32" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Handcrafted Bowl</text>
+      <text x="132" y="52" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">by Sarah Martinez</text>
+      <text x="132" y="72" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">Color: Natural Clay</text>
+      
+      <!-- Price -->
+      <text x="132" y="100" font-family="'Inter', sans-serif" font-size="16" font-weight="700" fill="#8B6F47">$45.00</text>
+      
+      <!-- Bottom Row: Quantity + Subtotal + Remove -->
+      <g transform="translate(16, 132)">
+        <!-- Quantity Selector -->
+        <rect width="120" height="32" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+        <use href="#minus" x="8" y="4" width="24" height="24" color="#8B6F47"/>
+        <line x1="40" y1="0" x2="40" y2="32" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="60" y="21" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810" text-anchor="middle">2</text>
+        <line x1="80" y1="0" x2="80" y2="32" stroke="#D4C5B9" stroke-width="1"/>
+        <use href="#plus" x="88" y="4" width="24" height="24" color="#8B6F47"/>
+      </g>
+      
+      <!-- Subtotal -->
+      <text x="190" y="153" font-family="'Inter', sans-serif" font-size="16" font-weight="700" fill="#2C1810">$90.00</text>
+      
+      <!-- Remove -->
+      <g transform="translate(279, 132)">
+        <rect width="48" height="32" rx="16" fill="none" stroke="#D4C5B9" stroke-width="1"/>
+        <use href="#trash" x="12" y="4" width="24" height="24" color="#978D85"/>
+      </g>
+      
+      <text x="171.5" y="210" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Mobile Cart Item</text>
+    </g>
+  </g>
+  
+  <!-- Section 4: Cart Summary -->
+  <g transform="translate(0, 1450)">
+    <text x="100" y="0" font-family="'Playfair Display', serif" font-size="36" font-weight="700" fill="#2C1810">3. Cart Summary</text>
+    <line x1="100" y1="25" x2="500" y2="25" stroke="#8B6F47" stroke-width="3"/>
+    
+    <text x="100" y="75" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">3.1 Desktop Cart Summary</text>
+    <text x="100" y="97" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">400px width | Background: #FFFFFF | Border: 1px #E8DED0</text>
+    
+    <g transform="translate(100, 130)">
+      <rect width="400" height="380" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Header -->
+      <text x="24" y="40" font-family="'Playfair Display', serif" font-size="24" font-weight="700" fill="#2C1810">Order Summary</text>
+      
+      <!-- Subtotal -->
+      <text x="24" y="90" font-family="'Inter', sans-serif" font-size="16" fill="#2C1810">Subtotal (3 items)</text>
+      <text x="376" y="90" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810" text-anchor="end">$135.00</text>
+      
+      <!-- Shipping -->
+      <text x="24" y="125" font-family="'Inter', sans-serif" font-size="16" fill="#2C1810">Shipping</text>
+      <text x="376" y="125" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810" text-anchor="end">$8.00</text>
+      
+      <!-- Tax -->
+      <text x="24" y="160" font-family="'Inter', sans-serif" font-size="16" fill="#2C1810">Tax (estimated)</text>
+      <text x="376" y="160" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#2C1810" text-anchor="end">$11.44</text>
+      
+      <!-- Promo Code -->
+      <g transform="translate(24, 180)">
+        <rect width="352" height="48" rx="4" fill="#F5EFE7" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="16" y="30" font-family="'Inter', sans-serif" font-size="14" fill="#978D85">Enter promo code</text>
+        <rect x="304" width="48" height="48" rx="4" fill="#8B6F47"/>
+        <text x="328" y="31" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#FDFBF7" text-anchor="middle">Apply</text>
+      </g>
+      
+      <!-- Divider -->
+      <line x1="24" y1="260" x2="376" y2="260" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Total -->
+      <text x="24" y="295" font-family="'Inter', sans-serif" font-size="20" font-weight="700" fill="#2C1810">Total</text>
+      <text x="376" y="295" font-family="'Inter', sans-serif" font-size="24" font-weight="700" fill="#8B6F47" text-anchor="end">$154.44</text>
+      
+      <!-- Checkout Button -->
+      <g transform="translate(24, 315)">
+        <rect width="352" height="56" rx="4" fill="#8B6F47"/>
+        <text x="176" y="37" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#FDFBF7" text-anchor="middle">Proceed to Checkout</text>
+      </g>
+      
+      <text x="200" y="415" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Desktop Cart Summary</text>
+    </g>
+    
+    <!-- Mobile Cart Summary -->
+    <text x="600" y="75" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810">3.2 Mobile Cart Summary (Sticky Footer)</text>
+    <text x="600" y="97" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">343px width | Sticky bottom | Collapsed view</text>
+    
+    <g transform="translate(600, 130)">
+      <rect width="343" height="120" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="2"/>
+      
+      <!-- Summary Row -->
+      <text x="16" y="30" font-family="'Inter', sans-serif" font-size="14" fill="#6B5D54">Subtotal</text>
+      <text x="327" y="30" font-family="'Inter', sans-serif" font-size="14" fill="#2C1810" text-anchor="end">$135.00</text>
+      
+      <text x="16" y="54" font-family="'Inter', sans-serif" font-size="14" fill="#6B5D54">Shipping</text>
+      <text x="327" y="54" font-family="'Inter', sans-serif" font-size="14" fill="#2C1810" text-anchor="end">$8.00</text>
+      
+      <line x1="16" y1="66" x2="327" y2="66" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Checkout Button -->
+      <g transform="translate(16, 76)">
+        <rect width="311" height="40" rx="4" fill="#8B6F47"/>
+        <text x="68" y="26" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#FDFBF7">Checkout</text>
+        <text x="233" y="26" font-family="'Inter', sans-serif" font-size="16" font-weight="700" fill="#FDFBF7" text-anchor="end">$154.44</text>
+      </g>
+      
+      <text x="171.5" y="155" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Mobile Cart Summary</text>
+    </g>
+  </g>
+  
+  <!-- Section 5: Empty Cart State -->
+  <g transform="translate(0, 2100)">
+    <text x="100" y="0" font-family="'Playfair Display', serif" font-size="36" font-weight="700" fill="#2C1810">4. Empty Cart State</text>
+    <line x1="100" y1="25" x2="500" y2="25" stroke="#8B6F47" stroke-width="3"/>
+    
+    <g transform="translate(100, 75)">
+      <rect width="600" height="400" rx="8" fill="#FFFFFF" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Empty Cart Icon/Illustration Area -->
+      <circle cx="300" cy="150" r="60" fill="#F5EFE7"/>
+      <text x="300" y="160" font-family="'Inter', sans-serif" font-size="48" fill="#D4C5B9" text-anchor="middle">🛒</text>
+      
+      <!-- Text Content -->
+      <text x="300" y="250" font-family="'Playfair Display', serif" font-size="24" font-weight="700" fill="#2C1810" text-anchor="middle">Your cart is empty</text>
+      <text x="300" y="280" font-family="'Inter', sans-serif" font-size="16" fill="#6B5D54" text-anchor="middle">Discover handcrafted treasures from</text>
+      <text x="300" y="302" font-family="'Inter', sans-serif" font-size="16" fill="#6B5D54" text-anchor="middle">independent artisans</text>
+      
+      <!-- CTA Button -->
+      <g transform="translate(200, 330)">
+        <rect width="200" height="48" rx="4" fill="#8B6F47"/>
+        <text x="100" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#FDFBF7" text-anchor="middle">Start Shopping</text>
+      </g>
+      
+      <text x="300" y="440" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Empty Cart State</text>
+    </g>
+  </g>
+  
+  <!-- Section 6: Mini Cart Drawer -->
+  <g transform="translate(0, 2650)">
+    <text x="100" y="0" font-family="'Playfair Display', serif" font-size="36" font-weight="700" fill="#2C1810">5. Mini Cart Drawer</text>
+    <line x1="100" y1="25" x2="500" y2="25" stroke="#8B6F47" stroke-width="3"/>
+    
+    <text x="100" y="75" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">400px width | Slide-out from right | Desktop/Mobile</text>
+    
+    <g transform="translate(100, 100)">
+      <rect width="400" height="600" rx="0" fill="#FFFFFF" stroke="#E8DED0" stroke-width="2"/>
+      
+      <!-- Header -->
+      <g>
+        <text x="24" y="40" font-family="'Playfair Display', serif" font-size="20" font-weight="700" fill="#2C1810">Shopping Cart (3)</text>
+        <text x="370" y="40" font-family="'Inter', sans-serif" font-size="24" fill="#978D85" text-anchor="middle">×</text>
+      </g>
+      
+      <line x1="0" y1="64" x2="400" y2="64" stroke="#E8DED0" stroke-width="1"/>
+      
+      <!-- Cart Items Preview (Compact) -->
+      <g transform="translate(0, 80)">
+        <!-- Item 1 -->
+        <rect x="16" width="60" height="60" rx="4" fill="#E8DED0"/>
+        <text x="92" y="22" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Ceramic Bowl</text>
+        <text x="92" y="40" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">Qty: 1</text>
+        <text x="368" y="32" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#8B6F47" text-anchor="end">$45.00</text>
+        
+        <!-- Item 2 -->
+        <g transform="translate(0, 80)">
+          <rect x="16" width="60" height="60" rx="4" fill="#E8DED0"/>
+          <text x="92" y="22" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Woven Basket</text>
+          <text x="92" y="40" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">Qty: 2</text>
+          <text x="368" y="32" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#8B6F47" text-anchor="end">$72.00</text>
+        </g>
+        
+        <!-- Item 3 -->
+        <g transform="translate(0, 160)">
+          <rect x="16" width="60" height="60" rx="4" fill="#E8DED0"/>
+          <text x="92" y="22" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Linen Napkins</text>
+          <text x="92" y="40" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">Qty: 4</text>
+          <text x="368" y="32" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#8B6F47" text-anchor="end">$68.00</text>
+        </g>
+      </g>
+      
+      <!-- Free Shipping Progress -->
+      <g transform="translate(16, 340)">
+        <rect width="368" height="8" rx="4" fill="#E8DED0"/>
+        <rect width="250" height="8" rx="4" fill="#8B6F47"/>
+        <text x="184" y="32" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54" text-anchor="middle">$15 away from free shipping!</text>
+      </g>
+      
+      <!-- Subtotal -->
+      <g transform="translate(0, 400)">
+        <line x1="16" y1="0" x2="384" y2="0" stroke="#E8DED0" stroke-width="1"/>
+        <text x="24" y="35" font-family="'Inter', sans-serif" font-size="16" fill="#2C1810">Subtotal</text>
+        <text x="376" y="35" font-family="'Inter', sans-serif" font-size="18" font-weight="700" fill="#2C1810" text-anchor="end">$185.00</text>
+        <text x="200" y="60" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Shipping calculated at checkout</text>
+      </g>
+      
+      <!-- Buttons -->
+      <g transform="translate(16, 480)">
+        <rect width="368" height="48" rx="4" fill="#8B6F47"/>
+        <text x="184" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#FDFBF7" text-anchor="middle">Checkout</text>
+      </g>
+      
+      <g transform="translate(16, 544)">
+        <rect width="368" height="48" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+        <text x="184" y="31" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#8B6F47" text-anchor="middle">View Cart</text>
+      </g>
+    </g>
+    
+    <text x="300" y="735" font-family="'Inter', sans-serif" font-size="12" fill="#978D85" text-anchor="middle">Mini Cart Drawer (Slide-out)</text>
+  </g>
+  
+  <!-- Footer -->
+  <g transform="translate(0, 3000)">
+    <line x1="100" y1="0" x2="1820" y2="0" stroke="#E8DED0" stroke-width="2"/>
+    <text x="100" y="40" font-family="'Inter', sans-serif" font-size="14" fill="#6B5D54">ArtisanCrafts Cart Components v1.0</text>
+    <text x="100" y="64" font-family="'Inter', sans-serif" font-size="12" fill="#978D85">Designer: Jim Zhao | December 21, 2024 | WCAG 2.1 AA Compliant</text>
+    
+    <text x="100" y="110" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#2C1810">Components Included:</text>
+    <text x="100" y="135" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">• Quantity Selector (3 states) | • Cart Item Row (Desktop & Mobile)</text>
+    <text x="100" y="155" font-family="'Inter', sans-serif" font-size="12" fill="#6B5D54">• Cart Summary (Desktop & Mobile) | • Empty Cart State | • Mini Cart Drawer</text>
+  </g>
+</svg>

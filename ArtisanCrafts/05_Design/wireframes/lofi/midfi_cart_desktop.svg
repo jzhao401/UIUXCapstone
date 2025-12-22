@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1440 1600" width="1440" height="1600" xmlns="http://www.w3.org/2000/svg">
+  <title>Shopping Cart — Desktop Mid-Fi Layout</title>
+  
+  <!-- Background -->
+  <rect width="1440" height="1600" fill="#FFFFFF"/>
+  
+  <!-- ===== HEADER (64px sticky) ===== -->
+  <g id="Header—sticky">
+    <rect x="0" y="0" width="1440" height="64" fill="#F5EFE7"/>
+    <g id="Logo">
+      <circle cx="120" cy="32" r="20" fill="#8B6F47"/>
+      <text x="120" y="37" text-anchor="middle" font-family="Playfair Display" font-size="28" font-weight="700" fill="#FDFBF7">AC</text>
+    </g>
+    <g id="Form/SearchInput—default">
+      <rect x="400" y="12" width="600" height="40" rx="20" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+      <text x="420" y="35" font-family="Inter" font-size="14" fill="#978D85">Search for handcrafted items...</text>
+    </g>
+    <g id="Button/Icon—cart">
+      <circle cx="1320" cy="32" r="20" fill="none" stroke="#8B6F47" stroke-width="2"/>
+      <text x="1320" y="38" text-anchor="middle" font-size="16" fill="#8B6F47">🛒</text>
+    </g>
+  </g>
+  
+  <!-- ===== PAGE TITLE ===== -->
+  <g id="PageHeader">
+    <text x="100" y="125" font-family="Playfair Display" font-size="32" font-weight="700" fill="#2C1810">Your Cart</text>
+    <text x="100" y="155" font-family="Inter" font-size="14" fill="#8B6F47">3 items</text>
+  </g>
+  
+  <!-- ===== TWO-COLUMN LAYOUT ===== -->
+  <!-- LEFT COLUMN: CART ITEMS (60%, 760px) -->
+  <g id="Column—CartItems">
+    <!-- Item 1 -->
+    <g id="CartItem—1">
+      <rect x="100" y="185" width="760" height="120" rx="8" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <!-- Thumbnail -->
+      <rect x="110" y="195" width="100" height="100" rx="4" fill="#E8DED0"/>
+      <!-- Item Details -->
+      <text x="225" y="220" font-family="Playfair Display" font-size="16" font-weight="600" fill="#2C1810">Handcrafted Bowl</text>
+      <text x="225" y="242" font-family="Inter" font-size="12" fill="#6B5D54">by Sarah Martinez</text>
+      <!-- Price -->
+      <text x="225" y="270" font-family="Inter" font-size="14" font-weight="700" fill="#8B6F47">$45.00</text>
+      <!-- Quantity -->
+      <text x="650" y="220" font-family="Inter" font-size="12" fill="#6B5D54">Qty: 1</text>
+      <!-- Remove button -->
+      <text x="720" y="270" font-family="Inter" font-size="12" font-weight="600" fill="#C65D47" text-decoration="underline">Remove</text>
+    </g>
+    
+    <!-- Item 2 -->
+    <g id="CartItem—2">
+      <rect x="100" y="325" width="760" height="120" rx="8" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="110" y="335" width="100" height="100" rx="4" fill="#E8DED0"/>
+      <text x="225" y="360" font-family="Playfair Display" font-size="16" font-weight="600" fill="#2C1810">Woven Scarf</text>
+      <text x="225" y="382" font-family="Inter" font-size="12" fill="#6B5D54">by Maria Garcia</text>
+      <text x="225" y="410" font-family="Inter" font-size="14" font-weight="700" fill="#8B6F47">$62.00</text>
+      <text x="650" y="360" font-family="Inter" font-size="12" fill="#6B5D54">Qty: 1</text>
+      <text x="720" y="410" font-family="Inter" font-size="12" font-weight="600" fill="#C65D47" text-decoration="underline">Remove</text>
+    </g>
+    
+    <!-- Item 3 -->
+    <g id="CartItem—3">
+      <rect x="100" y="465" width="760" height="120" rx="8" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <rect x="110" y="475" width="100" height="100" rx="4" fill="#E8DED0"/>
+      <text x="225" y="500" font-family="Playfair Display" font-size="16" font-weight="600" fill="#2C1810">Silver Earrings</text>
+      <text x="225" y="522" font-family="Inter" font-size="12" fill="#6B5D54">by Elena Torres</text>
+      <text x="225" y="550" font-family="Inter" font-size="14" font-weight="700" fill="#8B6F47">$85.00</text>
+      <text x="650" y="500" font-family="Inter" font-size="12" fill="#6B5D54">Qty: 1</text>
+      <text x="720" y="550" font-family="Inter" font-size="12" font-weight="600" fill="#C65D47" text-decoration="underline">Remove</text>
+    </g>
+    
+    <!-- Continue Shopping Link -->
+    <text x="100" y="640" font-family="Inter" font-size="13" fill="#8B6F47" text-decoration="underline">← Continue Shopping</text>
+  </g>
+  
+  <!-- RIGHT COLUMN: ORDER SUMMARY (40%, 488px, sticky sidebar) -->
+  <g id="Column—OrderSummary—sticky">
+    <!-- Section Title -->
+    <text x="980" y="220" font-family="Playfair Display" font-size="20" font-weight="700" fill="#2C1810">Order Summary</text>
+    
+    <!-- Shipping Calculator -->
+    <g id="Section—ShippingCalculator">
+      <text x="980" y="260" font-family="Inter" font-size="12" font-weight="600" fill="#6B5D54">Estimate Shipping</text>
+      
+      <g id="Form/TextInput—zipcode">
+        <rect x="980" y="280" width="260" height="40" rx="4" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="1"/>
+        <text x="990" y="305" font-family="Inter" font-size="12" fill="#978D85">Enter ZIP code</text>
+      </g>
+      
+      <g id="Button/Secondary—calculate">
+        <rect x="1250" y="280" width="130" height="40" rx="4" fill="none" stroke="#8B6F47" stroke-width="2"/>
+        <text x="1315" y="305" text-anchor="middle" font-family="Inter" font-size="12" font-weight="600" fill="#8B6F47">Calculate</text>
+      </g>
+      
+      <text x="980" y="350" font-family="Inter" font-size="12" fill="#6B5D54">Estimated shipping: TBD</text>
+    </g>
+    
+    <!-- Cost Breakdown -->
+    <g id="Section—CostBreakdown">
+      <text x="980" y="400" font-family="Inter" font-size="12" fill="#6B5D54">Subtotal: $192.00</text>
+      <text x="980" y="425" font-family="Inter" font-size="12" fill="#6B5D54">Shipping: TBD</text>
+      <text x="980" y="450" font-family="Inter" font-size="12" fill="#6B5D54">Tax: TBD</text>
+      
+      <!-- Order Total -->
+      <rect x="980" y="470" width="400" height="60" rx="6" fill="#F5EFE7" stroke="#E8DED0" stroke-width="1"/>
+      <text x="990" y="495" font-family="Inter" font-size="12" fill="#6B5D54">Order Total:</text>
+      <text x="990" y="520" font-family="Inter" font-size="24" font-weight="700" fill="#8B6F47">$192.00</text>
+    </g>
+    
+    <!-- Apple Pay Button -->
+    <g id="Button/ApplePay">
+      <rect x="980" y="560" width="400" height="56" rx="4" fill="#000000"/>
+      <text x="1180" y="595" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF">Pay with Apple Pay</text>
+    </g>
+    
+    <!-- Guest Checkout Button -->
+    <g id="Button/Primary—checkout">
+      <rect x="980" y="636" width="400" height="48" rx="4" fill="#8B6F47"/>
+      <text x="1180" y="665" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#FDFBF7">Continue to Checkout</text>
+    </g>
+    
+    <!-- Sign In Link -->
+    <text x="1180" y="720" text-anchor="middle" font-family="Inter" font-size="12" fill="#8B6F47" text-decoration="underline">Already have an account? Sign in</text>
+  </g>
+  
+  <!-- ===== FOOTER ===== -->
+  <g id="Footer">
+    <rect x="0" y="1400" width="1440" height="200" fill="#F5EFE7"/>
+    <text x="100" y="1430" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">About</text>
+    <text x="100" y="1455" font-family="Inter" font-size="12" fill="#6B5D54">Our Story</text>
+    <text x="350" y="1430" font-family="Inter" font-size="12" font-weight="600" fill="#2C1810">Support</text>
+    <text x="350" y="1455" font-family="Inter" font-size="12" fill="#6B5D54">Contact</text>
+    <text x="100" y="1550" font-family="Inter" font-size="11" fill="#978D85">© 2025 ArtisanCrafts</text>
+  </g>
+  
+</svg>

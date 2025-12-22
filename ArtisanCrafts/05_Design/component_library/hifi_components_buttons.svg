@@ -1,0 +1,203 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Typography -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap');
+      
+      .button-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 19.36px;
+        letter-spacing: 0.01em;
+      }
+      
+      .button-text-small {
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 16.94px;
+        letter-spacing: 0.01em;
+      }
+      
+      .button-text-large {
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 21.78px;
+        letter-spacing: 0.01em;
+      }
+    </style>
+  </defs>
+  
+  <!-- Title -->
+  <text x="40" y="40" font-family="Inter" font-weight="700" font-size="24" fill="#2C1810">
+    Hi-Fi Button Components — ArtisanCrafts
+  </text>
+  
+  <!-- Section: Primary Buttons -->
+  <g id="Section—Primary_Buttons">
+    <text x="40" y="100" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Primary Buttons
+    </text>
+    
+    <!-- Primary Large Default -->
+    <g id="Button/Primary/Large—default" transform="translate(40, 120)">
+      <rect width="280" height="56" rx="6" fill="#8B6F47"/>
+      <text x="140" y="34" class="button-text-large" fill="#FFFFFF" text-anchor="middle">Shop All Products</text>
+    </g>
+    
+    <!-- Primary Large Hover -->
+    <g id="Button/Primary/Large—hover" transform="translate(360, 120)">
+      <rect width="280" height="56" rx="6" fill="#6B5D54"/>
+      <text x="140" y="34" class="button-text-large" fill="#FFFFFF" text-anchor="middle">Shop All Products</text>
+    </g>
+    
+    <!-- Primary Large Disabled -->
+    <g id="Button/Primary/Large—disabled" transform="translate(680, 120)">
+      <rect width="280" height="56" rx="6" fill="#D4C5B9" opacity="0.5"/>
+      <text x="140" y="34" class="button-text-large" fill="#978D85" text-anchor="middle">Shop All Products</text>
+    </g>
+    
+    <!-- Primary Medium Default -->
+    <g id="Button/Primary/Medium—default" transform="translate(40, 200)">
+      <rect width="200" height="48" rx="6" fill="#8B6F47"/>
+      <text x="100" y="30" class="button-text" fill="#FFFFFF" text-anchor="middle">Add to Cart</text>
+    </g>
+    
+    <!-- Primary Medium Hover -->
+    <g id="Button/Primary/Medium—hover" transform="translate(280, 200)">
+      <rect width="200" height="48" rx="6" fill="#6B5D54"/>
+      <text x="100" y="30" class="button-text" fill="#FFFFFF" text-anchor="middle">Add to Cart</text>
+    </g>
+    
+    <!-- Primary Medium Disabled -->
+    <g id="Button/Primary/Medium—disabled" transform="translate(520, 200)">
+      <rect width="200" height="48" rx="6" fill="#D4C5B9" opacity="0.5"/>
+      <text x="100" y="30" class="button-text" fill="#978D85" text-anchor="middle">Add to Cart</text>
+    </g>
+    
+    <!-- Primary Small Default -->
+    <g id="Button/Primary/Small—default" transform="translate(40, 280)">
+      <rect width="160" height="40" rx="6" fill="#8B6F47"/>
+      <text x="80" y="25" class="button-text-small" fill="#FFFFFF" text-anchor="middle">View Details</text>
+    </g>
+    
+    <!-- Primary Small Hover -->
+    <g id="Button/Primary/Small—hover" transform="translate(240, 280)">
+      <rect width="160" height="40" rx="6" fill="#6B5D54"/>
+      <text x="80" y="25" class="button-text-small" fill="#FFFFFF" text-anchor="middle">View Details</text>
+    </g>
+    
+    <!-- Primary Small Disabled -->
+    <g id="Button/Primary/Small—disabled" transform="translate(440, 280)">
+      <rect width="160" height="40" rx="6" fill="#D4C5B9" opacity="0.5"/>
+      <text x="80" y="25" class="button-text-small" fill="#978D85" text-anchor="middle">View Details</text>
+    </g>
+  </g>
+  
+  <!-- Section: Secondary Buttons -->
+  <g id="Section—Secondary_Buttons">
+    <text x="40" y="360" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Secondary Buttons (Outlined)
+    </text>
+    
+    <!-- Secondary Large Default -->
+    <g id="Button/Secondary/Large—default" transform="translate(40, 380)">
+      <rect width="280" height="56" rx="6" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+      <text x="140" y="34" class="button-text-large" fill="#8B6F47" text-anchor="middle">Browse By Category</text>
+    </g>
+    
+    <!-- Secondary Large Hover -->
+    <g id="Button/Secondary/Large—hover" transform="translate(360, 380)">
+      <rect width="280" height="56" rx="6" fill="#E8D5C4" stroke="#6B5D54" stroke-width="2"/>
+      <text x="140" y="34" class="button-text-large" fill="#6B5D54" text-anchor="middle">Browse By Category</text>
+    </g>
+    
+    <!-- Secondary Large Disabled -->
+    <g id="Button/Secondary/Large—disabled" transform="translate(680, 380)">
+      <rect width="280" height="56" rx="6" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="2" opacity="0.5"/>
+      <text x="140" y="34" class="button-text-large" fill="#978D85" text-anchor="middle">Browse By Category</text>
+    </g>
+    
+    <!-- Secondary Medium Default -->
+    <g id="Button/Secondary/Medium—default" transform="translate(40, 460)">
+      <rect width="200" height="48" rx="6" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+      <text x="100" y="30" class="button-text" fill="#8B6F47" text-anchor="middle">Learn More</text>
+    </g>
+    
+    <!-- Secondary Medium Hover -->
+    <g id="Button/Secondary/Medium—hover" transform="translate(280, 460)">
+      <rect width="200" height="48" rx="6" fill="#E8D5C4" stroke="#6B5D54" stroke-width="2"/>
+      <text x="100" y="30" class="button-text" fill="#6B5D54" text-anchor="middle">Learn More</text>
+    </g>
+    
+    <!-- Secondary Medium Disabled -->
+    <g id="Button/Secondary/Medium—disabled" transform="translate(520, 460)">
+      <rect width="200" height="48" rx="6" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="2" opacity="0.5"/>
+      <text x="100" y="30" class="button-text" fill="#978D85" text-anchor="middle">Learn More</text>
+    </g>
+    
+    <!-- Secondary Small Default -->
+    <g id="Button/Secondary/Small—default" transform="translate(40, 540)">
+      <rect width="160" height="40" rx="6" fill="#FFFFFF" stroke="#8B6F47" stroke-width="2"/>
+      <text x="80" y="25" class="button-text-small" fill="#8B6F47" text-anchor="middle">Save</text>
+    </g>
+    
+    <!-- Secondary Small Hover -->
+    <g id="Button/Secondary/Small—hover" transform="translate(240, 540)">
+      <rect width="160" height="40" rx="6" fill="#E8D5C4" stroke="#6B5D54" stroke-width="2"/>
+      <text x="80" y="25" class="button-text-small" fill="#6B5D54" text-anchor="middle">Save</text>
+    </g>
+    
+    <!-- Secondary Small Disabled -->
+    <g id="Button/Secondary/Small—disabled" transform="translate(440, 540)">
+      <rect width="160" height="40" rx="6" fill="#FFFFFF" stroke="#D4C5B9" stroke-width="2" opacity="0.5"/>
+      <text x="80" y="25" class="button-text-small" fill="#978D85" text-anchor="middle">Save</text>
+    </g>
+  </g>
+  
+  <!-- Section: Text Buttons -->
+  <g id="Section—Text_Buttons">
+    <text x="40" y="620" font-family="Inter" font-weight="600" font-size="18" fill="#2C1810">
+      Text Buttons (Ghost/Tertiary)
+    </text>
+    
+    <!-- Text Large Default -->
+    <g id="Button/Text/Large—default" transform="translate(40, 640)">
+      <text x="0" y="34" class="button-text-large" fill="#8B6F47" text-anchor="start">Continue Shopping →</text>
+    </g>
+    
+    <!-- Text Large Hover -->
+    <g id="Button/Text/Large—hover" transform="translate(360, 640)">
+      <text x="0" y="34" class="button-text-large" fill="#6B5D54" text-anchor="start" text-decoration="underline">Continue Shopping →</text>
+    </g>
+    
+    <!-- Text Medium Default -->
+    <g id="Button/Text/Medium—default" transform="translate(40, 700)">
+      <text x="0" y="30" class="button-text" fill="#8B6F47" text-anchor="start">View All →</text>
+    </g>
+    
+    <!-- Text Medium Hover -->
+    <g id="Button/Text/Medium—hover" transform="translate(240, 700)">
+      <text x="0" y="30" class="button-text" fill="#6B5D54" text-anchor="start" text-decoration="underline">View All →</text>
+    </g>
+    
+    <!-- Text Small Default -->
+    <g id="Button/Text/Small—default" transform="translate(40, 750)">
+      <text x="0" y="25" class="button-text-small" fill="#8B6F47" text-anchor="start">Read More</text>
+    </g>
+    
+    <!-- Text Small Hover -->
+    <g id="Button/Text/Small—hover" transform="translate(200, 750)">
+      <text x="0" y="25" class="button-text-small" fill="#6B5D54" text-anchor="start" text-decoration="underline">Read More</text>
+    </g>
+  </g>
+  
+  <!-- Annotations Layer -->
+  <g id="Annotations">
+    <text x="40" y="780" font-family="Inter" font-weight="400" font-size="12" fill="#978D85">
+      Border Radius: 6px | Font: Inter Semibold 600 | Padding: 16px horizontal, 12-20px vertical
+    </text>
+  </g>
+</svg>

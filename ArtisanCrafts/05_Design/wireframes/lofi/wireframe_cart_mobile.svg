@@ -1,0 +1,519 @@
+<svg viewBox="0 0 375 5400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="5400" fill="#FFFFFF"/>
+  
+  <!-- Content Container -->
+  <g transform="translate(16, 0)">
+    
+    <!-- ========================================
+         HEADER
+    ========================================= -->
+    <g id="header">
+      <rect x="0" y="0" width="343" height="64" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+      
+      <!-- Back Button -->
+      <g transform="translate(8, 24)">
+        <circle cx="12" cy="12" r="12" fill="#F5F5F5"/>
+        <path d="M 15 8 L 9 12 L 15 16" stroke="#333333" stroke-width="2" fill="none"/>
+      </g>
+      
+      <text x="171.5" y="40" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Your Cart</text>
+      
+      <text x="320" y="40" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">🔒 Secure</text>
+    </g>
+    
+    <!-- ========================================
+         CART PAGE
+    ========================================= -->
+    <g id="cart-page" transform="translate(0, 80)">
+      
+      <!-- Cart Header -->
+      <g>
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="20" fill="#333333" font-weight="bold">Your Cart (2 items)</text>
+        <text x="0" y="24" font-family="Arial, sans-serif" font-size="13" fill="#2196F3" text-decoration="underline">← Continue Shopping</text>
+      </g>
+      
+      <!-- Cart Item 1 -->
+      <g transform="translate(0, 64)">
+        <rect x="0" y="0" width="343" height="200" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <!-- Product Image -->
+        <rect x="12" y="12" width="100" height="100" rx="4" fill="#CCCCCC"/>
+        <text x="62" y="62" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">[Product]</text>
+        
+        <!-- Product Info -->
+        <g transform="translate(124, 12)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Ceramic Dinner</text>
+          <text x="0" y="18" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Plate</text>
+          <text x="0" y="38" font-family="Arial, sans-serif" font-size="12" fill="#666666">by Sarah Chen</text>
+          <circle cx="76" cy="34" r="5" fill="#4CAF50"/>
+          <path d="M 73 34 L 75 37 L 79 31" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+          
+          <text x="0" y="64" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">$48.00</text>
+        </g>
+        
+        <!-- Maker Note -->
+        <g transform="translate(12, 128)">
+          <circle cx="6" cy="6" r="5" fill="#2196F3"/>
+          <text x="16" y="10" font-family="Arial, sans-serif" font-size="11" fill="#666666">Sarah will start Dec 22</text>
+        </g>
+        
+        <!-- Quantity + Remove -->
+        <g transform="translate(12, 156)">
+          <!-- Quantity Selector -->
+          <rect x="0" y="0" width="100" height="36" rx="4" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="4" y="4" width="28" height="28" rx="2" fill="#FFFFFF"/>
+          <line x1="12" y1="18" x2="24" y2="18" stroke="#333333" stroke-width="1.5"/>
+          <text x="50" y="24" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle" font-weight="bold">1</text>
+          <rect x="68" y="4" width="28" height="28" rx="2" fill="#FFFFFF"/>
+          <line x1="76" y1="18" x2="88" y2="18" stroke="#333333" stroke-width="1.5"/>
+          <line x1="82" y1="12" x2="82" y2="24" stroke="#333333" stroke-width="1.5"/>
+          
+          <!-- Remove Button -->
+          <text x="240" y="24" font-family="Arial, sans-serif" font-size="12" fill="#FF0000" text-anchor="end" text-decoration="underline">Remove</text>
+        </g>
+      </g>
+      
+      <!-- Cart Item 2 -->
+      <g transform="translate(0, 280)">
+        <rect x="0" y="0" width="343" height="200" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <rect x="12" y="12" width="100" height="100" rx="4" fill="#CCCCCC"/>
+        <text x="62" y="62" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">[Product]</text>
+        
+        <g transform="translate(124, 12)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Hand-Knit Wool</text>
+          <text x="0" y="18" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">Scarf</text>
+          <text x="0" y="38" font-family="Arial, sans-serif" font-size="12" fill="#666666">by Maria Lopez</text>
+          <circle cx="88" cy="34" r="5" fill="#4CAF50"/>
+          <path d="M 85 34 L 87 37 L 91 31" stroke="#FFFFFF" stroke-width="0.8" fill="none"/>
+          
+          <text x="0" y="64" font-family="Arial, sans-serif" font-size="16" fill="#333333" font-weight="bold">$65.00</text>
+        </g>
+        
+        <g transform="translate(12, 128)">
+          <circle cx="6" cy="6" r="5" fill="#2196F3"/>
+          <text x="16" y="10" font-family="Arial, sans-serif" font-size="11" fill="#666666">Maria will ship Dec 20</text>
+        </g>
+        
+        <g transform="translate(12, 156)">
+          <rect x="0" y="0" width="100" height="36" rx="4" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+          <rect x="4" y="4" width="28" height="28" rx="2" fill="#FFFFFF"/>
+          <line x1="12" y1="18" x2="24" y2="18" stroke="#333333" stroke-width="1.5"/>
+          <text x="50" y="24" font-family="Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle" font-weight="bold">1</text>
+          <rect x="68" y="4" width="28" height="28" rx="2" fill="#FFFFFF"/>
+          <line x1="76" y1="18" x2="88" y2="18" stroke="#333333" stroke-width="1.5"/>
+          <line x1="82" y1="12" x2="82" y2="24" stroke="#333333" stroke-width="1.5"/>
+          
+          <text x="240" y="24" font-family="Arial, sans-serif" font-size="12" fill="#FF0000" text-anchor="end" text-decoration="underline">Remove</text>
+        </g>
+      </g>
+      
+      <!-- Shipping Calculator -->
+      <g transform="translate(0, 496)">
+        <rect x="0" y="0" width="343" height="160" rx="8" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <text x="16" y="28" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Calculate Shipping</text>
+        
+        <g transform="translate(16, 48)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" fill="#666666">Enter your ZIP code:</text>
+          
+          <g transform="translate(0, 16)">
+            <rect x="0" y="0" width="200" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+            <text x="12" y="32" font-family="Arial, sans-serif" font-size="13" fill="#999999">ZIP Code</text>
+            
+            <rect x="216" y="0" width="95" height="48" rx="4" fill="#333333"/>
+            <text x="263.5" y="32" font-family="Arial, sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Calculate</text>
+          </g>
+        </g>
+      </g>
+      
+      <!-- Order Summary -->
+      <g transform="translate(0, 680)">
+        <rect x="0" y="0" width="343" height="200" rx="8" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="1"/>
+        
+        <text x="16" y="28" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">Order Summary</text>
+        
+        <g transform="translate(16, 52)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">Subtotal:</text>
+          <text x="311" y="0" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="end">$113.00</text>
+        </g>
+        
+        <g transform="translate(16, 80)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">Est. Shipping:</text>
+          <text x="311" y="0" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="end">$8.50</text>
+        </g>
+        
+        <g transform="translate(16, 108)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">Est. Tax:</text>
+          <text x="311" y="0" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="end">$10.17</text>
+        </g>
+        
+        <line x1="16" y1="140" x2="327" y2="140" stroke="#CCCCCC" stroke-width="1"/>
+        
+        <g transform="translate(16, 160)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">Total:</text>
+          <text x="311" y="0" font-family="Arial, sans-serif" font-size="20" fill="#333333" text-anchor="end" font-weight="bold">$131.67</text>
+        </g>
+      </g>
+      
+      <!-- Apple Pay Button (Primary) -->
+      <g transform="translate(0, 904)">
+        <rect x="0" y="0" width="343" height="56" rx="4" fill="#000000"/>
+        <text x="171.5" y="36" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold"> Pay</text>
+      </g>
+      
+      <!-- Divider with OR -->
+      <g transform="translate(0, 976)">
+        <line x1="0" y1="12" x2="151.5" y2="12" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="171.5" y="18" font-family="Arial, sans-serif" font-size="12" fill="#999999" text-anchor="middle">OR</text>
+        <line x1="191.5" y1="12" x2="343" y2="12" stroke="#CCCCCC" stroke-width="1"/>
+      </g>
+      
+      <!-- Guest Checkout Button (Secondary) -->
+      <g transform="translate(0, 1012)">
+        <rect x="0" y="0" width="343" height="56" rx="4" fill="#333333"/>
+        <text x="171.5" y="36" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Checkout as Guest</text>
+      </g>
+      
+      <!-- Sign In Link -->
+      <g transform="translate(0, 1088)">
+        <text x="171.5" y="0" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="middle">Already have an account?</text>
+        <text x="171.5" y="18" font-family="Arial, sans-serif" font-size="12" fill="#2196F3" text-anchor="middle" text-decoration="underline">Sign In</text>
+      </g>
+      
+    </g>
+    
+    <!-- ========================================
+         MULTI-STEP CHECKOUT (STEP 1: SHIPPING)
+         Note: This would be a separate screen in actual flow
+    ========================================= -->
+    <g id="checkout-step-1" transform="translate(0, 1266)">
+      <!-- Divider -->
+      <rect x="-16" y="0" width="375" height="40" fill="#F5F5F5"/>
+      <text x="171.5" y="26" font-family="Arial, sans-serif" font-size="14" fill="#999999" text-anchor="middle">▼ CHECKOUT FLOW ▼</text>
+      
+      <!-- Progress Indicator -->
+      <g transform="translate(71.5, 60)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666" text-anchor="middle">Step 1 of 3</text>
+        
+        <g transform="translate(-71.5, 12)">
+          <rect x="0" y="0" width="343" height="6" rx="3" fill="#E0E0E0"/>
+          <rect x="0" y="0" width="114.33" height="6" rx="3" fill="#333333"/>
+        </g>
+      </g>
+      
+      <!-- Page Title -->
+      <text x="0" y="112" font-family="Arial, sans-serif" font-size="20" fill="#333333" font-weight="bold">Shipping Information</text>
+      
+      <!-- Email Input -->
+      <g transform="translate(0, 140)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">Email *</text>
+        <rect x="0" y="8" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">your@email.com</text>
+      </g>
+      
+      <!-- Full Name -->
+      <g transform="translate(0, 220)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">Full Name *</text>
+        <rect x="0" y="8" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">John Doe</text>
+      </g>
+      
+      <!-- Address -->
+      <g transform="translate(0, 300)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">Address *</text>
+        <rect x="0" y="8" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">123 Main Street</text>
+      </g>
+      
+      <!-- City -->
+      <g transform="translate(0, 380)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">City *</text>
+        <rect x="0" y="8" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">Portland</text>
+      </g>
+      
+      <!-- State + ZIP (Two-column) -->
+      <g transform="translate(0, 460)">
+        <!-- State -->
+        <g>
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">State *</text>
+          <rect x="0" y="8" width="165" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">OR</text>
+        </g>
+        
+        <!-- ZIP -->
+        <g transform="translate(178, 0)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">ZIP Code *</text>
+          <rect x="0" y="8" width="165" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">97201</text>
+        </g>
+      </g>
+      
+      <!-- Phone (Optional) -->
+      <g transform="translate(0, 540)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">Phone (Optional)</text>
+        <rect x="0" y="8" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">(555) 123-4567</text>
+      </g>
+      
+      <!-- Continue Button -->
+      <g transform="translate(0, 620)">
+        <rect x="0" y="0" width="343" height="56" rx="4" fill="#333333"/>
+        <text x="171.5" y="36" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Continue to Payment</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         CHECKOUT STEP 2: PAYMENT
+    ========================================= -->
+    <g id="checkout-step-2" transform="translate(0, 2038)">
+      <!-- Divider -->
+      <rect x="-16" y="0" width="375" height="40" fill="#F5F5F5"/>
+      <text x="171.5" y="26" font-family="Arial, sans-serif" font-size="14" fill="#999999" text-anchor="middle">STEP 2: PAYMENT</text>
+      
+      <!-- Progress Indicator -->
+      <g transform="translate(71.5, 60)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666" text-anchor="middle">Step 2 of 3</text>
+        
+        <g transform="translate(-71.5, 12)">
+          <rect x="0" y="0" width="343" height="6" rx="3" fill="#E0E0E0"/>
+          <rect x="0" y="0" width="228.66" height="6" rx="3" fill="#333333"/>
+        </g>
+      </g>
+      
+      <text x="0" y="112" font-family="Arial, sans-serif" font-size="20" fill="#333333" font-weight="bold">Payment Information</text>
+      
+      <!-- Card Number -->
+      <g transform="translate(0, 140)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">Card Number *</text>
+        <rect x="0" y="8" width="343" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">1234 5678 9012 3456</text>
+      </g>
+      
+      <!-- Expiry + CVV (Two-column) -->
+      <g transform="translate(0, 220)">
+        <g>
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">Expiry Date *</text>
+          <rect x="0" y="8" width="165" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">MM / YY</text>
+        </g>
+        
+        <g transform="translate(178, 0)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">CVV *</text>
+          <rect x="0" y="8" width="165" height="48" rx="4" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+          <text x="12" y="38" font-family="Arial, sans-serif" font-size="13" fill="#999999">123</text>
+        </g>
+      </g>
+      
+      <!-- Billing Address Checkbox -->
+      <g transform="translate(0, 300)">
+        <rect x="0" y="0" width="20" height="20" rx="2" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+        <text x="28" y="15" font-family="Arial, sans-serif" font-size="13" fill="#666666">Same as shipping address</text>
+      </g>
+      
+      <!-- Trust Badges -->
+      <g transform="translate(0, 348)">
+        <rect x="0" y="0" width="343" height="80" rx="8" fill="#F5F5F5"/>
+        
+        <g transform="translate(16, 16)">
+          <circle cx="8" cy="8" r="7" fill="#4CAF50"/>
+          <text x="20" y="13" font-family="Arial, sans-serif" font-size="12" fill="#333333">🔒 Secure SSL Encryption</text>
+        </g>
+        
+        <g transform="translate(16, 48)">
+          <circle cx="8" cy="8" r="7" fill="#2196F3"/>
+          <text x="20" y="13" font-family="Arial, sans-serif" font-size="12" fill="#333333">Powered by Stripe</text>
+        </g>
+      </g>
+      
+      <!-- Continue Button -->
+      <g transform="translate(0, 460)">
+        <rect x="0" y="0" width="343" height="56" rx="4" fill="#333333"/>
+        <text x="171.5" y="36" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Review Order</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         CHECKOUT STEP 3: REVIEW & CONFIRM
+    ========================================= -->
+    <g id="checkout-step-3" transform="translate(0, 2690)">
+      <!-- Divider -->
+      <rect x="-16" y="0" width="375" height="40" fill="#F5F5F5"/>
+      <text x="171.5" y="26" font-family="Arial, sans-serif" font-size="14" fill="#999999" text-anchor="middle">STEP 3: REVIEW</text>
+      
+      <!-- Progress Indicator -->
+      <g transform="translate(71.5, 60)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666" text-anchor="middle">Step 3 of 3</text>
+        
+        <g transform="translate(-71.5, 12)">
+          <rect x="0" y="0" width="343" height="6" rx="3" fill="#E0E0E0"/>
+          <rect x="0" y="0" width="343" height="6" rx="3" fill="#333333"/>
+        </g>
+      </g>
+      
+      <text x="0" y="112" font-family="Arial, sans-serif" font-size="20" fill="#333333" font-weight="bold">Review Your Order</text>
+      
+      <!-- Shipping Info -->
+      <g transform="translate(0, 140)">
+        <rect x="0" y="0" width="343" height="140" rx="8" fill="#F5F5F5"/>
+        
+        <text x="16" y="24" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Shipping Address</text>
+        <text x="300" y="24" font-family="Arial, sans-serif" font-size="12" fill="#2196F3" text-anchor="end" text-decoration="underline">Edit</text>
+        
+        <g transform="translate(16, 40)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">John Doe</text>
+          <text x="0" y="20" font-family="Arial, sans-serif" font-size="13" fill="#666666">123 Main Street</text>
+          <text x="0" y="40" font-family="Arial, sans-serif" font-size="13" fill="#666666">Portland, OR 97201</text>
+          <text x="0" y="60" font-family="Arial, sans-serif" font-size="13" fill="#666666">your@email.com</text>
+        </g>
+      </g>
+      
+      <!-- Payment Info -->
+      <g transform="translate(0, 296)">
+        <rect x="0" y="0" width="343" height="100" rx="8" fill="#F5F5F5"/>
+        
+        <text x="16" y="24" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Payment Method</text>
+        <text x="300" y="24" font-family="Arial, sans-serif" font-size="12" fill="#2196F3" text-anchor="end" text-decoration="underline">Edit</text>
+        
+        <g transform="translate(16, 40)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#666666">Card ending in 3456</text>
+          <text x="0" y="20" font-family="Arial, sans-serif" font-size="13" fill="#666666">Expires 12/25</text>
+        </g>
+      </g>
+      
+      <!-- Order Items -->
+      <g transform="translate(0, 412)">
+        <rect x="0" y="0" width="343" height="200" rx="8" fill="#F5F5F5"/>
+        
+        <text x="16" y="24" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Order Items (2)</text>
+        
+        <!-- Item 1 -->
+        <g transform="translate(16, 44)">
+          <rect x="0" y="0" width="60" height="60" rx="4" fill="#CCCCCC"/>
+          <g transform="translate(68, 8)">
+            <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Ceramic Dinner Plate</text>
+            <text x="0" y="18" font-family="Arial, sans-serif" font-size="12" fill="#666666">by Sarah Chen</text>
+            <text x="0" y="38" font-family="Arial, sans-serif" font-size="12" fill="#666666">Qty: 1</text>
+          </g>
+          <text x="295" y="32" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="end" font-weight="bold">$48.00</text>
+        </g>
+        
+        <!-- Item 2 -->
+        <g transform="translate(16, 124)">
+          <rect x="0" y="0" width="60" height="60" rx="4" fill="#CCCCCC"/>
+          <g transform="translate(68, 8)">
+            <text x="0" y="0" font-family="Arial, sans-serif" font-size="13" fill="#333333" font-weight="bold">Wool Scarf</text>
+            <text x="0" y="18" font-family="Arial, sans-serif" font-size="12" fill="#666666">by Maria Lopez</text>
+            <text x="0" y="38" font-family="Arial, sans-serif" font-size="12" fill="#666666">Qty: 1</text>
+          </g>
+          <text x="295" y="32" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="end" font-weight="bold">$65.00</text>
+        </g>
+      </g>
+      
+      <!-- Order Total -->
+      <g transform="translate(0, 628)">
+        <rect x="0" y="0" width="343" height="180" rx="8" fill="#F5F5F5"/>
+        
+        <g transform="translate(16, 24)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">Subtotal:</text>
+          <text x="311" y="0" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="end">$113.00</text>
+        </g>
+        
+        <g transform="translate(16, 52)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">Shipping:</text>
+          <text x="311" y="0" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="end">$8.50</text>
+        </g>
+        
+        <g transform="translate(16, 80)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666666">Tax:</text>
+          <text x="311" y="0" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="end">$10.17</text>
+        </g>
+        
+        <line x1="16" y1="112" x2="327" y2="112" stroke="#CCCCCC" stroke-width="1"/>
+        
+        <g transform="translate(16, 136)">
+          <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="#333333" font-weight="bold">Order Total:</text>
+          <text x="311" y="0" font-family="Arial, sans-serif" font-size="20" fill="#333333" text-anchor="end" font-weight="bold">$131.67</text>
+        </g>
+      </g>
+      
+      <!-- Place Order Button -->
+      <g transform="translate(0, 836)">
+        <rect x="0" y="0" width="343" height="56" rx="4" fill="#4CAF50"/>
+        <text x="171.5" y="36" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Place Order - $131.67</text>
+      </g>
+      
+      <!-- Maker Note -->
+      <g transform="translate(0, 912)">
+        <text x="171.5" y="0" font-family="Arial, sans-serif" font-size="11" fill="#666666" text-anchor="middle">By placing your order, you agree to our</text>
+        <text x="171.5" y="16" font-family="Arial, sans-serif" font-size="11" fill="#2196F3" text-anchor="middle" text-decoration="underline">Terms & Conditions</text>
+      </g>
+    </g>
+    
+    <!-- ========================================
+         ORDER CONFIRMATION
+    ========================================= -->
+    <g id="order-confirmation" transform="translate(0, 3750)">
+      <!-- Divider -->
+      <rect x="-16" y="0" width="375" height="40" fill="#F5F5F5"/>
+      <text x="171.5" y="26" font-family="Arial, sans-serif" font-size="14" fill="#999999" text-anchor="middle">ORDER CONFIRMED</text>
+      
+      <!-- Success Icon -->
+      <g transform="translate(131.5, 60)">
+        <circle cx="40" cy="40" r="40" fill="#4CAF50"/>
+        <path d="M 25 40 L 35 50 L 55 30" stroke="#FFFFFF" stroke-width="4" fill="none"/>
+      </g>
+      
+      <!-- Confirmation Message -->
+      <g transform="translate(0, 180)">
+        <text x="171.5" y="0" font-family="Arial, sans-serif" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">Order Confirmed!</text>
+        
+        <text x="171.5" y="32" font-family="Arial, sans-serif" font-size="14" fill="#666666" text-anchor="middle">Thank you for supporting independent makers!</text>
+      </g>
+      
+      <!-- Order Number -->
+      <g transform="translate(0, 244)">
+        <rect x="0" y="0" width="343" height="80" rx="8" fill="#F5F5F5"/>
+        
+        <text x="16" y="28" font-family="Arial, sans-serif" font-size="13" fill="#666666">Order Number:</text>
+        <text x="16" y="52" font-family="Arial, sans-serif" font-size="20" fill="#333333" font-weight="bold">#AC-2025-00142</text>
+      </g>
+      
+      <!-- Email Confirmation -->
+      <g transform="translate(0, 340)">
+        <circle cx="12" cy="12" r="10" fill="#2196F3"/>
+        <text x="28" y="16" font-family="Arial, sans-serif" font-size="13" fill="#666666">A confirmation email has been sent to</text>
+        <text x="28" y="36" font-family="Arial, sans-serif" font-size="13" fill="#666666" font-weight="bold">your@email.com</text>
+      </g>
+      
+      <!-- Delivery Estimate -->
+      <g transform="translate(0, 408)">
+        <rect x="0" y="0" width="343" height="100" rx="8" fill="#E8F5E9"/>
+        
+        <text x="16" y="28" font-family="Arial, sans-serif" font-size="15" fill="#333333" font-weight="bold">Estimated Delivery</text>
+        <text x="16" y="52" font-family="Arial, sans-serif" font-size="14" fill="#666666">Your items will arrive between:</text>
+        <text x="16" y="76" font-family="Arial, sans-serif" font-size="16" fill="#2E7D32" font-weight="bold">December 28 - January 2</text>
+      </g>
+      
+      <!-- Actions -->
+      <g transform="translate(0, 532)">
+        <!-- Track Order -->
+        <rect x="0" y="0" width="343" height="48" rx="4" fill="#333333"/>
+        <text x="171.5" y="32" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Track Your Order</text>
+        
+        <!-- Continue Shopping -->
+        <rect x="0" y="64" width="343" height="48" rx="4" fill="none" stroke="#333333" stroke-width="2"/>
+        <text x="171.5" y="96" font-family="Arial, sans-serif" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Continue Shopping</text>
+      </g>
+    </g>
+    
+  </g>
+  
+  <!-- Wireframe Meta -->
+  <g transform="translate(16, 5370)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="8" fill="#999999">ArtisanCrafts - Cart/Checkout Mobile | 375px | 4-Col Grid | Complete Flow | Jim Zhao | Dec 2025</text>
+  </g>
+  
+</svg>

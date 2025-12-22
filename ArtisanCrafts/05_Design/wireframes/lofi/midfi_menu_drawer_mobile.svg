@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 375 812" width="375" height="812" xmlns="http://www.w3.org/2000/svg">
+  <title>Navigation Drawer — Mobile Hamburger Menu</title>
+  
+  <!-- Background (dimmed main content behind drawer) -->
+  <rect width="375" height="812" fill="#2C1810" opacity="0.5"/>
+  
+  <!-- ===== DRAWER PANEL (280px wide, from left) ===== -->
+  <g id="NavigationDrawer">
+    <!-- Drawer background -->
+    <rect x="0" y="0" width="280" height="812" fill="#FDFBF7"/>
+    
+    <!-- ===== DRAWER HEADER (80px) ===== -->
+    <g id="DrawerHeader">
+      <!-- Logo -->
+      <circle cx="32" cy="40" r="20" fill="#8B6F47"/>
+      <text x="32" y="45" text-anchor="middle" font-family="Playfair Display" font-size="24" font-weight="700" fill="#FDFBF7">AC</text>
+      
+      <!-- Brand name -->
+      <text x="64" y="46" font-family="Playfair Display" font-size="16" font-weight="600" fill="#2C1810">ArtisanCrafts</text>
+      
+      <!-- Close button (X) -->
+      <g id="Button/Icon—close">
+        <line x1="246" y1="32" x2="258" y2="44" stroke="#8B6F47" stroke-width="2" stroke-linecap="round"/>
+        <line x1="258" y1="32" x2="246" y2="44" stroke="#8B6F47" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+    
+    <!-- Divider -->
+    <line x1="16" y1="80" x2="264" y2="80" stroke="#E8DED0" stroke-width="1"/>
+    
+    <!-- ===== PRIMARY NAVIGATION (280px) ===== -->
+    <g id="PrimaryNav">
+      <!-- Home -->
+      <g id="NavItem—home">
+        <rect x="16" y="100" width="248" height="48" rx="4" fill="#F5EFE7"/>
+        <text x="32" y="128" font-family="Inter" font-size="15" font-weight="600" fill="#2C1810">🏠 Home</text>
+      </g>
+      
+      <!-- Browse by Maker -->
+      <g id="NavItem—makers">
+        <rect x="16" y="164" width="248" height="48" rx="4" fill="none"/>
+        <text x="32" y="192" font-family="Inter" font-size="15" fill="#2C1810">👩‍🎨 Browse by Maker</text>
+      </g>
+      
+      <!-- Browse by Category -->
+      <g id="NavItem—categories">
+        <rect x="16" y="228" width="248" height="48" rx="4" fill="none"/>
+        <text x="32" y="256" font-family="Inter" font-size="15" fill="#2C1810">🗂️ Browse by Category</text>
+      </g>
+      
+      <!-- Gift Guides -->
+      <g id="NavItem—gifts">
+        <rect x="16" y="292" width="248" height="48" rx="4" fill="none"/>
+        <text x="32" y="320" font-family="Inter" font-size="15" fill="#2C1810">🎁 Gift Guides</text>
+      </g>
+      
+      <!-- Favorites / Wishlist -->
+      <g id="NavItem—favorites">
+        <rect x="16" y="356" width="248" height="48" rx="4" fill="none"/>
+        <text x="32" y="384" font-family="Inter" font-size="15" fill="#2C1810">♡ My Favorites</text>
+        <text x="240" y="384" text-anchor="end" font-family="Inter" font-size="12" fill="#978D85">(3)</text>
+      </g>
+    </g>
+    
+    <!-- Divider -->
+    <line x1="16" y1="428" x2="264" y2="428" stroke="#E8DED0" stroke-width="1"/>
+    
+    <!-- ===== SECONDARY NAVIGATION (200px) ===== -->
+    <g id="SecondaryNav">
+      <!-- Section title -->
+      <text x="16" y="458" font-family="Inter" font-size="11" font-weight="600" fill="#978D85" letter-spacing="0.5">DISCOVER</text>
+      
+      <!-- Our Story -->
+      <g id="NavItem—about">
+        <text x="32" y="488" font-family="Inter" font-size="14" fill="#6B5D54">Our Story</text>
+      </g>
+      
+      <!-- How It Works -->
+      <g id="NavItem—howit works">
+        <text x="32" y="524" font-family="Inter" font-size="14" fill="#6B5D54">How It Works</text>
+      </g>
+      
+      <!-- Our Values -->
+      <g id="NavItem—values">
+        <text x="32" y="560" font-family="Inter" font-size="14" fill="#6B5D54">Our Commitment</text>
+      </g>
+      
+      <!-- Meet the Makers -->
+      <g id="NavItem—all makers">
+        <text x="32" y="596" font-family="Inter" font-size="14" fill="#6B5D54">Meet the Makers</text>
+      </g>
+    </g>
+    
+    <!-- Divider -->
+    <line x1="16" y1="628" x2="264" y2="628" stroke="#E8DED0" stroke-width="1"/>
+    
+    <!-- ===== SUPPORT NAVIGATION (120px) ===== -->
+    <g id="SupportNav">
+      <!-- Section title -->
+      <text x="16" y="658" font-family="Inter" font-size="11" font-weight="600" fill="#978D85" letter-spacing="0.5">SUPPORT</text>
+      
+      <!-- Contact -->
+      <text x="32" y="688" font-family="Inter" font-size="14" fill="#6B5D54">Contact Us</text>
+      
+      <!-- FAQ -->
+      <text x="32" y="724" font-family="Inter" font-size="14" fill="#6B5D54">FAQ</text>
+      
+      <!-- Shipping -->
+      <text x="32" y="760" font-family="Inter" font-size="14" fill="#6B5D54">Shipping & Returns</text>
+    </g>
+    
+  </g>
+  
+  <!-- ===== ANNOTATION (outside drawer) ===== -->
+  <text x="290" y="50" font-family="Inter" font-size="10" fill="#FFFFFF" opacity="0.9">Tap outside</text>
+  <text x="290" y="65" font-family="Inter" font-size="10" fill="#FFFFFF" opacity="0.9">to close</text>
+  
+  <text x="290" y="200" font-family="Inter" font-size="9" fill="#FFFFFF" opacity="0.7">Drawer slides</text>
+  <text x="290" y="215" font-family="Inter" font-size="9" fill="#FFFFFF" opacity="0.7">from left</text>
+  
+  <text x="290" y="400" font-family="Inter" font-size="9" fill="#FFFFFF" opacity="0.7">Primary nav</text>
+  <text x="290" y="415" font-family="Inter" font-size="9" fill="#FFFFFF" opacity="0.7">actions</text>
+  
+  <text x="290" y="600" font-family="Inter" font-size="9" fill="#FFFFFF" opacity="0.7">Secondary</text>
+  <text x="290" y="615" font-family="Inter" font-size="9" fill="#FFFFFF" opacity="0.7">content</text>
+  
+</svg>

@@ -1,0 +1,153 @@
+<svg width="375" height="2800" viewBox="0 0 375 2800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="mobileProduct1" x="0" y="0" width="163.5" height="200" patternUnits="userSpaceOnUse">
+      <rect width="163.5" height="200" fill="#E8DCC8"/>
+      <circle cx="82" cy="100" r="40" fill="#D4C4A8"/>
+    </pattern>
+    <pattern id="mobileProduct2" x="0" y="0" width="163.5" height="200" patternUnits="userSpaceOnUse">
+      <rect width="163.5" height="200" fill="#E0D5C0"/>
+      <rect x="30" y="60" width="100" height="80" fill="#D0C0A8"/>
+    </pattern>
+    <pattern id="heroMobile" x="0" y="0" width="375" height="320" patternUnits="userSpaceOnUse">
+      <rect width="375" height="320" fill="#C4A57B"/>
+      <ellipse cx="187" cy="160" rx="80" ry="100" fill="#8B6F47" opacity="0.3"/>
+    </pattern>
+  </defs>
+  
+  <rect width="375" height="2800" fill="#FDFBF7"/>
+  
+  <!-- Header -->
+  <rect width="375" height="64" fill="#2C1810"/>
+  <g transform="translate(16, 16)">
+    <rect width="32" height="32" fill="transparent"/>
+    <line x1="8" y1="10" x2="24" y2="10" stroke="#FDFBF7" stroke-width="2" stroke-linecap="round"/>
+    <line x1="8" y1="16" x2="24" y2="16" stroke="#FDFBF7" stroke-width="2" stroke-linecap="round"/>
+    <line x1="8" y1="22" x2="24" y2="22" stroke="#FDFBF7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <circle cx="187.5" cy="32" r="18" fill="#8B6F47"/>
+  <text x="187.5" y="41" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="20" text-anchor="middle">AC</text>
+  <g transform="translate(327, 16)">
+    <path d="M16 12 L18 20 L22 20 L24 12" stroke="#8B6F47" stroke-width="1.5" fill="none"/>
+    <circle cx="19" cy="22" r="1" fill="#8B6F47"/>
+    <circle cx="21" cy="22" r="1" fill="#8B6F47"/>
+    <circle cx="28" cy="10" r="6" fill="#C65D47"/>
+    <text x="28" y="13" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="8" text-anchor="middle">3</text>
+  </g>
+  
+  <!-- Hero Section -->
+  <g transform="translate(0, 64)">
+    <rect width="375" height="320" fill="url(#heroMobile)"/>
+    <rect width="375" height="320" fill="#2C1810" fill-opacity="0.4"/>
+    <g transform="translate(16, 80)">
+      <text x="0" y="0" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="10" letter-spacing="1">FEATURED MAKER</text>
+      <text x="0" y="40" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="32">Sarah</text>
+      <text x="0" y="68" fill="#FDFBF7" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="32">Martinez</text>
+      <text x="0" y="108" fill="#F5EFE7" font-family="Inter" font-size="14">Handcrafted pottery with</text>
+      <text x="0" y="126" fill="#F5EFE7" font-family="Inter" font-size="14">traditional techniques</text>
+      <rect y="154" width="180" height="40" fill="#8B6F47"/>
+      <text x="90" y="179" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="14" text-anchor="middle">Shop Now</text>
+    </g>
+  </g>
+  
+  <!-- Trust Signals -->
+  <g transform="translate(16, 400)">
+    <text x="0" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-style="italic" font-size="11">✓ 100% Handmade</text>
+    <text x="130" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-style="italic" font-size="11">✓ Fair Trade</text>
+    <text x="240" y="0" fill="#2C1810" font-family="Inter" font-weight="700" font-style="italic" font-size="11">✓ Direct</text>
+  </g>
+  
+  <!-- Quick Actions -->
+  <g transform="translate(16, 448)">
+    <rect width="343" height="40" fill="#8B6F47"/>
+    <text x="171.5" y="26" fill="#FDFBF7" font-family="Inter" font-weight="700" font-style="italic" font-size="14" text-anchor="middle">Browse by Maker</text>
+    <rect y="52" width="343" height="40" fill="transparent" stroke="#8B6F47" stroke-width="2"/>
+    <text x="171.5" y="78" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="14" text-anchor="middle">Browse by Category</text>
+  </g>
+  
+  <!-- Commitment Cards -->
+  <g transform="translate(16, 572)">
+    <text x="0" y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="20">Our Values</text>
+    <g transform="translate(0, 28)">
+      <rect width="163.5" height="140" rx="6" fill="#F5EFE7"/>
+      <text x="82" y="52" font-size="24" text-anchor="middle">🌱</text>
+      <text x="82" y="78" fill="#2C1810" font-family="Inter" font-weight="700" font-style="italic" font-size="13" text-anchor="middle">Sustainable</text>
+      <text x="82" y="100" fill="#6B5D54" font-family="Inter" font-size="11" text-anchor="middle">Ethical materials</text>
+      <text x="82" y="116" fill="#6B5D54" font-family="Inter" font-size="11" text-anchor="middle">and methods</text>
+      
+      <rect x="179.5" width="163.5" height="140" rx="6" fill="#F5EFE7"/>
+      <text x="261" y="52" font-size="24" text-anchor="middle">👩‍🎨</text>
+      <text x="261" y="78" fill="#2C1810" font-family="Inter" font-weight="700" font-style="italic" font-size="13" text-anchor="middle">Women-Led</text>
+      <text x="261" y="100" fill="#6B5D54" font-family="Inter" font-size="11" text-anchor="middle">Supporting</text>
+      <text x="261" y="116" fill="#6B5D54" font-family="Inter" font-size="11" text-anchor="middle">women artisans</text>
+      
+      <rect y="156" width="163.5" height="140" rx="6" fill="#F5EFE7"/>
+      <text x="82" y="208" font-size="24" text-anchor="middle">🤝</text>
+      <text x="82" y="234" fill="#2C1810" font-family="Inter" font-weight="700" font-style="italic" font-size="13" text-anchor="middle">Fair Pay</text>
+      <text x="82" y="256" fill="#6B5D54" font-family="Inter" font-size="11" text-anchor="middle">Direct maker</text>
+      <text x="82" y="272" fill="#6B5D54" font-family="Inter" font-size="11" text-anchor="middle">support</text>
+      
+      <rect x="179.5" y="156" width="163.5" height="140" rx="6" fill="#F5EFE7"/>
+      <text x="261" y="208" font-size="24" text-anchor="middle">🏘️</text>
+      <text x="261" y="234" fill="#2C1810" font-family="Inter" font-weight="700" font-style="italic" font-size="13" text-anchor="middle">Community</text>
+      <text x="261" y="256" fill="#6B5D54" font-family="Inter" font-size="11" text-anchor="middle">Local craft</text>
+      <text x="261" y="272" fill="#6B5D54" font-family="Inter" font-size="11" text-anchor="middle">celebration</text>
+    </g>
+  </g>
+  
+  <!-- Featured Products -->
+  <g transform="translate(16, 1044)">
+    <text x="0" y="0" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="20">Featured Products</text>
+    
+    <g transform="translate(0, 28)">
+      <!-- Product 1 -->
+      <rect width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect width="163.5" height="200" rx="6" fill="url(#mobileProduct1)"/>
+      <g transform="translate(8, 210)">
+        <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">CERAMICS</text>
+        <text x="0" y="20" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Handcrafted Bowl</text>
+        <text x="0" y="40" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="14">$45.00</text>
+      </g>
+      
+      <!-- Product 2 -->
+      <rect x="179.5" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" width="163.5" height="200" rx="6" fill="url(#mobileProduct2)"/>
+      <g transform="translate(187.5, 210)">
+        <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">TEXTILES</text>
+        <text x="0" y="20" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Woven Scarf</text>
+        <text x="0" y="40" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="14">$62.00</text>
+      </g>
+      
+      <!-- Product 3 -->
+      <rect y="284" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect y="284" width="163.5" height="200" rx="6" fill="url(#mobileProduct1)"/>
+      <g transform="translate(8, 494)">
+        <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">JEWELRY</text>
+        <text x="0" y="20" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Silver Earrings</text>
+        <text x="0" y="40" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="14">$85.00</text>
+      </g>
+      
+      <!-- Product 4 -->
+      <rect x="179.5" y="284" width="163.5" height="260" rx="6" fill="#FFFFFF"/>
+      <rect x="179.5" y="284" width="163.5" height="200" rx="6" fill="url(#mobileProduct2)"/>
+      <g transform="translate(187.5, 494)">
+        <text x="0" y="0" fill="#978D85" font-family="Inter" font-weight="700" font-size="10">WOODWORK</text>
+        <text x="0" y="20" fill="#2C1810" font-family="Playfair Display" font-weight="700" font-style="italic" font-size="14">Cutting Board</text>
+        <text x="0" y="40" fill="#8B6F47" font-family="Inter" font-weight="700" font-style="italic" font-size="14">$72.00</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Footer -->
+  <g transform="translate(0, 2600)">
+    <rect width="375" height="200" fill="#2C1810"/>
+    <g transform="translate(16, 24)">
+      <text x="0" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">About</text>
+      <text x="0" y="22" fill="#978D85" font-family="Inter" font-size="11">Our Story</text>
+      <text x="120" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">Support</text>
+      <text x="120" y="22" fill="#978D85" font-family="Inter" font-size="11">Contact</text>
+      <text x="240" y="0" fill="#FDFBF7" font-family="Inter" font-weight="700" font-size="12">Legal</text>
+      <text x="240" y="22" fill="#978D85" font-family="Inter" font-size="11">Privacy</text>
+      <text x="0" y="140" fill="#978D85" font-family="Inter" font-size="10">© 2025 ArtisanCrafts</text>
+    </g>
+  </g>
+</svg>
